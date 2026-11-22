@@ -2,21 +2,12 @@
 <header id="masthead">
   <div class="inner">
     <div class="title-area">
-      {% if page.url == '/' %}
-        <h1 class="site-title">
-          <a href="{{ '/' | relative_url }}">
-            {% if site.logo %}<img src="{{ site.logo | relative_url }}" alt="" class="site-logo">{% endif %}
-            <span>{{ site.title | escape }}</span>
-          </a>
-        </h1>
-      {% else %}
-        <p class="site-title">
-          <a href="{{ '/' | relative_url }}">
-            {% if site.logo %}<img src="{{ site.logo | relative_url }}" alt="" class="site-logo">{% endif %}
-            <span>{{ site.title | escape }}</span>
-          </a>
-        </p>
-      {% endif %}
+      <p class="site-title">
+        <a href="{{ '/' | relative_url }}">
+          {% if site.logo %}<img src="{{ site.logo | relative_url }}" alt="" class="site-logo">{% endif %}
+          <span>{{ site.title | escape }}</span>
+        </a>
+      </p>
     </div>
 
     <nav class="top-nav" aria-label="主要導覽">

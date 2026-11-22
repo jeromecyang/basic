@@ -9,7 +9,7 @@ actions:
     url: "https://open.spotify.com/show/4ax4pKjk6P2GvPgXvJ3n85"
   - label: "Apple Podcasts"
     url: "https://podcasts.apple.com/tw/podcast/id1518914711"
-  - label: "Youtube"
+  - label: "YouTube"
     icon: youtube
     url: "https://www.youtube.com/@travelwok"
   - label: "Facebook"
@@ -18,15 +18,18 @@ actions:
   - label: "Instagram"
     icon: instagram
     url: "https://instagram.com/travel.wok"
+  - label: "Threads"
+    icon: threads
+    url: "https://www.threads.net/@travel.wok"
 ---
 
-《旅行熱炒店：世界地理人文探索頻道》是一個從旅行經驗出發的 PODCAST 節目。我們不只分享旅行故事，更重要的是：**透過旅行經驗去認識各地的地理、歷史、人文與社會議題**。 >> [更多關於旅行熱炒店](/about) <<
+《旅行熱炒店：世界地理人文探索頻道》是一個從旅行經驗出發的 PODCAST 節目。我們不只分享旅行故事，更重要的是：**透過旅行經驗去認識各地的地理、歷史、人文與社會議題**。 >> [更多關於旅行熱炒店](/about/) <<
 
-# 地圖索引
+## 地圖索引
 
 {% include area-map.html %}
 
-# 最新單集
+## 最新單集
 
 <div class="entries">
   {% assign latest_episodes = site.posts | where: "layout", "episode" %}
@@ -35,14 +38,15 @@ actions:
   {% endfor %}
 </div>
 
-前往[全部單集](/episodes)，尋找更多內容！
+前往[全部單集](/episodes/)，尋找更多內容！
 
-# 聯繫回饋
+## 聯繫回饋
 
 您可以透過下列管道聯繫，或是在收聽平台留言，我（主廚 Jerome）會親自回覆！
 
 * [Facebook](https://www.facebook.com/travel.wok)
 * [Instagram](https://www.instagram.com/travel.wok)
+* [Threads](https://www.threads.net/@travel.wok)
 * [Email](mailto:travel.wok@ltsoj.com)
 * [悄悄話匿名回饋](https://forms.gle/4v9Xc5PJz4geQp7K7)
 

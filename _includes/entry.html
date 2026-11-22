@@ -1,23 +1,23 @@
 {% if post.id %}
-  {% assign title = post.title | markdownify | strip_html %}
+  {% assign title = post.title | markdownify | strip_html | normalize_whitespace %}
 {% else %}
   {% assign title = post.title %}
 {% endif %}
 
 <article class="entry">
-  <div style="display: flex; gap: 16px">
-    <div style="flex-shrink: 0; width: 120px">
-      {% if post.image.thumbnail or post.image %}
+  <div class="entry-card">
+    {% if post.image.thumbnail or post.image %}
+      <a class="entry-card__thumb" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">
         {% assign entry_image = post.image.thumbnail | default: post.image | relative_url | escape %}
         {% if entry_image contains 'imgur.com' %}
           <img src="{{ entry_image | replace: '.png', 'b.png' | replace: '.jpg', 'b.jpg' }}" alt="" loading="lazy">
         {% else %}
           <img src="{{ entry_image }}" alt="" loading="lazy">
         {% endif %}
-      {% endif %}
-    </div>
-    <div>
-      <h3 class="entry-title" style="margin-bottom: 0">
+      </a>
+    {% endif %}
+    <div class="entry-card__body">
+      <h3 class="entry-title">
         <a href="{{ post.url | relative_url }}" rel="bookmark">{{ title }}</a>
       </h3>
       {% if post.date or post.duration %}
@@ -39,7 +39,7 @@
         </div>
       {% endif %}
       {% if post.excerpt %}
-        <div class="entry-excerpt">{{ post.excerpt | strip_html }}</div>
+        <div class="entry-excerpt">{{ post.excerpt | strip_html | normalize_whitespace }}</div>
       {% endif %}
     </div>
   </div>

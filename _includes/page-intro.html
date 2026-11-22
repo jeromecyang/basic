@@ -1,10 +1,12 @@
 <header class="intro">
-  {% if page.image %}
-    {% assign intro_image = page.image.path | default: page.image | relative_url | escape %}
-    <div class="intro-image">
-      <img src="{{ intro_image }}" alt="{{ page.title | escape }}">
-    </div>
-  {% endif %}
+  {% unless page.layout == 'episode' or page.layout == 'map' or page.layout == 'guest' %}
+    {% if page.image %}
+      {% assign intro_image = page.image.path | default: page.image | relative_url | escape %}
+      <div class="intro-image">
+        <img src="{{ intro_image }}" alt="{{ page.title | escape }}">
+      </div>
+    {% endif %}
+  {% endunless %}
 
   <div class="inner">
     <div class="intro-text">

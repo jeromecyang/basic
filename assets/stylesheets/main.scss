@@ -2,6 +2,21 @@
 ---
 @import "basically-basic";
 
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+}
+
+.entry-content {
+  line-height: 1.75;
+  overflow-wrap: break-word;
+
+  img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+  }
+}
+
 .intro-image {
   max-height: 400px;
   display: flex;
@@ -12,12 +27,16 @@
 }
 
 .intro-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+
   >li {
-    margin-right: 4px;
-    margin-bottom: 8px;
+    margin: 0;
 
     a {
       background: tomato;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.22);
 
       &:hover {
         background: tint(tomato, 20%);
@@ -30,20 +49,19 @@
   }
 }
 
-.layout--map, .layout--episode, .layout--guest {
-  .intro-image {
-    display: none;
-  }
-}
-
 .layout--home {
   .intro {
-    padding: 4rem 0;
-    background: url('https://i.imgur.com/gYG4pwA.png') center / cover no-repeat;
+    padding: 4.5rem 0;
+    background: linear-gradient(135deg, rgba(18, 22, 30, 0.72), rgba(18, 22, 30, 0.5)), url('https://i.imgur.com/gYG4pwA.png') center / cover no-repeat;
+
+    @media (max-width: 640px) {
+      padding: 2.75rem 0;
+    }
   }
 
   .intro-title {
-    color: white;
+    color: #fff;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
   }
 }
 
@@ -52,20 +70,84 @@
 }
 
 .entry {
-  margin-bottom: 0.5rem;
-  padding-bottom: 0.5rem;
-  border-bottom: none !important;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #efefef !important;
+
+  &:last-child {
+    border-bottom: none !important;
+  }
 
   .entry-title {
-    margin-bottom: 0;
+    margin-bottom: 4px;
+    line-height: 1.4;
   }
 
   .entry-meta {
-    margin-bottom: 8px;
+    margin-bottom: 6px;
+    font-size: 0.82rem;
+    color: #666;
   }
 
   .entry-excerpt {
     font-size: 0.9rem;
+    line-height: 1.6;
+    color: #4a4a4a;
+  }
+}
+
+.entry-card {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+
+  &__thumb {
+    flex-shrink: 0;
+    width: 120px;
+    height: 120px;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #f0f0f0;
+    display: block;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.2s ease;
+    }
+
+    &:hover img {
+      transform: scale(1.04);
+    }
+  }
+
+  &__body {
+    flex: 1;
+    min-width: 0;
+  }
+
+  @media (max-width: 600px) {
+    gap: 12px;
+
+    &__thumb {
+      width: 80px;
+      height: 80px;
+      border-radius: 6px;
+    }
+
+    .entry-title {
+      font-size: 1rem;
+    }
+
+    .entry-excerpt {
+      font-size: 0.84rem;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
   }
 }
 

@@ -104,24 +104,26 @@ document.addEventListener('DOMContentLoaded', function () {
     article.className = 'entry';
 
     var wrap = document.createElement('div');
-    wrap.style.display = 'flex';
-    wrap.style.gap = '16px';
+    wrap.className = 'entry-card';
 
-    var thumbWrap = document.createElement('div');
-    thumbWrap.style.flexShrink = '0';
-    thumbWrap.style.width = '120px';
     if (it.img) {
+      var thumbWrap = document.createElement('a');
+      thumbWrap.className = 'entry-card__thumb';
+      thumbWrap.href = it.url;
+      thumbWrap.tabIndex = -1;
+      thumbWrap.setAttribute('aria-hidden', 'true');
       var img = document.createElement('img');
       img.src = it.img;
       img.alt = '';
       img.loading = 'lazy';
       thumbWrap.appendChild(img);
+      wrap.appendChild(thumbWrap);
     }
 
     var body = document.createElement('div');
+    body.className = 'entry-card__body';
     var h3 = document.createElement('h3');
     h3.className = 'entry-title';
-    h3.style.marginBottom = '0';
     var a = document.createElement('a');
     a.href = it.url;
     a.rel = 'bookmark';
@@ -160,7 +162,6 @@ document.addEventListener('DOMContentLoaded', function () {
       body.appendChild(ex);
     }
 
-    wrap.appendChild(thumbWrap);
     wrap.appendChild(body);
     article.appendChild(wrap);
     return article;
