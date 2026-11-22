@@ -17,8 +17,16 @@
         {% assign author = page.author | default: site.author %}
         {% assign date_format = site.date_format | default: "%Y年%-m月%-d日" %}
         <p class="entry-meta">
-          {% if author %}<span class="byline-item">{{ author }}</span>{% endif %}<span class="byline-item"><span class="icon">{% include icon-calendar.svg %}</span><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: date_format }}</time></span>
+          {% if author %}<span class="byline-item">{{ author }}</span>{% endif %}<span class="byline-item"><span class="icon">{% include icon-calendar.svg %}</span><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: date_format }}</time></span>{% if page.duration %}<span class="byline-item"><span class="icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>{{ page.duration }}</span>{% endif %}
         </p>
+      {% endif %}
+
+      {% if page.tags and page.tags.size > 0 %}
+        <div class="entry-tags" aria-label="標籤">
+          {% for tag in page.tags %}
+            <a href="#search={{ tag | uri_escape }}" class="tag-pill" data-search-tag="{{ tag | escape }}">#{{ tag }}</a>
+          {% endfor %}
+        </div>
       {% endif %}
 
       {% if page.introduction %}

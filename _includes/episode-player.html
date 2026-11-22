@@ -1,0 +1,239 @@
+{%- assign audio_url = nil -%}
+{%- if page.filepath -%}
+  {%- assign audio_url = "https://jeromecyang.github.io/" | append: page.filepath -%}
+{%- endif -%}
+
+{%- assign ep_badge = nil -%}
+{%- if page.episode -%}
+  {%- assign ep_badge = "EP" | append: page.episode -%}
+{%- elsif page.permalink contains "podcast-sp" -%}
+  {%- assign sp_num = page.permalink | remove: "podcast-sp" | plus: 0 -%}
+  {%- if sp_num > 0 -%}
+    {%- assign ep_badge = "SP" | append: sp_num -%}
+  {%- else -%}
+    {%- assign ep_badge = "SP" -%}
+  {%- endif -%}
+{%- endif -%}
+
+<section class="episode-player" aria-label="單集播放器">
+  <div class="episode-player__header">
+    <div class="episode-player__badges">
+      {%- if ep_badge -%}
+        <span class="episode-player__ep-badge">{{ ep_badge }}</span>
+      {%- endif -%}
+      {%- if page.duration -%}
+        <span class="episode-player__duration">
+          <svg class="episode-player__icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          {{ page.duration }}
+        </span>
+      {%- endif -%}
+    </div>
+    <div id="episode-now-playing" class="episode-player__chapter" aria-live="polite"></div>
+  </div>
+
+  {%- if audio_url -%}
+    <audio id="episode-audio" class="episode-player__audio" controls preload="metadata" src="{{ audio_url | escape }}">
+      您的瀏覽器不支援 HTML5 音訊播放，請使用下方連結或 <a href="{{ audio_url | escape }}">下載音檔</a>。
+    </audio>
+
+    <div class="episode-player__controls">
+      <div class="episode-player__skip-group">
+        <button type="button" class="episode-ctrl-btn" data-seek-delta="-15" title="倒退 15 秒">↺ 15秒</button>
+        <button type="button" class="episode-ctrl-btn" data-seek-delta="30" title="快轉 30 秒">30秒 ↻</button>
+      </div>
+      <div class="episode-player__speed-group" role="group" aria-label="播放速度">
+        <span class="episode-player__speed-label">倍速</span>
+        <button type="button" class="episode-speed-btn is-active" data-rate="1">1x</button>
+        <button type="button" class="episode-speed-btn" data-rate="1.25">1.25x</button>
+        <button type="button" class="episode-speed-btn" data-rate="1.5">1.5x</button>
+        <button type="button" class="episode-speed-btn" data-rate="1.75">1.75x</button>
+        <button type="button" class="episode-speed-btn" data-rate="2">2x</button>
+      </div>
+    </div>
+  {%- endif -%}
+
+  {%- if page.player -%}
+    <div class="episode-player__platforms">
+      <span class="episode-player__platforms-label">其他平台收聽：</span>
+      <div class="episode-player__platform-links">
+        {%- if page.player.spotify -%}
+          <a class="platform-link platform-link--spotify" href="https://open.spotify.com/episode/{{ page.player.spotify | escape }}" target="_blank" rel="noopener noreferrer">Spotify</a>
+        {%- endif -%}
+        {%- if page.player.apple -%}
+          <a class="platform-link platform-link--apple" href="https://podcasts.apple.com/tw/podcast/id1518914711?i={{ page.player.apple | escape }}" target="_blank" rel="noopener noreferrer">Apple Podcasts</a>
+        {%- endif -%}
+        {%- if page.player.youtube -%}
+          <a class="platform-link platform-link--youtube" href="https://www.youtube.com/watch?v={{ page.player.youtube | escape }}" target="_blank" rel="noopener noreferrer">YouTube</a>
+        {%- endif -%}
+        {%- if page.player.spotify or page.player.apple -%}
+          <button type="button" id="toggle-embed-btn" class="platform-link platform-link--embed" aria-expanded="false" aria-controls="episode-embed-panel">內嵌播放器 ▾</button>
+        {%- endif -%}
+      </div>
+    </div>
+
+    {%- if page.player.spotify or page.player.apple -%}
+      <div id="episode-embed-panel" class="episode-embed-panel" hidden>
+        <div class="episode-embed-tabs" role="tablist">
+          {%- if page.player.spotify -%}
+            <button type="button" class="episode-embed-tab is-active" role="tab" aria-selected="true" data-embed-src="https://open.spotify.com/embed-podcast/episode/{{ page.player.spotify | escape }}" data-embed-title="Spotify 播放器">Spotify</button>
+          {%- endif -%}
+          {%- if page.player.apple -%}
+            <button type="button" class="episode-embed-tab{% unless page.player.spotify %} is-active{% endunless %}" role="tab" aria-selected="{% if page.player.spotify %}false{% else %}true{% endif %}" data-embed-src="https://embed.podcasts.apple.com/tw/podcast/id1518914711?i={{ page.player.apple | escape }}" data-embed-title="Apple Podcasts 播放器">Apple Podcasts</button>
+          {%- endif -%}
+        </div>
+        <div id="episode-embed-slot" class="episode-embed-slot"></div>
+      </div>
+    {%- endif -%}
+  {%- endif -%}
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var RATE_KEY = 'ltsoj_playback_rate';
+  var audio = document.getElementById('episode-audio');
+  var nowPlayingEl = document.getElementById('episode-now-playing');
+  var chapterBtns = Array.prototype.slice.call(document.querySelectorAll('.chapter-time[data-time]'));
+
+  function parseTimestamp(str) {
+    if (!str) return null;
+    var parts = str.trim().split(':').map(function (p) { return parseInt(p, 10); });
+    if (parts.some(isNaN)) return null;
+    if (parts.length === 3) return parts[0] * 3600 + parts[1] * 60 + parts[2];
+    if (parts.length === 2) return parts[0] * 60 + parts[1];
+    return parts[0];
+  }
+
+  var chapters = chapterBtns.map(function (btn) {
+    var sec = parseTimestamp(btn.getAttribute('data-time'));
+    var item = btn.closest('.episode-chapter');
+    var textEl = item ? item.querySelector('.chapter-text') : null;
+    return {
+      seconds: sec,
+      btn: btn,
+      item: item,
+      label: textEl ? textEl.textContent.trim() : ''
+    };
+  }).filter(function (c) { return c.seconds !== null; });
+
+  if (audio) {
+    function applyRate(rate) {
+      var r = parseFloat(rate);
+      if (!isFinite(r) || r <= 0) r = 1;
+      audio.playbackRate = r;
+      document.querySelectorAll('.episode-speed-btn').forEach(function (btn) {
+        btn.classList.toggle('is-active', parseFloat(btn.getAttribute('data-rate')) === r);
+      });
+    }
+
+    try {
+      var savedRate = localStorage.getItem(RATE_KEY);
+      if (savedRate) applyRate(savedRate);
+    } catch (e) {}
+
+    document.querySelectorAll('.episode-speed-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var r = btn.getAttribute('data-rate');
+        applyRate(r);
+        try { localStorage.setItem(RATE_KEY, r); } catch (e) {}
+      });
+    });
+
+    document.querySelectorAll('.episode-ctrl-btn[data-seek-delta]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var delta = parseFloat(btn.getAttribute('data-seek-delta')) || 0;
+        var target = Math.max(0, (audio.currentTime || 0) + delta);
+        if (isFinite(audio.duration)) target = Math.min(audio.duration, target);
+        audio.currentTime = target;
+      });
+    });
+
+    function seekAndPlay(seconds) {
+      var doSeek = function () {
+        audio.currentTime = seconds;
+        var p = audio.play();
+        if (p && typeof p.catch === 'function') p.catch(function () {});
+      };
+      if (audio.readyState >= 1) {
+        doSeek();
+      } else {
+        audio.addEventListener('loadedmetadata', doSeek, { once: true });
+        audio.load();
+      }
+    }
+
+    chapters.forEach(function (ch) {
+      ch.btn.addEventListener('click', function () {
+        seekAndPlay(ch.seconds);
+      });
+    });
+
+    var lastActiveIdx = -1;
+    audio.addEventListener('timeupdate', function () {
+      if (!chapters.length) return;
+      var t = audio.currentTime;
+      var activeIdx = -1;
+      for (var i = 0; i < chapters.length; i++) {
+        if (t >= chapters[i].seconds) {
+          activeIdx = i;
+        } else {
+          break;
+        }
+      }
+      if (activeIdx !== lastActiveIdx) {
+        lastActiveIdx = activeIdx;
+        chapters.forEach(function (ch, idx) {
+          if (ch.item) ch.item.classList.toggle('is-active', idx === activeIdx);
+        });
+        if (nowPlayingEl) {
+          nowPlayingEl.textContent = activeIdx >= 0 ? ('目前章節：' + chapters[activeIdx].label) : '';
+        }
+      }
+    });
+  }
+
+  var toggleEmbedBtn = document.getElementById('toggle-embed-btn');
+  var embedPanel = document.getElementById('episode-embed-panel');
+  var embedSlot = document.getElementById('episode-embed-slot');
+
+  if (toggleEmbedBtn && embedPanel && embedSlot) {
+    var embedTabs = Array.prototype.slice.call(embedPanel.querySelectorAll('.episode-embed-tab'));
+
+    function loadEmbed(tab) {
+      if (!tab) return;
+      var src = tab.getAttribute('data-embed-src');
+      var title = tab.getAttribute('data-embed-title') || 'Podcast 播放器';
+      embedTabs.forEach(function (t) {
+        var active = t === tab;
+        t.classList.toggle('is-active', active);
+        t.setAttribute('aria-selected', active ? 'true' : 'false');
+      });
+      embedSlot.textContent = '';
+      var iframe = document.createElement('iframe');
+      iframe.src = src;
+      iframe.title = title;
+      iframe.width = '100%';
+      iframe.height = '180';
+      iframe.frameBorder = '0';
+      iframe.allow = 'autoplay *; encrypted-media *; fullscreen *; clipboard-write';
+      iframe.loading = 'lazy';
+      embedSlot.appendChild(iframe);
+    }
+
+    toggleEmbedBtn.addEventListener('click', function () {
+      var isHidden = embedPanel.hidden;
+      embedPanel.hidden = !isHidden;
+      toggleEmbedBtn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+      toggleEmbedBtn.textContent = isHidden ? '收合內嵌播放器 ▴' : '內嵌播放器 ▾';
+      if (isHidden && !embedSlot.firstChild) {
+        loadEmbed(embedPanel.querySelector('.episode-embed-tab.is-active') || embedTabs[0]);
+      }
+    });
+
+    embedTabs.forEach(function (tab) {
+      tab.addEventListener('click', function () {
+        loadEmbed(tab);
+      });
+    });
+  }
+});
+</script>

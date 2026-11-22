@@ -216,6 +216,29 @@
         }
       }
     });
+
+    function openSearchWithQuery(q) {
+      var searchContent = document.querySelector('.search-content');
+      var initialContent = document.querySelector('.initial-content');
+      if (searchContent) searchContent.classList.add('is--visible');
+      if (initialContent) initialContent.classList.add('is--hidden');
+      inputEl.value = q;
+      inputEl.focus();
+      runSearch(inputEl, resultsEl);
+    }
+
+    document.addEventListener('click', function (e) {
+      var tagLink = e.target.closest('[data-search-tag]');
+      if (!tagLink) return;
+      e.preventDefault();
+      var tag = tagLink.getAttribute('data-search-tag');
+      if (tag) openSearchWithQuery(tag);
+    });
+
+    if (window.location.hash && window.location.hash.indexOf('#search=') === 0) {
+      var initialQuery = decodeURIComponent(window.location.hash.slice('#search='.length));
+      if (initialQuery) openSearchWithQuery(initialQuery);
+    }
   });
 })();
 </script>

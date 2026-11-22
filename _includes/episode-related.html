@@ -1,0 +1,98 @@
+{%- assign max_related = 6 -%}
+{%- assign loc_matches = "" | split: "|" -%}
+{%- assign tag_matches = "" | split: "|" -%}
+
+{%- assign has_locs = false -%}
+{%- if page.locations and page.locations.size > 0 -%}
+  {%- assign has_locs = true -%}
+{%- endif -%}
+
+{%- assign useful_tags = "" | split: "|" -%}
+{%- if page.tags and page.tags.size > 0 -%}
+  {%- for t in page.tags -%}
+    {%- unless t == "Other" or t == "Miscellaneous" -%}
+      {%- assign useful_tags = useful_tags | push: t -%}
+    {%- endunless -%}
+  {%- endfor -%}
+  {%- if useful_tags.size == 0 -%}
+    {%- assign useful_tags = page.tags -%}
+  {%- endif -%}
+{%- endif -%}
+
+{%- if has_locs or useful_tags.size > 0 -%}
+  {%- for candidate in site.posts -%}
+    {%- if candidate.url == page.url -%}
+      {%- continue -%}
+    {%- endif -%}
+
+    {%- assign matched_loc = false -%}
+    {%- if has_locs and candidate.locations and loc_matches.size < max_related -%}
+      {%- for loc in page.locations -%}
+        {%- if candidate.locations contains loc -%}
+          {%- assign matched_loc = true -%}
+          {%- break -%}
+        {%- endif -%}
+      {%- endfor -%}
+    {%- endif -%}
+
+    {%- if matched_loc -%}
+      {%- assign loc_matches = loc_matches | push: candidate -%}
+      {%- continue -%}
+    {%- endif -%}
+
+    {%- if useful_tags.size > 0 and candidate.tags and tag_matches.size < max_related -%}
+      {%- assign matched_tag = false -%}
+      {%- for t in useful_tags -%}
+        {%- if candidate.tags contains t -%}
+          {%- assign matched_tag = true -%}
+          {%- break -%}
+        {%- endif -%}
+      {%- endfor -%}
+      {%- if matched_tag -%}
+        {%- assign tag_matches = tag_matches | push: candidate -%}
+      {%- endif -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endif -%}
+
+{%- assign related_posts = loc_matches | concat: tag_matches -%}
+{%- if related_posts.size > 0 -%}
+  {%- assign date_format = site.date_format | default: "%Y年%-m月%-d日" -%}
+  <section class="episode-related" aria-label="相關單集與地圖">
+    <h2>相關單集與地圖</h2>
+    <div class="related-grid">
+      {%- for item in related_posts limit: max_related -%}
+        {%- assign item_type = item.layout | default: "post" -%}
+        {%- assign item_img = item.image.thumbnail | default: item.image | relative_url | escape -%}
+        <a class="related-card" href="{{ item.url | relative_url }}">
+          {%- if item.image.thumbnail or item.image -%}
+            <div class="related-card__thumb">
+              {%- if item_img contains 'imgur.com' -%}
+                <img src="{{ item_img | replace: '.png', 'b.png' | replace: '.jpg', 'b.jpg' }}" alt="" loading="lazy">
+              {%- else -%}
+                <img src="{{ item_img }}" alt="" loading="lazy">
+              {%- endif -%}
+            </div>
+          {%- endif -%}
+          <div class="related-card__body">
+            <div class="related-card__meta">
+              {%- if item_type == "episode" -%}
+                <span class="search-badge search-badge--episode">PODCAST</span>
+              {%- elsif item_type == "map" -%}
+                <span class="search-badge search-badge--map">MAP</span>
+              {%- else -%}
+                <span class="search-badge search-badge--post">POST</span>
+              {%- endif -%}
+              {%- if item.duration -%}
+                <span class="related-card__duration">{{ item.duration }}</span>
+              {%- elsif item.date -%}
+                <time datetime="{{ item.date | date_to_xmlschema }}">{{ item.date | date: date_format }}</time>
+              {%- endif -%}
+            </div>
+            <div class="related-card__title">{{ item.title | markdownify | strip_html }}</div>
+          </div>
+        </a>
+      {%- endfor -%}
+    </div>
+  </section>
+{%- endif -%}

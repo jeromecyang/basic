@@ -3,21 +3,41 @@ layout: post
 image: ''
 ---
 
-<p><img src="{{page.image}}" alt="{{page.title}}"></p>
+<p><img src="{{page.image}}" alt="{{page.title | escape}}"></p>
+
+{% include episode-player.html %}
 
 {{content}}
 
+{% if page.timeline and page.timeline.size > 0 %}
+<section class="episode-chapters" aria-label="本集重點">
+  <div class="episode-chapters__header">
+    <h2>本集重點</h2>
+    {% if page.filepath %}
+      <span class="episode-chapters__hint">點擊時間戳記即可跳轉播放</span>
+    {% endif %}
+  </div>
+  <ul class="episode-chapters__list">
+    {% for point in page.timeline %}
+      {% assign clean_time = point.time | replace: ' ', '' %}
+      {% assign display_time = clean_time %}
+      {% assign time_prefix = clean_time | slice: 0, 3 %}
+      {% if time_prefix == '00:' %}
+        {% assign display_time = clean_time | slice: 3, 5 %}
+      {% endif %}
+      <li class="episode-chapter">
+        <button type="button" class="chapter-time" data-time="{{ clean_time | escape }}" title="跳轉至 {{ clean_time | escape }}">{{ display_time }}</button>
+        <span class="chapter-text">{{ point.text }}</span>
+      </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
 {% include locations.html %}
 
-<iframe src="https://open.spotify.com/embed-podcast/episode/{{page.player.spotify}}" width="100%" height="180" frameborder="0"></iframe>
-<iframe src="https://embed.podcasts.apple.com/tw/podcast/id1518914711?i={{page.player.apple}}" width="100%" height="180" frameborder="0"></iframe>
-
-<h2>本集重點</h2>
-
-<ul>
-  {% for point in page.timeline %}
-    <li>({{point.time | replace: ' ', ''}}) {{point.text}}</li>
-  {% endfor %}
-</ul>
-
 {% include guests.html %}
+
+{% include episode-related.html %}
+
+{% include episode-nav.html %}

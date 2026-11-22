@@ -1,0 +1,37 @@
+{%- assign all_episodes = site.posts | where: "layout", "episode" -%}
+{%- assign prev_ep = nil -%}
+{%- assign next_ep = nil -%}
+{%- for ep in all_episodes -%}
+  {%- if ep.url == page.url -%}
+    {%- assign prev_idx = forloop.index0 | plus: 1 -%}
+    {%- assign next_idx = forloop.index0 | minus: 1 -%}
+    {%- if prev_idx < all_episodes.size -%}
+      {%- assign prev_ep = all_episodes[prev_idx] -%}
+    {%- endif -%}
+    {%- if next_idx >= 0 -%}
+      {%- assign next_ep = all_episodes[next_idx] -%}
+    {%- endif -%}
+    {%- break -%}
+  {%- endif -%}
+{%- endfor -%}
+
+{%- if prev_ep or next_ep -%}
+<nav class="episode-nav" aria-label="單集上下篇導覽">
+  <div class="episode-nav__item episode-nav__item--prev">
+    {%- if prev_ep -%}
+      <a href="{{ prev_ep.url | relative_url }}" rel="prev">
+        <span class="episode-nav__label">← 上一集</span>
+        <span class="episode-nav__title">{{ prev_ep.title | markdownify | strip_html }}</span>
+      </a>
+    {%- endif -%}
+  </div>
+  <div class="episode-nav__item episode-nav__item--next">
+    {%- if next_ep -%}
+      <a href="{{ next_ep.url | relative_url }}" rel="next">
+        <span class="episode-nav__label">下一集 →</span>
+        <span class="episode-nav__title">{{ next_ep.title | markdownify | strip_html }}</span>
+      </a>
+    {%- endif -%}
+  </div>
+</nav>
+{%- endif -%}
