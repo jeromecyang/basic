@@ -1,36 +1,177 @@
-{%- assign first_location = site.data.locations | where_exp: "item", "page.locations contains item.location" | first -%}
-{%- if first_location -%}
-<p>
-  <gmp-map id="episode-locations-map" center="{{ first_location.lat }}, {{ first_location.lon }}" zoom="4" map-id="e44e2237b70f9e7ffd1f6f62" style="height: 400px">
+{%- assign episode_locations = "" | split: "|" -%}
+{%- if page.locations and page.locations.size > 0 -%}
   {%- for location in site.data.locations -%}
     {%- if page.locations contains location.location -%}
-      <gmp-advanced-marker position="{{ location.lat }}, {{ location.lon }}" data-name="{{ location.zh-tw | append: ' ' | append: location.en | strip | escape }}" gmp-clickable></gmp-advanced-marker>
+      {%- assign episode_locations = episode_locations | push: location -%}
     {%- endif -%}
   {%- endfor -%}
-  </gmp-map>
-</p>
+{%- endif -%}
+
+{%- if episode_locations.size > 0 -%}
+{%- capture ep_locations_json -%}
+  {%- for location in episode_locations -%}
+    {%- assign other_posts = "" | split: "|" -%}
+    {%- for post in site.posts -%}
+      {%- if post.url != page.url and post.locations contains location.location -%}
+        {%- assign other_posts = other_posts | push: post | uniq -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {"id":{{ location.location | jsonify }},"name":{{ location.zh-tw | append: " " | append: location.en | strip | jsonify }},"lat":{{ location.lat }},"lon":{{ location.lon }},"others":[{%- for op in other_posts limit: 8 -%}{"title":{{ op.title | markdownify | strip_html | normalize_whitespace | jsonify }},"url":{{ op.url | relative_url | jsonify }},"type":{{ op.layout | default: "post" | jsonify }}}{% unless forloop.last %},{% endunless %}{%- endfor -%}],"totalOthers":{{ other_posts.size }}}{% unless forloop.last %},{% endunless %}
+  {%- endfor -%}
+{%- endcapture -%}
+
+<section class="episode-map" aria-label="本集相關地點地圖">
+  <div class="episode-map__header">
+    <h2>相關地點</h2>
+    <div id="episode-map-chips" class="episode-map__chips">
+      {%- for location in episode_locations -%}
+        <button type="button" class="filter-chip episode-map__chip" data-ep-loc="{{ location.location | escape }}">{{ location.zh-tw }} {{ location.en }}</button>
+      {%- endfor -%}
+    </div>
+  </div>
+  <div id="episode-locations-map" class="episode-map__canvas"></div>
+</section>
+
+<script id="episode-locations-data" type="application/json">[{{- ep_locations_json | replace: '</', '<\/' -}}]</script>
 
 <script>
-  (function () {
+(function () {
+  var TYPE_LABELS = { episode: 'PODCAST', map: 'MAP', post: 'POST' };
+  var mapsReady = false;
+  var initialized = false;
+
+  function buildPopup(loc) {
+    var wrapper = document.createElement('div');
+    wrapper.className = 'map-popup';
+
+    var header = document.createElement('div');
+    header.className = 'map-popup__header';
+    var h3 = document.createElement('h3');
+    h3.className = 'map-popup__title';
+    h3.textContent = loc.name;
+    header.appendChild(h3);
+    wrapper.appendChild(header);
+
+    if (loc.others && loc.others.length > 0) {
+      var sub = document.createElement('p');
+      sub.className = 'map-popup__sublabel';
+      sub.textContent = '同地點其他內容（' + loc.totalOthers + '）：';
+      wrapper.appendChild(sub);
+
+      var list = document.createElement('ul');
+      list.className = 'map-popup__list';
+      loc.others.forEach(function (item) {
+        var li = document.createElement('li');
+        li.className = 'map-popup__item';
+
+        var badge = document.createElement('span');
+        var typeKey = TYPE_LABELS[item.type] ? item.type : 'post';
+        badge.className = 'search-badge search-badge--' + typeKey;
+        badge.textContent = TYPE_LABELS[typeKey];
+        li.appendChild(badge);
+
+        var a = document.createElement('a');
+        a.className = 'map-popup__link';
+        a.href = item.url;
+        a.textContent = item.title;
+        li.appendChild(a);
+
+        list.appendChild(li);
+      });
+      wrapper.appendChild(list);
+    }
+    return wrapper;
+  }
+
+  async function tryInit() {
+    if (initialized || !mapsReady || document.readyState === 'loading') return;
     var mapEl = document.getElementById('episode-locations-map');
-    if (!mapEl) return;
-    var infoWindow;
+    var dataEl = document.getElementById('episode-locations-data');
+    if (!mapEl || !dataEl || !window.google || !google.maps) return;
+    initialized = true;
 
-    mapEl.addEventListener('gmp-click', async function (e) {
-      var name = e.target && e.target.dataset && e.target.dataset.name;
-      if (!name) return;
+    var locations = [];
+    try { locations = JSON.parse(dataEl.textContent); } catch (e) { return; }
+    if (!locations.length) return;
 
-      var mapsLib = await google.maps.importLibrary("maps");
-      if (!infoWindow) {
-        infoWindow = new mapsLib.InfoWindow();
-      }
-      var heading = document.createElement('h3');
-      heading.textContent = name;
-      infoWindow.setContent(heading);
-      infoWindow.open({ anchor: e.target });
+    var mapsLib = await google.maps.importLibrary('maps');
+    var markerLib = await google.maps.importLibrary('marker');
+    var MapClass = mapsLib.Map;
+    var InfoWindowClass = mapsLib.InfoWindow;
+    var AdvancedMarker = markerLib.AdvancedMarkerElement;
+
+    var map = new MapClass(mapEl, {
+      center: { lat: Number(locations[0].lat), lng: Number(locations[0].lon) },
+      zoom: 5,
+      mapId: 'e44e2237b70f9e7ffd1f6f62',
+      gestureHandling: 'cooperative',
+      mapTypeControl: false,
+      streetViewControl: false
     });
-  })();
+
+    var infoWindow = new InfoWindowClass({ maxWidth: 320 });
+    var markerById = {};
+    var bounds = new google.maps.LatLngBounds();
+
+    locations.forEach(function (loc) {
+      var pos = { lat: Number(loc.lat), lng: Number(loc.lon) };
+      bounds.extend(pos);
+
+      var pin = document.createElement('div');
+      pin.className = 'map-pin map-pin--ep';
+      pin.title = loc.name;
+      pin.textContent = loc.totalOthers > 0 ? ('+' + loc.totalOthers) : '●';
+
+      var marker = new AdvancedMarker({
+        map: map,
+        position: pos,
+        title: loc.name,
+        content: pin
+      });
+
+      marker.addListener('gmp-click', function () {
+        infoWindow.setContent(buildPopup(loc));
+        infoWindow.open({ map: map, anchor: marker });
+      });
+
+      markerById[loc.id] = { marker: marker, loc: loc, pos: pos };
+    });
+
+    if (locations.length > 1) {
+      map.fitBounds(bounds, { top: 48, right: 48, bottom: 48, left: 48 });
+      google.maps.event.addListenerOnce(map, 'bounds_changed', function () {
+        if (map.getZoom() > 7) {
+          map.setZoom(7);
+        }
+      });
+    }
+
+    var chipsEl = document.getElementById('episode-map-chips');
+    if (chipsEl) {
+      chipsEl.addEventListener('click', function (e) {
+        var btn = e.target.closest('[data-ep-loc]');
+        if (!btn) return;
+        var entry = markerById[btn.getAttribute('data-ep-loc')];
+        if (!entry) return;
+        map.panTo(entry.pos);
+        if (map.getZoom() < 5) map.setZoom(5);
+        infoWindow.setContent(buildPopup(entry.loc));
+        infoWindow.open({ map: map, anchor: entry.marker });
+      });
+    }
+  }
+
+  window.initLtsojEpisodeMap = function () {
+    mapsReady = true;
+    tryInit();
+  };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', tryInit);
+  }
+  window.addEventListener('load', tryInit);
+})();
 </script>
 
-<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyC1a5Qt70mQ9GzIX6uSgvLHHHeo6l4uLoo&libraries=maps,marker" defer></script>
+<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyC1a5Qt70mQ9GzIX6uSgvLHHHeo6l4uLoo&libraries=maps,marker&loading=async&callback=initLtsojEpisodeMap" async defer></script>
 {%- endif -%}

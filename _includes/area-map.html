@@ -1,5 +1,6 @@
 {%- assign first_loc_entry = true -%}
-{%- capture area_map_markers -%}
+{%- assign mapped_loc_count = 0 -%}
+{%- capture area_map_json -%}
   {%- for location in site.data.locations -%}
     {%- assign location_posts = "" | split: "|" -%}
     {%- for post in site.posts -%}
@@ -8,70 +9,182 @@
       {%- endif -%}
     {%- endfor -%}
     {%- if location_posts.size > 0 -%}
-      <gmp-advanced-marker
-        position="{{ location.lat }}, {{ location.lon }}"
-        data-loc="{{ location.location | escape }}"
-        gmp-clickable></gmp-advanced-marker>
-      {%- capture area_map_json -%}{{ area_map_json }}{%- unless first_loc_entry -%},{%- endunless -%}{{ location.location | jsonify }}:{"name":{{ location.zh-tw | append: " " | append: location.en | strip | jsonify }},"items":[{%- for p in location_posts -%}{"title":{{ p.title | jsonify }},"url":{{ p.url | relative_url | jsonify }}}{% unless forloop.last %},{% endunless %}{%- endfor -%}]}{%- endcapture -%}
+      {%- assign mapped_loc_count = mapped_loc_count | plus: 1 -%}
+      {%- unless first_loc_entry -%},{%- endunless -%}
       {%- assign first_loc_entry = false -%}
+      {"id":{{ location.location | jsonify }},"name":{{ location.zh-tw | append: " " | append: location.en | strip | jsonify }},"lat":{{ location.lat }},"lon":{{ location.lon }},"items":[{%- for p in location_posts -%}{"title":{{ p.title | markdownify | strip_html | normalize_whitespace | jsonify }},"url":{{ p.url | relative_url | jsonify }},"type":{{ p.layout | default: "post" | jsonify }},"duration":{{ p.duration | default: "" | jsonify }}}{% unless forloop.last %},{% endunless %}{%- endfor -%}]}
     {%- endif -%}
   {%- endfor -%}
 {%- endcapture -%}
 
-<p>
-  <gmp-map id="area-map" center="30,0" zoom="2" map-id="e44e2237b70f9e7ffd1f6f62" style="height: 400px">
-    {{ area_map_markers }}
-  </gmp-map>
-</p>
+<div class="area-map-widget">
+  <div class="area-map__toolbar">
+    <div class="area-map__regions" role="group" aria-label="快速切換地區">
+      <button type="button" class="filter-chip is-active" data-region="global" data-lat="25" data-lng="15" data-zoom="2">全球</button>
+      <button type="button" class="filter-chip" data-region="east-asia" data-lat="33" data-lng="122" data-zoom="4">東亞</button>
+      <button type="button" class="filter-chip" data-region="south-se-asia" data-lat="16" data-lng="96" data-zoom="4">東南亞與南亞</button>
+      <button type="button" class="filter-chip" data-region="central-asia" data-lat="42" data-lng="62" data-zoom="4">中亞與高加索</button>
+      <button type="button" class="filter-chip" data-region="europe" data-lat="51" data-lng="14" data-zoom="4">歐洲</button>
+      <button type="button" class="filter-chip" data-region="mena-africa" data-lat="12" data-lng="26" data-zoom="3">中東與非洲</button>
+      <button type="button" class="filter-chip" data-region="north-america" data-lat="42" data-lng="-98" data-zoom="3">北美</button>
+      <button type="button" class="filter-chip" data-region="latin-america" data-lat="-10" data-lng="-66" data-zoom="3">拉丁美洲</button>
+      <button type="button" class="filter-chip" data-region="oceania" data-lat="-22" data-lng="142" data-zoom="4">大洋洲</button>
+    </div>
+    <div class="area-map__meta">共 {{ mapped_loc_count }} 個地點 · 點擊數字標記查看相關單集與地圖</div>
+  </div>
 
-<script id="area-map-data" type="application/json">{ {{- area_map_json | replace: '</', '<\/' -}} }</script>
+  <div id="area-map" class="area-map__canvas" role="region" aria-label="世界地圖索引"></div>
+</div>
+
+<script id="area-map-data" type="application/json">[{{- area_map_json | replace: '</', '<\/' -}}]</script>
 
 <script>
-  (function () {
+(function () {
+  var TYPE_LABELS = { episode: 'PODCAST', map: 'MAP', post: 'POST' };
+  var mapsReady = false;
+  var initialized = false;
+
+  function createPinElement(count, label) {
+    var pin = document.createElement('div');
+    pin.className = 'map-pin' + (count >= 5 ? ' map-pin--lg' : (count >= 2 ? ' map-pin--md' : ''));
+    pin.title = label + '（' + count + ' 篇）';
+    pin.textContent = String(count);
+    return pin;
+  }
+
+  function createClusterElement(count) {
+    var el = document.createElement('div');
+    el.className = 'map-cluster' + (count >= 20 ? ' map-cluster--lg' : (count >= 8 ? ' map-cluster--md' : ''));
+    el.textContent = String(count);
+    return el;
+  }
+
+  function buildInfoContent(loc) {
+    var wrapper = document.createElement('div');
+    wrapper.className = 'map-popup';
+
+    var header = document.createElement('div');
+    header.className = 'map-popup__header';
+    var h3 = document.createElement('h3');
+    h3.className = 'map-popup__title';
+    h3.textContent = loc.name;
+    var cnt = document.createElement('span');
+    cnt.className = 'map-popup__count';
+    cnt.textContent = loc.items.length + ' 篇';
+    header.appendChild(h3);
+    header.appendChild(cnt);
+    wrapper.appendChild(header);
+
+    var list = document.createElement('ul');
+    list.className = 'map-popup__list';
+    loc.items.forEach(function (item) {
+      var li = document.createElement('li');
+      li.className = 'map-popup__item';
+
+      var badge = document.createElement('span');
+      var typeKey = TYPE_LABELS[item.type] ? item.type : 'post';
+      badge.className = 'search-badge search-badge--' + typeKey;
+      badge.textContent = TYPE_LABELS[typeKey];
+      li.appendChild(badge);
+
+      var a = document.createElement('a');
+      a.className = 'map-popup__link';
+      a.href = item.url;
+      a.textContent = item.title;
+      li.appendChild(a);
+
+      list.appendChild(li);
+    });
+    wrapper.appendChild(list);
+    return wrapper;
+  }
+
+  async function tryInit() {
+    if (initialized || !mapsReady || document.readyState === 'loading') return;
+    var mapEl = document.getElementById('area-map');
     var dataEl = document.getElementById('area-map-data');
-    if (!dataEl) return;
-    var mapData = {};
-    try {
-      mapData = JSON.parse(dataEl.textContent);
-    } catch (err) {
-      return;
+    if (!mapEl || !dataEl || !window.google || !google.maps) return;
+    initialized = true;
+
+    var locations = [];
+    try { locations = JSON.parse(dataEl.textContent); } catch (e) { return; }
+
+    var mapsLib = await google.maps.importLibrary('maps');
+    var markerLib = await google.maps.importLibrary('marker');
+    var MapClass = mapsLib.Map;
+    var InfoWindowClass = mapsLib.InfoWindow;
+    var AdvancedMarker = markerLib.AdvancedMarkerElement;
+
+    var map = new MapClass(mapEl, {
+      center: { lat: 25, lng: 15 },
+      zoom: 2,
+      minZoom: 2,
+      mapId: 'e44e2237b70f9e7ffd1f6f62',
+      gestureHandling: 'cooperative',
+      mapTypeControl: false,
+      streetViewControl: false
+    });
+
+    var infoWindow = new InfoWindowClass({ maxWidth: 340 });
+
+    var markers = locations.map(function (loc) {
+      var marker = new AdvancedMarker({
+        position: { lat: Number(loc.lat), lng: Number(loc.lon) },
+        title: loc.name,
+        content: createPinElement(loc.items.length, loc.name)
+      });
+
+      marker.addListener('gmp-click', function () {
+        infoWindow.setContent(buildInfoContent(loc));
+        infoWindow.open({ map: map, anchor: marker });
+      });
+
+      return marker;
+    });
+
+    if (window.markerClusterer && window.markerClusterer.MarkerClusterer) {
+      new window.markerClusterer.MarkerClusterer({
+        map: map,
+        markers: markers,
+        renderer: {
+          render: function (cluster) {
+            return new AdvancedMarker({
+              position: cluster.position,
+              content: createClusterElement(cluster.count),
+              zIndex: 1000 + cluster.count
+            });
+          }
+        }
+      });
+    } else {
+      markers.forEach(function (m) { m.map = map; });
     }
 
-    var infoWindow;
-    var mapEl = document.getElementById('area-map');
-    if (!mapEl) return;
-
-    mapEl.addEventListener('gmp-click', async function (e) {
-      var locId = e.target && e.target.dataset && e.target.dataset.loc;
-      if (!locId || !mapData[locId]) return;
-
-      var mapsLib = await google.maps.importLibrary("maps");
-      if (!infoWindow) {
-        infoWindow = new mapsLib.InfoWindow();
-      }
-
-      var entry = mapData[locId];
-      var wrapper = document.createElement('div');
-      var heading = document.createElement('h3');
-      heading.textContent = entry.name;
-      wrapper.appendChild(heading);
-
-      var list = document.createElement('p');
-      entry.items.forEach(function (item, index) {
-        if (index > 0) {
-          list.appendChild(document.createElement('br'));
-        }
-        var link = document.createElement('a');
-        link.href = item.url;
-        link.textContent = item.title;
-        list.appendChild(link);
+    var regionBtns = Array.prototype.slice.call(document.querySelectorAll('.area-map__regions [data-region]'));
+    regionBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var lat = parseFloat(btn.getAttribute('data-lat'));
+        var lng = parseFloat(btn.getAttribute('data-lng'));
+        var zoom = parseInt(btn.getAttribute('data-zoom'), 10);
+        infoWindow.close();
+        map.panTo({ lat: lat, lng: lng });
+        map.setZoom(zoom);
+        regionBtns.forEach(function (b) { b.classList.toggle('is-active', b === btn); });
       });
-      wrapper.appendChild(list);
-
-      infoWindow.setContent(wrapper);
-      infoWindow.open({ anchor: e.target });
     });
-  })();
+  }
+
+  window.initLtsojAreaMap = function () {
+    mapsReady = true;
+    tryInit();
+  };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', tryInit);
+  }
+  window.addEventListener('load', tryInit);
+})();
 </script>
 
-<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyC1a5Qt70mQ9GzIX6uSgvLHHHeo6l4uLoo&libraries=maps,marker" defer></script>
+<script src="https://unpkg.com/@googlemaps/markerclusterer@2.5.3/dist/index.min.js" defer></script>
+<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyC1a5Qt70mQ9GzIX6uSgvLHHHeo6l4uLoo&libraries=maps,marker&loading=async&callback=initLtsojAreaMap" async defer></script>
