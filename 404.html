@@ -1,25 +1,19 @@
 ---
 permalink: /404.html
 layout: page
+sitemap: false
 ---
 
-<style type="text/css" media="screen">
-  .container {
-    margin: 10px auto;
-    max-width: 600px;
-    text-align: center;
-  }
-  h1 {
-    margin: 30px 0;
-    font-size: 4em;
-    line-height: 1;
-    letter-spacing: -1px;
-  }
-</style>
-
-<div class="container">
-  <h1>404</h1>
-
-  <p><strong>Page not found :(</strong></p>
-  <p>The requested page could not be found.</p>
+<div class="not-found-container">
+  <p class="not-found-code">404</p>
+  <h1>找不到頁面</h1>
+  <p><strong>您要找的頁面似乎不在這裡，可能已被移動或網址有誤。</strong></p>
+  <p>您可以從下方快速前往其他區域，或使用站內搜尋尋找相關單集與地圖：</p>
+  <ul class="not-found-links">
+    <li><a class="btn" href="{{ '/' | relative_url }}">回到首頁</a></li>
+    <li><a class="btn" href="{{ '/episodes/' | relative_url }}">全部單集</a></li>
+    <li><a class="btn" href="{{ '/maps/' | relative_url }}">地圖</a></li>
+    <li><a class="btn" href="{{ '/posts/' | relative_url }}">文章</a></li>
+    <li><button type="button" class="btn not-found-search-btn" onclick="var t=document.querySelector('.search-toggle');if(t)t.click();">站內搜尋</button></li>
+  </ul>
 </div>

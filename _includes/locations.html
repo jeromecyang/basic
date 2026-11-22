@@ -1,24 +1,36 @@
+{%- assign first_location = site.data.locations | where_exp: "item", "page.locations contains item.location" | first -%}
+{%- if first_location -%}
 <p>
-  {% assign first_location = site.data.locations | where_exp: "item", "page.locations contains item.location" | first %}
-  {% if first_location %}
-    <gmp-map center="{{ first_location.lat }}, {{ first_location.lon }}" zoom="4" map-id="e44e2237b70f9e7ffd1f6f62" style="height: 400px">
-    {% for location in site.data.locations %}
-      {% if page.locations contains location.location %}
-        <gmp-advanced-marker position="{{ location.lat }}, {{ location.lon }}" data-name="{{ location.zh-tw }} {{ location.en }}" gmp-clickable></gmp-advanced-marker>
-      {% endif %}
-    {% endfor %}
-    </gmp-map>
-  {% endif %}
+  <gmp-map id="episode-locations-map" center="{{ first_location.lat }}, {{ first_location.lon }}" zoom="4" map-id="e44e2237b70f9e7ffd1f6f62" style="height: 400px">
+  {%- for location in site.data.locations -%}
+    {%- if page.locations contains location.location -%}
+      <gmp-advanced-marker position="{{ location.lat }}, {{ location.lon }}" data-name="{{ location.zh-tw | append: ' ' | append: location.en | strip | escape }}" gmp-clickable></gmp-advanced-marker>
+    {%- endif -%}
+  {%- endfor -%}
+  </gmp-map>
 </p>
 
 <script>
-  document.addEventListener('gmp-click', async (e) => {
-    const { InfoWindow } = await google.maps.importLibrary("maps");
-    const infoWindow = new InfoWindow({
-      content: `<h3>${e.target.dataset.name}</h3>`
+  (function () {
+    var mapEl = document.getElementById('episode-locations-map');
+    if (!mapEl) return;
+    var infoWindow;
+
+    mapEl.addEventListener('gmp-click', async function (e) {
+      var name = e.target && e.target.dataset && e.target.dataset.name;
+      if (!name) return;
+
+      var mapsLib = await google.maps.importLibrary("maps");
+      if (!infoWindow) {
+        infoWindow = new mapsLib.InfoWindow();
+      }
+      var heading = document.createElement('h3');
+      heading.textContent = name;
+      infoWindow.setContent(heading);
+      infoWindow.open({ anchor: e.target });
     });
-    infoWindow.open({ anchor: e.target });
-  });
+  })();
 </script>
 
 <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyC1a5Qt70mQ9GzIX6uSgvLHHHeo6l4uLoo&libraries=maps,marker" defer></script>
+{%- endif -%}

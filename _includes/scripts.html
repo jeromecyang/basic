@@ -1,0 +1,222 @@
+{%- if site.footer_scripts -%}
+  {%- for script in site.footer_scripts -%}
+    {%- if script contains "://" -%}
+      {%- capture script_path %}{{ script }}{% endcapture -%}
+    {%- else -%}
+      {%- capture script_path %}{{ script | relative_url }}{% endcapture -%}
+    {%- endif -%}
+    <script src="{{ script_path }}"></script>
+  {%- endfor -%}
+{%- else -%}
+  <script async src="{{ '/assets/javascripts/main.js' | relative_url }}"></script>
+{%- endif -%}
+
+{%- if site.search -%}
+<script>
+(function () {
+  var SEARCH_INDEX_URL = {{ '/search.json' | relative_url | jsonify }};
+  var RESULTS_FOUND_LABEL = {{ site.data.theme.t.results_found | default: '個符合結果' | jsonify }};
+  var TYPE_LABELS = {
+    episode: 'PODCAST',
+    map: 'MAP',
+    post: 'POST',
+    page: 'PAGE'
+  };
+
+  var indexData = null;
+  var loadingPromise = null;
+  var debounceTimer = null;
+
+  function normalizeText(str) {
+    if (!str) return '';
+    return str.normalize ? str.normalize('NFKC').toLowerCase() : str.toLowerCase();
+  }
+
+  function loadIndex() {
+    if (indexData) return Promise.resolve(indexData);
+    if (!loadingPromise) {
+      loadingPromise = fetch(SEARCH_INDEX_URL)
+        .then(function (res) {
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          return res.json();
+        })
+        .then(function (items) {
+          indexData = items.map(function (item) {
+            return {
+              raw: item,
+              title: normalizeText(item.title),
+              locations: normalizeText(item.locations),
+              guests: normalizeText(item.guests),
+              tags: normalizeText(item.tags),
+              excerpt: normalizeText(item.excerpt)
+            };
+          });
+          return indexData;
+        })
+        .catch(function (err) {
+          loadingPromise = null;
+          throw err;
+        });
+    }
+    return loadingPromise;
+  }
+
+  function scoreItem(entry, terms, fullQuery) {
+    var score = 0;
+    for (var i = 0; i < terms.length; i++) {
+      var term = terms[i];
+      var termScore = 0;
+      if (entry.title.indexOf(term) !== -1) termScore += 100;
+      if (entry.locations.indexOf(term) !== -1) termScore += 45;
+      if (entry.guests.indexOf(term) !== -1) termScore += 40;
+      if (entry.tags.indexOf(term) !== -1) termScore += 30;
+      if (entry.excerpt.indexOf(term) !== -1) termScore += 15;
+      if (termScore === 0) return 0;
+      score += termScore;
+    }
+    if (entry.title.indexOf(fullQuery) !== -1) score += 50;
+    return score;
+  }
+
+  function renderResults(container, matches) {
+    container.textContent = '';
+
+    var countEl = document.createElement('p');
+    countEl.id = 'results-count';
+    countEl.className = 'results-found';
+    countEl.textContent = matches.length + ' ' + RESULTS_FOUND_LABEL;
+    container.appendChild(countEl);
+
+    var frag = document.createDocumentFragment();
+    var limit = Math.min(matches.length, 50);
+
+    for (var i = 0; i < limit; i++) {
+      var item = matches[i].item.raw;
+      var article = document.createElement('article');
+      article.className = 'entry';
+
+      var meta = document.createElement('div');
+      meta.className = 'search-result-meta';
+
+      var badge = document.createElement('span');
+      var typeKey = TYPE_LABELS[item.type] ? item.type : 'post';
+      badge.className = 'search-badge search-badge--' + typeKey;
+      badge.textContent = TYPE_LABELS[typeKey];
+      meta.appendChild(badge);
+
+      if (item.date) {
+        var dateEl = document.createElement('time');
+        dateEl.className = 'search-result-date';
+        dateEl.setAttribute('datetime', item.date);
+        dateEl.textContent = item.date;
+        meta.appendChild(dateEl);
+      }
+
+      var titleEl = document.createElement('h3');
+      titleEl.className = 'entry-title';
+      var link = document.createElement('a');
+      link.href = item.url;
+      link.textContent = item.title;
+      titleEl.appendChild(link);
+
+      article.appendChild(meta);
+      article.appendChild(titleEl);
+
+      if (item.excerpt) {
+        var excerptWrap = document.createElement('div');
+        excerptWrap.className = 'entry-excerpt';
+        var p = document.createElement('p');
+        p.textContent = item.excerpt;
+        excerptWrap.appendChild(p);
+        article.appendChild(excerptWrap);
+      }
+
+      frag.appendChild(article);
+    }
+
+    if (matches.length > limit) {
+      var note = document.createElement('p');
+      note.className = 'search-limit-note';
+      note.textContent = '顯示前 ' + limit + ' 筆結果，請輸入更精確的關鍵字縮小範圍。';
+      frag.appendChild(note);
+    }
+
+    container.appendChild(frag);
+  }
+
+  function runSearch(inputEl, resultsEl) {
+    var rawQuery = inputEl.value.trim();
+    if (!rawQuery) {
+      resultsEl.textContent = '';
+      return;
+    }
+
+    var fullQuery = normalizeText(rawQuery);
+    var terms = fullQuery.split(/\s+/).filter(Boolean);
+    if (!terms.length) {
+      resultsEl.textContent = '';
+      return;
+    }
+
+    if (!indexData) {
+      resultsEl.textContent = '載入搜尋資料中…';
+    }
+
+    loadIndex()
+      .then(function (items) {
+        if (normalizeText(inputEl.value.trim()) !== fullQuery) return;
+        var matches = [];
+        for (var i = 0; i < items.length; i++) {
+          var score = scoreItem(items[i], terms, fullQuery);
+          if (score > 0) {
+            matches.push({ item: items[i], score: score });
+          }
+        }
+        matches.sort(function (a, b) {
+          if (b.score !== a.score) return b.score - a.score;
+          return (b.item.raw.date || '').localeCompare(a.item.raw.date || '');
+        });
+        renderResults(resultsEl, matches);
+      })
+      .catch(function () {
+        resultsEl.textContent = '搜尋資料載入失敗，請稍後再試。';
+      });
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    var inputEl = document.getElementById('search');
+    var resultsEl = document.getElementById('results');
+    var toggleEl = document.querySelector('.search-toggle');
+    if (!inputEl || !resultsEl) return;
+
+    if (toggleEl) {
+      toggleEl.addEventListener('click', function () {
+        loadIndex().catch(function () {});
+      });
+    }
+
+    inputEl.addEventListener('focus', function () {
+      loadIndex().catch(function () {});
+    });
+
+    inputEl.addEventListener('input', function () {
+      clearTimeout(debounceTimer);
+      debounceTimer = setTimeout(function () {
+        runSearch(inputEl, resultsEl);
+      }, 150);
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        var searchContent = document.querySelector('.search-content');
+        var initialContent = document.querySelector('.initial-content');
+        if (searchContent && searchContent.classList.contains('is--visible')) {
+          searchContent.classList.remove('is--visible');
+          if (initialContent) initialContent.classList.remove('is--hidden');
+        }
+      }
+    });
+  });
+})();
+</script>
+{%- endif -%}

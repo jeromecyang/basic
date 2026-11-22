@@ -1,0 +1,50 @@
+---
+layout: null
+sitemap: false
+---
+{%- assign loc_map = site.data.locations -%}
+{%- assign about_page = site.pages | where: "url", "/about/" | first -%}
+[
+{%- for post in site.posts -%}
+  {%- assign post_type = post.layout | default: "post" -%}
+  {%- capture loc_names -%}
+    {%- if post.locations -%}
+      {%- for loc_id in post.locations -%}
+        {%- assign loc_obj = loc_map | where: "location", loc_id | first -%}
+        {%- if loc_obj -%}{{ loc_obj.zh-tw }} {{ loc_obj.en }} {% endif -%}
+      {%- endfor -%}
+    {%- endif -%}
+  {%- endcapture -%}
+  {%- capture guest_names -%}
+    {%- if post.guests -%}
+      {%- for g_slug in post.guests -%}
+        {%- assign g_obj = site.guests | where: "slug", g_slug | first -%}
+        {%- if g_obj -%}{{ g_obj.title }} {{ g_obj.subtitle }} {% endif -%}
+      {%- endfor -%}
+    {%- endif -%}
+  {%- endcapture -%}
+  {%- assign raw_excerpt = post.excerpt | default: post.content | strip_html | normalize_whitespace | truncate: 120 -%}
+  {
+    "title": {{ post.title | strip_html | normalize_whitespace | jsonify }},
+    "url": {{ post.url | relative_url | jsonify }},
+    "type": {{ post_type | jsonify }},
+    "date": {{ post.date | date: "%Y-%m-%d" | jsonify }},
+    "excerpt": {{ raw_excerpt | jsonify }},
+    "tags": {{ post.tags | join: " " | jsonify }},
+    "locations": {{ loc_names | strip | jsonify }},
+    "guests": {{ guest_names | strip | jsonify }}
+  }{% unless forloop.last and about_page == nil %},{% endunless %}
+{%- endfor -%}
+{%- if about_page -%}
+  {
+    "title": {{ about_page.title | strip_html | normalize_whitespace | jsonify }},
+    "url": {{ about_page.url | relative_url | jsonify }},
+    "type": "page",
+    "date": "",
+    "excerpt": {{ about_page.content | strip_html | normalize_whitespace | truncate: 120 | jsonify }},
+    "tags": "",
+    "locations": "",
+    "guests": ""
+  }
+{%- endif -%}
+]

@@ -10,9 +10,9 @@
       {% if post.image.thumbnail or post.image %}
         {% assign entry_image = post.image.thumbnail | default: post.image | relative_url | escape %}
         {% if entry_image contains 'imgur.com' %}
-          <img src="{{ entry_image | replace: '.png', 'b.png' | replace: '.jpg', 'b.jpg' }}" alt="">
+          <img src="{{ entry_image | replace: '.png', 'b.png' | replace: '.jpg', 'b.jpg' }}" alt="" loading="lazy">
         {% else %}
-          <img src="{{ entry_image }}" alt="">
+          <img src="{{ entry_image }}" alt="" loading="lazy">
         {% endif %}
       {% endif %}
     </div>
@@ -21,7 +21,8 @@
         <a href="{{ post.url | relative_url }}" rel="bookmark">{{ title }}</a>
       </h3>
       {% if post.date %}
-        <div class="entry-meta"><span class="icon">{% include icon-calendar.svg %}</span><time class="entry-time" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time></div>
+        {% assign date_format = site.date_format | default: "%Y年%-m月%-d日" %}
+        <div class="entry-meta"><span class="icon">{% include icon-calendar.svg %}</span><time class="entry-time" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: date_format }}</time></div>
       {% endif %}
       {% if post.excerpt %}
         <div class="entry-excerpt">{{ post.excerpt | strip_html }}</div>

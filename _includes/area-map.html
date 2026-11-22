@@ -1,44 +1,77 @@
-<p>
-  <gmp-map center="30,0" zoom="2" map-id="e44e2237b70f9e7ffd1f6f62" style="height: 400px">
-  {% for location in site.data.locations %}
-    {% assign location_posts = "" | split: "|" %}
-    {% for post in site.posts %}
-      {% if post.locations contains location.location %}
-        {% assign location_posts = location_posts | push: post | uniq %}
-      {% endif %}
-    {% endfor %}
-    {% if location_posts.size > 0 %}
+{%- assign first_loc_entry = true -%}
+{%- capture area_map_markers -%}
+  {%- for location in site.data.locations -%}
+    {%- assign location_posts = "" | split: "|" -%}
+    {%- for post in site.posts -%}
+      {%- if post.locations contains location.location -%}
+        {%- assign location_posts = location_posts | push: post | uniq -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- if location_posts.size > 0 -%}
       <gmp-advanced-marker
         position="{{ location.lat }}, {{ location.lon }}"
-        data-name="{{ location.zh-tw }} {{ location.en }}"
-        data-items="{{ location_posts | map: 'title' | join: '$' }}"
-        data-links="{{ location_posts | map: 'url' | join: '$' }}"
+        data-loc="{{ location.location | escape }}"
         gmp-clickable></gmp-advanced-marker>
-    {% endif %}
-  {% endfor %}
+      {%- capture area_map_json -%}{{ area_map_json }}{%- unless first_loc_entry -%},{%- endunless -%}{{ location.location | jsonify }}:{"name":{{ location.zh-tw | append: " " | append: location.en | strip | jsonify }},"items":[{%- for p in location_posts -%}{"title":{{ p.title | jsonify }},"url":{{ p.url | relative_url | jsonify }}}{% unless forloop.last %},{% endunless %}{%- endfor -%}]}{%- endcapture -%}
+      {%- assign first_loc_entry = false -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endcapture -%}
+
+<p>
+  <gmp-map id="area-map" center="30,0" zoom="2" map-id="e44e2237b70f9e7ffd1f6f62" style="height: 400px">
+    {{ area_map_markers }}
   </gmp-map>
 </p>
 
+<script id="area-map-data" type="application/json">{ {{- area_map_json | replace: '</', '<\/' -}} }</script>
+
 <script>
-  let infoWindow; // 1. Declare a persistent variable outside the listener
-
-  document.addEventListener('gmp-click', async (e) => {
-    const { InfoWindow } = await google.maps.importLibrary("maps");
-
-    // 2. Create the InfoWindow only if it doesn't exist yet
-    if (!infoWindow) {
-      infoWindow = new InfoWindow();
+  (function () {
+    var dataEl = document.getElementById('area-map-data');
+    if (!dataEl) return;
+    var mapData = {};
+    try {
+      mapData = JSON.parse(dataEl.textContent);
+    } catch (err) {
+      return;
     }
 
-    const titles = e.target.dataset.items.split('$');
-    const links = e.target.dataset.links.split('$')
-      .map((link, index) => `<a href="${link}">${titles[index]}</a>`)
-      .join('<br>');
+    var infoWindow;
+    var mapEl = document.getElementById('area-map');
+    if (!mapEl) return;
 
-    // 3. Update the existing window with new content and open it on the new anchor
-    infoWindow.setContent(`<h3>${e.target.dataset.name}</h3><p>${links}</p>`);
-    infoWindow.open({ anchor: e.target });
-  });
+    mapEl.addEventListener('gmp-click', async function (e) {
+      var locId = e.target && e.target.dataset && e.target.dataset.loc;
+      if (!locId || !mapData[locId]) return;
+
+      var mapsLib = await google.maps.importLibrary("maps");
+      if (!infoWindow) {
+        infoWindow = new mapsLib.InfoWindow();
+      }
+
+      var entry = mapData[locId];
+      var wrapper = document.createElement('div');
+      var heading = document.createElement('h3');
+      heading.textContent = entry.name;
+      wrapper.appendChild(heading);
+
+      var list = document.createElement('p');
+      entry.items.forEach(function (item, index) {
+        if (index > 0) {
+          list.appendChild(document.createElement('br'));
+        }
+        var link = document.createElement('a');
+        link.href = item.url;
+        link.textContent = item.title;
+        list.appendChild(link);
+      });
+      wrapper.appendChild(list);
+
+      infoWindow.setContent(wrapper);
+      infoWindow.open({ anchor: e.target });
+    });
+  })();
 </script>
 
 <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyC1a5Qt70mQ9GzIX6uSgvLHHHeo6l4uLoo&libraries=maps,marker" defer></script>

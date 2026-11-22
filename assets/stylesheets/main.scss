@@ -68,3 +68,89 @@
     font-size: 0.9rem;
   }
 }
+
+.search-result-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.search-badge {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 8px;
+  font-size: 0.72rem;
+  font-weight: bold;
+  color: #fff;
+  background: #00838a;
+  letter-spacing: 0.03em;
+
+  &--episode {
+    background: #da6f41;
+  }
+
+  &--map {
+    background: #be2596;
+  }
+
+  &--post {
+    background: #00838a;
+  }
+
+  &--page {
+    background: #555;
+  }
+}
+
+.search-limit-note {
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.not-found-container {
+  margin: 1rem auto 2rem;
+  max-width: 600px;
+  text-align: center;
+}
+
+.not-found-code {
+  margin: 1rem 0;
+  font-size: 4rem;
+  font-weight: bold;
+  line-height: 1;
+  letter-spacing: -1px;
+  color: tomato;
+}
+
+.not-found-links {
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+
+  li {
+    margin: 0;
+  }
+
+  .btn {
+    background: tomato;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+
+    &:hover {
+      background: tint(tomato, 20%);
+    }
+
+    &:focus {
+      background: shade(tomato, 20%);
+    }
+  }
+}
