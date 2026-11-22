@@ -45,6 +45,18 @@ sitemap: false
     "tags": "",
     "locations": "",
     "guests": ""
-  }
+  }{% if site.guests.size > 0 %},{% endif %}
 {%- endif -%}
+{%- for guest in site.guests -%}
+  {
+    "title": {{ guest.title | strip_html | normalize_whitespace | jsonify }},
+    "url": {{ guest.url | relative_url | jsonify }},
+    "type": "guest",
+    "date": "",
+    "excerpt": {{ guest.content | strip_html | normalize_whitespace | truncate: 120 | jsonify }},
+    "tags": "",
+    "locations": "",
+    "guests": {{ guest.subtitle | default: "" | strip_html | normalize_whitespace | jsonify }}
+  }{% unless forloop.last %},{% endunless %}
+{%- endfor -%}
 ]

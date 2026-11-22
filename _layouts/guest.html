@@ -1,0 +1,53 @@
+---
+layout: page
+---
+
+{%- assign guest_episodes = "" | split: "|" -%}
+{%- for post in site.posts -%}
+  {%- if post.guests contains page.slug -%}
+    {%- assign guest_episodes = guest_episodes | push: post -%}
+  {%- endif -%}
+{%- endfor -%}
+
+<div class="guest-profile">
+  <div class="guest-profile__header">
+    <div class="guest-profile__avatar">
+      {%- if page.image and page.image != '' -%}
+        <img src="{{ page.image }}" alt="{{ page.title | escape }}">
+      {%- else -%}
+        <span class="guest-avatar-fallback" aria-hidden="true">{{ page.title | slice: 0, 1 }}</span>
+      {%- endif -%}
+    </div>
+    <div class="guest-profile__info">
+      {%- if page.subtitle and page.subtitle != '' -%}
+        <p class="guest-profile__subtitle">{{ page.subtitle }}</p>
+      {%- endif -%}
+      <p class="guest-profile__count">參與節目：{{ guest_episodes.size }} 集</p>
+      {%- if page.website or page.facebook or page.instagram or page.youtube -%}
+        <div class="guest-profile__links">
+          {%- if page.website %}<a href="{{ page.website }}" target="_blank" rel="noopener noreferrer" aria-label="網站"><span class="icon">{% include icon-website.svg %}</span> 網站</a>{% endif -%}
+          {%- if page.facebook %}<a href="{{ page.facebook }}" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><span class="icon">{% include icon-facebook.svg %}</span> Facebook</a>{% endif -%}
+          {%- if page.instagram %}<a href="{{ page.instagram }}" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><span class="icon">{% include icon-instagram.svg %}</span> Instagram</a>{% endif -%}
+          {%- if page.youtube %}<a href="{{ page.youtube }}" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><span class="icon">{% include icon-youtube.svg %}</span> YouTube</a>{% endif -%}
+        </div>
+      {%- endif -%}
+    </div>
+  </div>
+
+  <div class="guest-profile__bio">
+    {{ content }}
+  </div>
+</div>
+
+{%- if guest_episodes.size > 0 -%}
+  <section class="guest-episodes" aria-label="參與單集">
+    <h2>參與單集（{{ guest_episodes.size }}）</h2>
+    <div class="entries">
+      {%- for post in guest_episodes -%}
+        {% include entry.html %}
+      {%- endfor -%}
+    </div>
+  </section>
+{%- endif -%}
+
+<p class="guest-back-link"><a href="{{ '/guests/' | relative_url }}">← 返回所有來賓一覽</a></p>

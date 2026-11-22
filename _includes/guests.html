@@ -1,14 +1,21 @@
 {% for guest_name in page.guests %}
   {% assign guest = site.guests | where: "slug", guest_name | first %}
   {% if guest %}
-    <h2>本集來賓：{{guest.title}} {{guest.subtitle}}</h2>
-    <p><img src="{{guest.image}}" alt="{{guest.title}}" style="width: 200px; height: auto;" loading="lazy"></p>
-    <h3>
-      {% if guest.website %}<a href="{{ guest.website }}"><span class="icon">{% include icon-website.svg %}</span></a>{% endif %}
-      {% if guest.facebook %}<a href="{{ guest.facebook }}"><span class="icon">{% include icon-facebook.svg %}</span></a>{% endif %}
-      {% if guest.instagram %}<a href="{{ guest.instagram }}"><span class="icon">{% include icon-instagram.svg %}</span></a>{% endif %}
-      {% if guest.youtube %}<a href="{{ guest.youtube }}"><span class="icon">{% include icon-youtube.svg %}</span></a>{% endif %}
-    </h3>
-    <p>{{guest.content | markdownify}}</p>
+    <section class="episode-guest">
+      <h2>本集來賓：<a href="{{ guest.url | relative_url }}">{{ guest.title }}</a>{% if guest.subtitle and guest.subtitle != '' %} <span class="episode-guest__subtitle">{{ guest.subtitle }}</span>{% endif %}</h2>
+      {% if guest.image and guest.image != '' %}
+        <p><a href="{{ guest.url | relative_url }}"><img src="{{ guest.image }}" alt="{{ guest.title | escape }}" style="width: 200px; height: auto;" loading="lazy"></a></p>
+      {% endif %}
+      {% if guest.website or guest.facebook or guest.instagram or guest.youtube %}
+        <h3>
+          {% if guest.website %}<a href="{{ guest.website }}" target="_blank" rel="noopener noreferrer" aria-label="網站"><span class="icon">{% include icon-website.svg %}</span></a>{% endif %}
+          {% if guest.facebook %}<a href="{{ guest.facebook }}" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><span class="icon">{% include icon-facebook.svg %}</span></a>{% endif %}
+          {% if guest.instagram %}<a href="{{ guest.instagram }}" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><span class="icon">{% include icon-instagram.svg %}</span></a>{% endif %}
+          {% if guest.youtube %}<a href="{{ guest.youtube }}" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><span class="icon">{% include icon-youtube.svg %}</span></a>{% endif %}
+        </h3>
+      {% endif %}
+      <p>{{ guest.content | markdownify }}</p>
+      <p class="episode-guest__more"><a href="{{ guest.url | relative_url }}">查看 {{ guest.title }} 的來賓專頁與參與單集 →</a></p>
+    </section>
   {% endif %}
 {% endfor %}

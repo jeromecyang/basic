@@ -24,7 +24,7 @@
       {% if page.tags and page.tags.size > 0 %}
         <div class="entry-tags" aria-label="標籤">
           {% for tag in page.tags %}
-            <a href="#search={{ tag | uri_escape }}" class="tag-pill" data-search-tag="{{ tag | escape }}">#{{ tag }}</a>
+            <a href="{{ '/topics/' | relative_url }}#{{ tag | uri_escape }}" class="tag-pill">#{{ tag }}</a>
           {% endfor %}
         </div>
       {% endif %}

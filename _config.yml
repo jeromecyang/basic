@@ -70,7 +70,16 @@ plugins:
 #   - vendor/ruby/
 
 collections:
-  - guests
+  guests:
+    output: true
+    permalink: /guests/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: "guests"
+    values:
+      layout: guest
 
 search: true
 future: true

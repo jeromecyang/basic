@@ -34,7 +34,7 @@
       {% if post.tags and post.tags.size > 0 %}
         <div class="entry-tags entry-tags--compact">
           {% for tag in post.tags limit: 3 %}
-            <a href="#search={{ tag | uri_escape }}" class="tag-pill tag-pill--sm" data-search-tag="{{ tag | escape }}">#{{ tag }}</a>
+            <a href="{{ '/topics/' | relative_url }}#{{ tag | uri_escape }}" class="tag-pill tag-pill--sm">#{{ tag }}</a>
           {% endfor %}
         </div>
       {% endif %}
