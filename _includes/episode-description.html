@@ -24,6 +24,5 @@
 </p>
 {{timeline}}
 
-{% assign padded_id = episode.episode | append: '' | prepend: '000' | slice: -3, 3 %}
-{% if episode.episode %}Show note <a href="https://ltsoj.com/podcast-ep{{padded_id}}">https://ltsoj.com/podcast-ep{{padded_id}}</a><br>{% endif %}
+{% if episode.url %}{% assign show_note_url = episode.url | absolute_url %}Show note <a href="{{ show_note_url }}">{{ show_note_url }}</a><br>{% endif %}
 {% include contact.html %}
