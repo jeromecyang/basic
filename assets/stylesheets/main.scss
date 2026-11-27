@@ -79,7 +79,7 @@ main > .inner,
 }
 
 .intro-image {
-  max-height: 400px;
+  max-height: 200px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -112,8 +112,8 @@ main > .inner,
 
 .layout--home {
   .intro {
-    padding: 4.5rem 0;
     background: linear-gradient(135deg, rgba(18, 22, 30, 0.72), rgba(18, 22, 30, 0.5)), url('https://i.imgur.com/gYG4pwA.png') center / cover no-repeat;
+    margin-top: 0;
 
     @media (max-width: 640px) {
       padding: 2.75rem 0;
