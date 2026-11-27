@@ -28,6 +28,7 @@ description: "《旅行熱炒店：世界地理人文探索頻道》是一個從
 thumbnail: https://i.imgur.com/BZpD6XW.jpg
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://ltsoj.com"
+timezone: UTC
 date_format: "%Y年%-m月%-d日"
 
 social:

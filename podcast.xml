@@ -39,7 +39,11 @@ layout: null
       <itunes:author>{{ site.author | xml_escape }}</itunes:author>
       <itunes:image href="{% include podcast-image-url.html url=episode.image %}"/>
       <enclosure type="audio/mpeg" url="https://jeromecyang.github.io/{{ episode.filepath | xml_escape }}" length="{{ episode.filesize | default: 392741 }}"/>
-      <guid isPermaLink="false">{{ episode.guid | xml_escape }}</guid>
+      {%- assign ep_guid = episode.guid -%}
+      {%- unless ep_guid -%}
+        {%- assign ep_guid = 'GUID-' | append: episode.episode -%}
+      {%- endunless %}
+      <guid isPermaLink="false">{{ ep_guid | xml_escape }}</guid>
       <link>{{ episode.url | absolute_url | xml_escape }}</link>
       <pubDate>{{ episode.date | date_to_rfc822 }}</pubDate>
       <itunes:duration>{{ episode.duration | xml_escape }}</itunes:duration>
