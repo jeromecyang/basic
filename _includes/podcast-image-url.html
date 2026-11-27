@@ -1,0 +1,15 @@
+{%- assign img_url = include.url -%}
+{%- if img_url contains 'ik.imagekit.io/' -%}
+  {%- unless img_url contains '/tr:' or img_url contains 'tr=' -%}
+    {%- assign img_parts = img_url | split: '/' -%}
+    {%- assign ik_prefix = img_parts[0] | append: '//' | append: img_parts[2] | append: '/' | append: img_parts[3] | append: '/' -%}
+    {%- assign ik_rest = img_url | remove_first: ik_prefix -%}
+    {%- assign img_lower = img_url | downcase -%}
+    {%- if img_lower contains '.png' -%}
+      {%- assign img_url = ik_prefix | append: 'tr:f-png/' | append: ik_rest -%}
+    {%- else -%}
+      {%- assign img_url = ik_prefix | append: 'tr:f-jpg,q-85/' | append: ik_rest -%}
+    {%- endif -%}
+  {%- endunless -%}
+{%- endif -%}
+{{- img_url | xml_escape -}}

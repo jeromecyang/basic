@@ -18,7 +18,7 @@ layout: null
     <itunes:author>{{ site.subtitle | xml_escape }}</itunes:author>
     <description><![CDATA[{% include podcast-intro.html %}]]></description>
     <image>
-      <url>{{ site.thumbnail | xml_escape }}</url>
+      <url>{% include podcast-image-url.html url=site.thumbnail %}</url>
       <title>{{ site.title | xml_escape }}</title>
       <link>{{ site.website | xml_escape }}</link>
     </image>
@@ -26,13 +26,13 @@ layout: null
       <itunes:name>{{ site.author | xml_escape }}</itunes:name>
       <itunes:email>{{ site.email | xml_escape }}</itunes:email>
     </itunes:owner>
-    <itunes:image href="{{ site.thumbnail | xml_escape }}" />
+    <itunes:image href="{% include podcast-image-url.html url=site.thumbnail %}" />
   {%- assign episodes = site.posts | where: 'layout', 'episode' -%}
   {%- for episode in episodes %}
     <item>
       <title>{{ episode.title | xml_escape }}</title>
       <itunes:author>{{ site.author | xml_escape }}</itunes:author>
-      <itunes:image href="{{ episode.image | xml_escape }}"/>
+      <itunes:image href="{% include podcast-image-url.html url=episode.image %}"/>
       <enclosure type="audio/mpeg" url="https://jeromecyang.github.io/{{ episode.filepath | xml_escape }}" length="{{ episode.filesize | default: 392741 }}"/>
       <guid isPermaLink="false">{{ episode.guid | xml_escape }}</guid>
       <link>{{ episode.url | absolute_url | xml_escape }}</link>
