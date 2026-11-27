@@ -3,18 +3,24 @@ layout: null
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"
+  xmlns:atom="http://www.w3.org/2005/Atom"
   xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:podcast="https://podcastindex.org/namespace/1.0"
   xmlns:psc="http://podlove.org/simple-chapters">
   <channel>
     <title>{{ site.title | xml_escape }}</title>
     <link>{{ site.website | xml_escape }}</link>
+    <atom:link href="{{ '/podcast.xml' | absolute_url | xml_escape }}" rel="self" type="application/rss+xml" />
     <language>zh-tw</language>
+    <lastBuildDate>{{ site.time | date_to_rfc822 }}</lastBuildDate>
     <copyright>℗ &amp; © {{ site.time | date: "%Y" }} {{ site.author | xml_escape }}</copyright>
     <itunes:category text="Society &amp; Culture">
       <itunes:category text="Places &amp; Travel" />
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
     <itunes:author>{{ site.subtitle | xml_escape }}</itunes:author>
+    <podcast:locked owner="{{ site.email | xml_escape }}">yes</podcast:locked>
     <description><![CDATA[{% include podcast-intro.html %}]]></description>
     <image>
       <url>{% include podcast-image-url.html url=site.thumbnail %}</url>
@@ -37,6 +43,19 @@ layout: null
       <link>{{ episode.url | absolute_url | xml_escape }}</link>
       <pubDate>{{ episode.date | date_to_rfc822 }}</pubDate>
       <itunes:duration>{{ episode.duration | xml_escape }}</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      {%- assign ep_num_str = episode.episode | append: '' -%}
+      {%- assign ep_num = episode.episode | plus: 0 -%}
+      {%- if ep_num_str == '0' %}
+      <itunes:episodeType>trailer</itunes:episodeType>
+      {%- elsif ep_num > 0 and ep_num_str contains '.' %}
+      <itunes:episodeType>bonus</itunes:episodeType>
+      {%- elsif ep_num > 0 %}
+      <itunes:episode>{{ ep_num }}</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      {%- else %}
+      <itunes:episodeType>bonus</itunes:episodeType>
+      {%- endif %}
       <description><![CDATA[{% include episode-description.html %}]]></description>
       {%- capture chapters_xml -%}
         {%- for point in episode.timeline -%}
