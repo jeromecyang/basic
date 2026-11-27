@@ -14,7 +14,6 @@ layout: null
       <itunes:category text="Places &amp; Travel" />
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:subtitle>{{ site.subtitle | xml_escape }}</itunes:subtitle>
     <itunes:author>{{ site.subtitle | xml_escape }}</itunes:author>
     <description><![CDATA[{% include podcast-intro.html %}]]></description>
     <image>
@@ -36,7 +35,7 @@ layout: null
       <enclosure type="audio/mpeg" url="https://jeromecyang.github.io/{{ episode.filepath | xml_escape }}" length="{{ episode.filesize | default: 392741 }}"/>
       <guid isPermaLink="false">{{ episode.guid | xml_escape }}</guid>
       <link>{{ episode.url | absolute_url | xml_escape }}</link>
-      <pubDate>{{ episode.date | date: '%s' | date_to_rfc822 }}</pubDate>
+      <pubDate>{{ episode.date | date_to_rfc822 }}</pubDate>
       <itunes:duration>{{ episode.duration | xml_escape }}</itunes:duration>
       <description><![CDATA[{% include episode-description.html %}]]></description>
       {%- capture chapters_xml -%}

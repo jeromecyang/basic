@@ -12,18 +12,22 @@
 <p>📖 完整內容摘要與補充筆記請見本集 Show note。</p>
 {%- endif -%}
 {%- if episode.guests.size > 0 %}
-<p>🎙️ 來賓簡介：<br>
+<p>🎙️ 來賓簡介：</p>
 {%- for guest_name in episode.guests -%}
   {%- assign guest = site.guests | where: "slug", guest_name | first -%}
   {%- if guest %}
 {{ guest.content | strip }}
-  {%- if guest.website %}<br>網站 <a href="{{guest.website}}">{{guest.website}}</a>{% endif -%}
-  {%- if guest.facebook %}<br>Facebook <a href="{{guest.facebook}}">{{guest.facebook}}</a>{% endif -%}
-  {%- if guest.instagram %}<br>Instagram <a href="{{guest.instagram}}">{{guest.instagram}}</a>{% endif -%}
-  {%- if guest.youtube %}<br>Youtube <a href="{{guest.youtube}}">{{guest.youtube}}</a>{% endif -%}
-  {%- endif -%}
-{%- endfor %}
+    {%- if guest.website or guest.facebook or guest.instagram or guest.youtube %}
+<p>
+      {%- assign has_link = false -%}
+      {%- if guest.website -%}網站 <a href="{{guest.website}}">{{guest.website}}</a>{%- assign has_link = true -%}{%- endif -%}
+      {%- if guest.facebook -%}{% if has_link %}<br>{% endif %}Facebook <a href="{{guest.facebook}}">{{guest.facebook}}</a>{%- assign has_link = true -%}{%- endif -%}
+      {%- if guest.instagram -%}{% if has_link %}<br>{% endif %}Instagram <a href="{{guest.instagram}}">{{guest.instagram}}</a>{%- assign has_link = true -%}{%- endif -%}
+      {%- if guest.youtube -%}{% if has_link %}<br>{% endif %}YouTube <a href="{{guest.youtube}}">{{guest.youtube}}</a>{%- endif -%}
 </p>
+    {%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
 {%- endif -%}
 {%- if episode.timeline.size > 0 %}
 <p>✅ 本集重點：</p>
@@ -33,7 +37,5 @@
 {%- endfor %}
 </ul>
 {%- endif %}
-{%- if episode.url %}{% assign show_note_url = episode.url | absolute_url %}
-Show note <a href="{{ show_note_url }}">{{ show_note_url }}</a><br>
-{%- endif %}
-{% include contact.html %}
+<p>{%- if episode.url %}{% assign show_note_url = episode.url | absolute_url %}Show note <a href="{{ show_note_url }}">{{ show_note_url }}</a><br>
+{% endif -%}{% include contact.html %}</p>
