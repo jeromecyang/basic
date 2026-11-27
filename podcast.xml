@@ -19,7 +19,7 @@ layout: null
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <itunes:author>{{ site.subtitle | xml_escape }}</itunes:author>
+    <itunes:author>{{ site.author | xml_escape }}</itunes:author>
     <podcast:locked owner="{{ site.email | xml_escape }}">yes</podcast:locked>
     <description><![CDATA[{% include podcast-intro.html %}]]></description>
     <image>
