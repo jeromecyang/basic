@@ -1,7 +1,7 @@
 ---
 date: 2025-04-29
 title: 南美各國人口與面積占整個南美洲的比例
-image: https://i.imgur.com/sbRybOq.png
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-south-america.jpg
 layout: map
 permalink: map/south-america
 ---

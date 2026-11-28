@@ -1,7 +1,7 @@
 ---
 date: 2024-08-10
 title: 英格蘭佔了英國的多少百分比？
-image: https://i.imgur.com/qiYf99D.png
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-england-in-uk.jpg
 layout: map
 permalink: map/england-in-uk
 ---

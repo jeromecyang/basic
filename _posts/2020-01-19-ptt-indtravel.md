@@ -5,33 +5,33 @@ excerpt: ''
 layout: post
 title: PTT世界自助旅行板台北板聚分享
 permalink: '2020/1/19/ptt-indtravel'
-image: 'https://i.imgur.com/5sTKpyx.jpg'
+image: 'https://ik.imagekit.io/bg6mlrw7i/travelwok/5sTKpyx.png'
 excerpt: 2020年1月19日，回台投票兼探親的最後一天，有幸參與ptt世界自助旅行板的台北板聚，並且在「旅人亂聊time」這個環節提供15分鐘的分享。由於15分鐘真的非常有限，在準備時就已決定現場只分享一些趣事，詳細的旅行經驗則另開專文補充，因此便有了這篇文章。
 ---
 
 2020年1月19日，回台投票兼探親的最後一天，有幸參與ptt世界自助旅行板的台北板聚，並且在「旅人亂聊time」這個環節提供15分鐘的分享。由於15分鐘真的非常有限，在準備時就已決定現場只分享一些趣事，詳細的旅行經驗則另開專文補充，因此便有了這篇文章。
 
-![](https://i.imgur.com/5sTKpyx.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/5sTKpyx.png)
 *2020台北版聚場地[紅米青年旅館](https://www.homeyhostel.com/)，攝於版聚開始前。*
 
-![](https://i.imgur.com/pP0ah0D.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/pP0ah0D.png)
 *我參與「旅人亂聊time」的環節*
 
 # 0. 標題與自我介紹
 
-![](https://i.imgur.com/iEplALB.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/iEplALB.png)
 
 由於時間有限（剛開始試講的時候竟然長達45分鐘XD），我決定把焦點放在旅行中的意外事件——跑過許多地方，若要說有什麼事情是無論在哪都會發生的，那大概就是意外——無論是突發事件導致得改變計劃、因故損失財物或差點被迫流落街頭等，幾乎每趟旅行都會碰到。
 
-![](https://i.imgur.com/XB5Tjhq.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/XB5Tjhq.png)
 
 目前定居美國波士頓，正好因「芒果乾」驅使跑回來投票，在還沒看到板聚消息前就訂了1月19日晚上離開的機票，也因此非常幸運的能在最後一刻壓線參加板聚。那天差點把行李都拉到板聚現場了呢（雖然後來還是決定寄放在台北車站啦）！
 
 # 1. 橫跨歐亞大陸（2018/5/7 - 6/17）
 
-![](https://i.imgur.com/yBFxPYF.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/yBFxPYF.png)
 
-![](https://i.imgur.com/3EjUna1.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/3EjUna1.png)
 
 這是我有生以來最長的一次自助旅行（42天），路線大致上就是先走絲路然後再接西伯利亞鐵路，途經烏茲別克、吉爾吉斯、中國、俄羅斯等國，最後結束於芬蘭赫爾辛基，拜訪的地點包括烏茲別克三大古城（希瓦、布哈拉、撒馬爾罕）、吉爾吉斯頌湖與帕米爾高原、中國新疆內蒙古（喀拉崑崙山、南疆、敦煌、河西走廊、呼倫貝爾等地）、俄羅斯西伯利亞鐵路沿線（貝加爾湖、葉卡林特堡、喀山、莫斯科、聖彼得堡等地）。
 
@@ -39,7 +39,7 @@ excerpt: 2020年1月19日，回台投票兼探親的最後一天，有幸參與p
 
 此外也要特別感謝板主咖啡牛奶（[咖啡牛奶 老派旅行的現實與浪漫](https://www.facebook.com/StrayCafeMilk/)）的烏茲別克心得，以及米雅（[Miya's travel 米雅愛旅行](https://www.facebook.com/miyastravel/)）的頌湖遊記，讓我安排這趟旅行時獲益良多！
 
-![](https://lifetimesojournertravel.files.wordpress.com/2018/09/7fdfe-f12393728.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/7fdfe-f12393728.jpg)
 *吉爾吉斯頌湖湖畔，前往時才5月中，還沒什麼遊客。*
 
 關於這趟旅行的詳細分享，敬請參閱下列文章（或瀏覽本站的[2018大旅行](/grand-trip)系列文章）：
@@ -58,9 +58,9 @@ excerpt: 2020年1月19日，回台投票兼探親的最後一天，有幸參與p
 
 # 2. 高加索山（2019/5/17 - 5/27）
 
-![](https://i.imgur.com/yuk1r76.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/yuk1r76.png)
 
-![](https://i.imgur.com/AaxBr5l.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/AaxBr5l.png)
 
 會去高加索山的原因，一方面是因為前一兩年愛上了前蘇聯國家（在拜訪了波羅的海與中亞國家之後），另一方面則是因為看到了那裡超級複雜的語言地圖，覺得身為語言迷不去不行。這趟旅行中印象最深刻的還是高加索山裡的古老村莊（喬治亞的Ushguli與亞塞拜然的Xinalug）裡的百年老石屋，以及主動和我攀談合照的當地居民。
 
@@ -83,11 +83,11 @@ excerpt: 2020年1月19日，回台投票兼探親的最後一天，有幸參與p
 
 # 3. 西非（2019/11/22 - 12/2）
 
-![](https://i.imgur.com/by3FfI6.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/by3FfI6.png)
 
-![](https://i.imgur.com/DXoDyZk.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/DXoDyZk.png)
 
-![](https://i.imgur.com/nHas1YU.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/nHas1YU.jpg)
 
 西非應該算大家公認自助旅行難度最高的地區，來這裡旅行可說是抱著修行的覺悟前來（誤），走過了情勢相對穩定的貝南、多哥與迦納三國。這裡沒有太多令人印象深刻的知名景點，很多時間就是在悶熱的車裡坐上一整天，但也就是這樣的旅行方式，讓我能夠除去以往透過媒體了解西非的偏差，親自體驗現今西非的真實樣貌。
 
@@ -109,4 +109,4 @@ excerpt: 2020年1月19日，回台投票兼探親的最後一天，有幸參與p
 
 很誠實地說，無論是這次準備分享或是之前在板上發文之前，我多少都會擔心自己的分享是否會有點多餘，畢竟板上還有社團裡神人那麼多（無誤！）；不過，隨著旅行經驗越來越多，我也越來越發現其實根本不用擔心這個——哪怕是去一樣的地方，不同的人也可以玩出不一樣的感覺；更不用說還有不少地區的旅行資訊仍是相對缺乏的，只要你願意分享，就很有可能幫助到以後想去的人！
 
-![](https://i.imgur.com/92NSP3F.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/92NSP3F.png)

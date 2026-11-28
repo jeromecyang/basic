@@ -11,7 +11,7 @@ tags:
 - Cross-Culture
 - Immigration
 permalink: 2019/03/31/watertown-armenian-zh
-image: https://lifetimesojournertravel.files.wordpress.com/2019/03/a7309-img_20190324_125413.jpg
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/a7309-img_20190324_125413.jpg
 ---
 
 
@@ -33,7 +33,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2019/03/a7309-img_201
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2019/03/91e6d-img_20190324_095941.jpg)](https://lifetimesojournertravel.files.wordpress.com/2019/03/91e6d-img_20190324_095941.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/91e6d-img_20190324_095941.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/91e6d-img_20190324_095941.jpg)
 
 
 
@@ -65,7 +65,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2019/03/a7309-img_201
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2019/03/54380-img_20190324_111055.jpg)](https://lifetimesojournertravel.files.wordpress.com/2019/03/54380-img_20190324_111055.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/54380-img_20190324_111055.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/54380-img_20190324_111055.jpg)
 
 
 
@@ -89,7 +89,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2019/03/a7309-img_201
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2019/03/fc7c6-img_20190324_120437.jpg)](https://lifetimesojournertravel.files.wordpress.com/2019/03/fc7c6-img_20190324_120437.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/fc7c6-img_20190324_120437.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/fc7c6-img_20190324_120437.jpg)
 
 
 
@@ -105,7 +105,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2019/03/a7309-img_201
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2019/03/458a9-img_20190324_120622.jpg)](https://lifetimesojournertravel.files.wordpress.com/2019/03/458a9-img_20190324_120622.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/458a9-img_20190324_120622.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/458a9-img_20190324_120622.jpg)
 
 
 
@@ -121,7 +121,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2019/03/a7309-img_201
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2019/03/26ec8-img_20190324_131103.jpg)](https://lifetimesojournertravel.files.wordpress.com/2019/03/26ec8-img_20190324_131103.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/26ec8-img_20190324_131103.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/26ec8-img_20190324_131103.jpg)
 
 
 
@@ -129,7 +129,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2019/03/a7309-img_201
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2019/03/a7309-img_20190324_125413.jpg)](https://lifetimesojournertravel.files.wordpress.com/2019/03/a7309-img_20190324_125413.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/a7309-img_20190324_125413.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/a7309-img_20190324_125413.jpg)
 
 
 

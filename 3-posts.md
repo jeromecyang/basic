@@ -2,7 +2,7 @@
 layout: page
 title: 文章
 permalink: /posts/
-image: https://i.imgur.com/gYG4pwA.png
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/banner-main.png
 ---
 
 {%- assign articles = site.posts | where: "layout", "post" -%}
@@ -39,9 +39,7 @@ image: https://i.imgur.com/gYG4pwA.png
 <script id="posts-archive-data" type="application/json">[
 {%- for post in articles -%}
   {%- assign thumb = post.image.thumbnail | default: post.image | relative_url -%}
-  {%- if thumb contains 'imgur.com' -%}
-    {%- assign thumb = thumb | replace: '.png', 'b.png' | replace: '.jpg', 'b.jpg' -%}
-  {%- endif -%}
+  {%- capture thumb -%}{% include imagekit-url.html url=thumb tr='w-320,h-320,fo-auto,f-auto,q-auto' %}{%- endcapture -%}
   {
     "title": {{ post.title | markdownify | strip_html | normalize_whitespace | jsonify }},
     "url": {{ post.url | relative_url | jsonify }},

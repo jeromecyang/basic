@@ -1,12 +1,12 @@
 ---
 date: 2021-03-13
 title: 在世界屋脊上背包旅行
-image: https://i.imgur.com/P6ejnqI.jpg
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-karakoram.png
 layout: map
 permalink: map/karakoram
 ---
 
-![](https://i.imgur.com/P6ejnqI.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-karakoram.png)
 
 想做這張地圖的原因很簡單：節目中聽豬豬隊友講了好多地方，但實際上到底在哪裡？周遭的環境又是長什麼樣子？總覺得有個圖大家（包括我自己）會比較有概念，於是就動手做了。
 

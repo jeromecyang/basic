@@ -1,12 +1,12 @@
 ---
 date: 2021-03-17
 title: Fairy Meadows與Nanga Prabat健行
-image: https://i.imgur.com/P8VgYmv.jpg
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-fairy-meadows.png
 layout: map
 permalink: map/fairy-meadows
 ---
 
-![](https://i.imgur.com/P8VgYmv.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-fairy-meadows.png)
 
 在巴基斯坦的高山健行是什麼感覺？
 

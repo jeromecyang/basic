@@ -1,12 +1,12 @@
 ---
 date: 2021-08-22
 title: 用少數民族自治地方來畫中國西部地圖
-image: https://i.imgur.com/nG2eXeh.jpg
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-china-minority.jpg
 layout: map
 permalink: map/china-minority
 ---
 
-![](https://i.imgur.com/nG2eXeh.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-china-minority.jpg)
 
 相信大家都知道中國的五個「省級」少數民族自治區（廣西、內蒙古、寧夏、新疆、西藏），但其實除了省級自治區之外，中國境內還有另外兩個層級的「少數民族自治地方」：自治州（地級）、自治縣（縣級）。在這樣的體制下，「Ａ民族的自治區內有著Ｂ民族的自治州」或是「某某省內大部分都是Ｃ族的自治州」之類的情況並不罕見。因此這張圖的目的，就是這些不同層級的自治單位全部畫出來，並且標示在西部地區比較重要的幾個法定少數民族。
 

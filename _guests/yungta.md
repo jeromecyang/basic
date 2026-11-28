@@ -1,7 +1,7 @@
 ---
 title: 簡永達
 subtitle: 移工議題記者
-image: https://i.imgur.com/Sg06hHw.jpg
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/guest-yungta.png
 highlight: true
 order: 11
 ---

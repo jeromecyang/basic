@@ -1,12 +1,12 @@
 ---
 date: 2021-03-07
 title: 哈薩克，廖珮岑的遊牧過渡帶探索路線
-image: https://i.imgur.com/6K5Bd7o.jpg
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-kazakhstan.jpg
 layout: map
 permalink: map/kazakhstan
 ---
 
-![](https://i.imgur.com/6K5Bd7o.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-kazakhstan.jpg)
 
 如同圖上所顯示的，哈薩克這個國家很有趣，雖然幅員廣闊，多數人口卻都聚集在南端接近天山山脈的旁邊。位在天山旁的舊都阿拉木圖雖然是個綠意盎然、周遭自然資源豐富的城市，但由於發展空間有限加上太過靠近中國，1997年便將首都遷移至北邊接近俄羅斯平原上的阿斯塔納，建造出具有哈薩克特色的計畫城市；到了2019年，為了紀念擔任了29年總統、甫卸任的Nursultan Nazarbayev而改名為努爾蘇丹，造就了哈薩克前後有兩個不同首都、三個首都名稱的歷史。
 

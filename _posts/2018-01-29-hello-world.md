@@ -9,7 +9,7 @@ tags:
 - Cross-Culture
 - English
 permalink: 2018/01/29/hello-world
-image: http://lifetimesojournertravel.files.wordpress.com/2018/01/a8c28-img_2378.jpg
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/a8c28-img_2378.jpg
 ---
 
 ## Hello World!
@@ -17,7 +17,7 @@ image: http://lifetimesojournertravel.files.wordpress.com/2018/01/a8c28-img_2378
 
 Some friends have noticed that I started writing blog posts recently, and most of the posts are in my first language, Mandarin Chinese. Writing in English has always been my plan, but it takes a bit more time and effort. Since my first goal was to get the writing habit back, I chose to start in my first language, and had a plan to introduce English posts later.
 
-[![](http://lifetimesojournertravel.files.wordpress.com/2018/01/a8c28-img_2378.jpg)](http://lifetimesojournertravel.files.wordpress.com/2018/01/49da5-img_2378.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/a8c28-img_2378.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/49da5-img_2378.jpg)
 
 A few weeks ago, a friend at church told me that she noticed my blog posts, and used Google translate to convert a complete article into English! (I have never translated my Chinese writing into English, although it would be interesting to know about Google’s ability to understand my text.) I also shared with some friends the topics I’ve writing: cross-cultural experience, history, travel, etc, and they expressed their interest in reading those. Therefore, I decided to officially start writing English posts.
 
@@ -33,21 +33,21 @@ But, what should my official first post be about? After thinking of a bunch of t
 I’m from Taipei, Taiwan, where I spent more than a half of my life.
 
 
-![](http://lifetimesojournertravel.files.wordpress.com/2018/01/5405e-20170916_180132.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/5405e-20170916_180132.jpg)
 *A "night market" near my home*
 
 
 In case you don’t know, Taiwan is universally considered a sovereign state. The formal name is currently “Republic of China” (ROC), a continuation of the former mainland China government in 1912-1949 before the People’s Republic of China (PRC) took over the mainland. We have our own constitution and armed forces (which I used to be part of), maintain our own diplomatic relations, and elect our own president. We are currently not subject to any external sovereignty, although the Communist China loves to claim the opposite. Due to the separation since 1949, younger generations tend to identify themselves as Taiwanese rather than Chinese.
 
 
-![](http://lifetimesojournertravel.files.wordpress.com/2018/01/bd677-img_7275_hdr.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/bd677-img_7275_hdr.jpg)
 *My favorite part of the island: the east coast*
 
 
 Growing up in Taiwan is really fun. The island is small but diverse, which creates a wide range of things to do. My home city Taipei is a typical vibrant, over-crowded East Asian metropolis (with about 7 millions population in its greater urban area), but beaches, farmlands, alpines, and even indigenous tribes are within the reach of a couple of hours. I was by far more interested in those than the normal life in the city. Therefore, before I could drive legally (the minimal age in Taiwan is 18), riding my bike to explore within and outside the city has been my most important pastime. I particularly enjoyed seeing different facets of a city - not only the shiny skyscrapers and burgeon shopping malls, but also the rusted streetscapes, slums, abandoned buildings and even graveyards. “The backdoor of a city” is the nickname I gave them. Seeing different people and observing their actual lives have always been my interest.
 
 
-![](http://lifetimesojournertravel.files.wordpress.com/2018/01/dc5ee-20160913_091434.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/dc5ee-20160913_091434.jpg)
 *View of a typical Taiwanese city: a mixture of old and new, which always looks a bit sketchy*
 
 
@@ -56,7 +56,7 @@ I also grew up in a Christian family and a Christian church. Since I made my per
 Other than that, I was raised as a very typical Taiwanese kid. I went through the public school system (which bases high school and college admission on test scores), and had to complete an one-year military duty after college. Nevertheless, before graduating from National Taiwan University (NTU), an important decision changed the course of my life.
 
 
-![](http://lifetimesojournertravel.files.wordpress.com/2018/01/d18a6-img_1241.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/d18a6-img_1241.jpg)
 *Another iconic view of Taiwan: motor bikes are omnipresent and outnumber cars*
 
 
@@ -77,7 +77,7 @@ It was common for NTU graduates to go to top universities in the US, primarily f
 This finally changed when I realized my desire to see a bigger world -- Taiwan is great, but there are many other people and places that are drastically different. I’d like to experience that not just as a tourist, but as someone who actually lives there. As an adventurous explorer, it was too stupid to dismiss my ambition of going abroad simply because of my poor foreign language skills! In addition, my dream job then was college professor. It would be very helpful if I could obtain a doctoral degree from a US university. Therefore, I decided to go to graduate school in the US, as an opportunity to explore other parts of the world and pave the road to academic career.
 
 
-![](http://lifetimesojournertravel.files.wordpress.com/2018/01/8b9bd-20170918_095804.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/8b9bd-20170918_095804.jpg)
 *Daily routine in my college: rushing to classes with a bike*
 
 
@@ -112,7 +112,7 @@ It’s a nightmare for many, as the English we learned at schools is very far fr
 After all the hassles, it also took some efforts to choose the right school. Foreign students usually learn about the ranking of a school via web forums and US News, but they know very little about the atmosphere on a campus, and almost nothing about the life in a city or town. Many of them have to make decision based on fairly limited information. My choices were limited to southern California, Massachusetts and upstate New York. Considering various constraints, I chose the geographic information science program at Clark University in Worcester, Massachusetts.
 
 
-![](http://lifetimesojournertravel.files.wordpress.com/2018/01/1a13d-backtoworcestermy2010-2012-28.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/1a13d-backtoworcestermy2010-2012-28.jpg)
 *I spent two years at Clark University in Worcester, Massachusetts*
 
 
@@ -143,7 +143,7 @@ Therefore, my blog has restarted. It’s currently titled **“from Boston to th
   * **Other topics I’m interested in.** Those can range from software engineering, linguistics, history, theology to comments/recommendations on TV shows, movies and other performances.
 
 
-![](http://lifetimesojournertravel.files.wordpress.com/2018/01/386f2-img_1731.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/386f2-img_1731.jpg)
 *A major focus of my posts is the multiethnic facets of Boston*
 
 

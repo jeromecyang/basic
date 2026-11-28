@@ -1,6 +1,6 @@
 ---
 title: 心誠
-image: https://i.imgur.com/WK0V0Xg.png
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/guest-xinchen.jpg
 website: https://linktr.ee/chenchenxin
 instagram: https://www.instagram.com/isxinchenla
 ---

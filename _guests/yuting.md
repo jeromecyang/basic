@@ -1,7 +1,7 @@
 ---
 title: 劉郁葶
 subtitle: 駐布拉格記者
-image: https://i.imgur.com/JwfobaQ.jpg
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/guest-yuting.jpg
 highlight: true
 order: 8
 ---

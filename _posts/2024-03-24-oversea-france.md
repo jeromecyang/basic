@@ -1,7 +1,7 @@
 ---
 date: 2024-03-24
 title: 法國海外部分
-image: https://i.imgur.com/GskaLM1.png
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-oversea-france.jpg
 layout: map
 permalink: map/oversea-france
 ---

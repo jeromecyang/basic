@@ -1,7 +1,7 @@
 ---
 title: Kris
 subtitle: 旅見步鮮
-image: https://i.imgur.com/7jicl2b.jpg
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/guest-kris.jpg
 instagram: https://www.instagram.com/krzyszmitjeong88/
 website: https://crossing.cw.com.tw/author/1227
 ---

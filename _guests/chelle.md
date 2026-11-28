@@ -1,7 +1,7 @@
 ---
 title: Chelle
 subtitle: 《行旅調調》PODCAST主持人
-image: https://i.imgur.com/2HdWagv.png
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/guest-chelle.png
 website: https://portaly.cc/xinglustyle
 instagram: https://www.instagram.com/xinglustyle
 facebook: https://www.facebook.com/xinglustyle

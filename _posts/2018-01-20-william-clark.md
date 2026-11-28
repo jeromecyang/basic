@@ -19,7 +19,7 @@ image: https://upload.wikimedia.org/wikipedia/ja/a/a6/ClarkBoysBeAmbitious.jpg
 
 打從決定要寫各種和麻州有關的跨文化故事開始，克拉克就在我的名單上。他是一位19世紀曾經被從麻州借調到北海道的農業學者，雖然只待了短短8個月的日子，卻對後來日本的現代化、教育、農業、信仰都留下深刻影響，今天札幌的景點[羊之丘展望台](http://www.hitsujigaoka.jp/han/second/)（さっぽろ羊ヶ丘展望台）上面矗立著他的雕像，許多地方都可以見到他的名言「少年啊，要胸懷大志！」（少年よ大志を抱け！）。我最早是從台灣朋友去北海道玩的遊記裡面知道他這號人物，後來看到的資料也大多是以亞洲的觀點來介紹他；然而，身為一位麻州居民，我是不是也能從他家鄉的視角來認識他這個人呢？於是我下了個決定，無論如何都要跑安默斯特一趟，只因為那裡有著他一手創建的麻州大學，還有全美唯一一座刻著他名字的紀念碑。
 
-![](https://lifetimesojournertravel.files.wordpress.com/2018/01/c0aa0-img_3034.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/c0aa0-img_3034.jpg)
 *麻州大學安默斯特分校裡的克拉克紀念碑*
 
 ### 來自麻州西部的學者
@@ -36,7 +36,7 @@ image: https://upload.wikimedia.org/wikipedia/ja/a/a6/ClarkBoysBeAmbitious.jpg
 
 此時的克拉克，大概做夢也想不到自己會在幾年後前往一個遙遠的國度；然而就在同一年，太平洋的另一端發生了一件驚天動地的大事，間接促成克拉克幾年後的這趟跨文化旅程。
 
-![](https://lifetimesojournertravel.files.wordpress.com/2018/01/1b831-land_grant_colleges_map.png)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/1b831-land_grant_colleges_map.png)
 *因莫里爾土地贈與法而建立的「贈地大學」，其中包括不少眾人熟悉的知名公立大學 （圖片來源：[https://upload.wikimedia.org/wikipedia/commons/2/2d/Land_Grant_Colleges_Map.svg](https://upload.wikimedia.org/wikipedia/commons/2/2d/Land_Grant_Colleges_Map.svg)）*
 
 ### 地球另一端的巨變
@@ -126,7 +126,7 @@ image: https://upload.wikimedia.org/wikipedia/ja/a/a6/ClarkBoysBeAmbitious.jpg
 
 克拉克離開之後的札幌農學校又是什麼樣子呢？和他一起來到北海道的安默斯特畢業生惠勒、潘浩羅以及後來加入的布魯克斯（William Brooks），都繼續留在札幌農學校教書，布魯克斯甚至一路待到1891年。有趣的是，這三個人在日本的時間都比克拉克要久得多，而且回到美國之後的發展也都比克拉克要好，但後來被最多人記得的卻是當初擔任先鋒的克拉克。而札幌農學校，後來先成為北海道帝國大學（與台灣大學的前身台北帝國大學同樣名列於[日本9所帝國大學](https://zh.wikipedia.org/wiki/%E5%B8%9D%E5%9C%8B%E5%A4%A7%E5%AD%B8)之內），戰後再被改制為北海道大學；不變的是，他們的校訓至今依然是那句「少年よ大志を抱け」。
 
-![](https://lifetimesojournertravel.files.wordpress.com/2018/01/e893e-img_3037.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/e893e-img_3037.jpg)
 *麻州大學校園裡紀念克拉克的Clark Hall*
 
 ### 後記：對於「跨文化」與「影響力」的一點省思

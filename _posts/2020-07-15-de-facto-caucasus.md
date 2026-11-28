@@ -1,15 +1,15 @@
 ---
 date: 2020-07-15
 title: 快速認識高加索地區的三個事實國家
-image: https://i.imgur.com/cMclWeA.jpg
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-de-facto-caucasus.png
 layout: map
 permalink: map/de-facto-caucasus
 ---
 
-![](https://i.imgur.com/cMclWeA.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-de-facto-caucasus.png)
 
-![](https://i.imgur.com/Ysjkqfp.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/Ysjkqfp.png)
 
-![](https://i.imgur.com/jNFfs9V.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/jNFfs9V.png)
 
-![](https://i.imgur.com/WFeECfT.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/WFeECfT.png)

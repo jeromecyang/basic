@@ -11,7 +11,7 @@ tags:
 - Soviet
 - Travel
 permalink: 2018/09/02/khiva-bukhara
-image: https://i.imgur.com/amGQQdC.jpg
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/amGQQdC.png
 ---
 
 ## 關於烏茲別克的古城希瓦（Khiva）
@@ -22,7 +22,7 @@ image: https://i.imgur.com/amGQQdC.jpg
 
 之所以被保留的如此完整，原因之一是這個汗國存續了很久（雖然19世紀後半就成為俄羅斯保護國），甚至到了20世紀初都還是由可汗統治，直到1920年才被共產勢力推翻，距今不過100年。因此宮殿、經學院、清真寺、城牆與民居保存狀態都不錯，走在期間彷彿還能感受到一個世紀前汗國的風華。
 
-![](https://i.imgur.com/amGQQdC.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/amGQQdC.png)
 *從Ark Citadel上看到的希瓦全景。*
 
 ### 文章內容目錄
@@ -49,10 +49,10 @@ image: https://i.imgur.com/amGQQdC.jpg
 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d9775457.735536199!2d56.71761124254037!3d40.646078626316026!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x41dfa410e650c89d%3A0x7b95d3fdbffb218!2sItchan%20Kala%20west%20gate!5e0!3m2!1sen!2sus!4v1585356959034!5m2!1sen!2sus" width="600" height="450" frameborder="0" style="border:0;" allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
 *希瓦在中亞的地理位置（地圖中的座標為古城的主要入口西門所在）。*
 
-![](https://i.imgur.com/He6LROg.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/He6LROg.png)
 *從塔什干前往希瓦的列車上。詳細故事請[點此](https://www.facebook.com/travel.wok/posts/130983687765587)。*
 
-![](https://i.imgur.com/diXytcZ.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/diXytcZ.png)
 *在路途中，當地人毫無保留的和我分享食物。詳細故事請[點此](https://www.facebook.com/travel.wok/posts/130983687765587)。*
 
 ## 烏爾根奇（Urgench）轉車
@@ -65,10 +65,10 @@ image: https://i.imgur.com/amGQQdC.jpg
 
 往希瓦的路既直又寬，兩側還架著無軌電車（trolleybus）的電線，路旁是平坦且望不到邊際的農年，和我印象中乾燥且貧瘠的中亞很不一樣。這裡是中亞兩大河之一阿姆河（Amu River）的流域，是中亞少數自古以來有穩定水源的地方，也是古代花剌子模（Khwarezmia）王國所在。文明、農業和水源永遠脫不了關係，這件事情似乎舉世皆然。
 
-![](https://lifetimesojournertravel.files.wordpress.com/2018/09/ae874-img_20180510_111712_1.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/ae874-img_20180510_111712_1.jpg)
 *烏爾根奇火車站*
 
-![](https://lifetimesojournertravel.files.wordpress.com/2018/09/ce339-img_20180510_113803.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/ce339-img_20180510_113803.jpg)
 *通往希瓦的四線大道*
 
 ## 消失的青旅
@@ -81,13 +81,13 @@ image: https://i.imgur.com/amGQQdC.jpg
 
 > 2020年3月更新：目前希瓦已經多了不少住宿選擇，青旅也不再只有Alibek一間，詳情可在訂房網站上查詢。
 
-![](https://lifetimesojournertravel.files.wordpress.com/2018/09/823f5-img_20180511_082109.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/823f5-img_20180511_082109.jpg)
 *Alibek的二樓涼台就位於古城大門對面，沒事就可以坐在這裡望著古城發呆。*
 
-![](https://lifetimesojournertravel.files.wordpress.com/2018/09/8f6c6-img_20180511_082103.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/8f6c6-img_20180511_082103.jpg)
 *Alibek青旅提供的早餐，相當豐富，圖片中是已經被我吃過一半的樣貌，仍然令人印象深刻*
 
-![](https://lifetimesojournertravel.files.wordpress.com/2018/09/fa6fa-20180510_190055.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/fa6fa-20180510_190055.jpg)
 *希瓦古城大門，讓人穿梭於現代與汗國時代之間*
 
 ## 迷失在藍綠色瓷瓦之間
@@ -96,27 +96,27 @@ image: https://i.imgur.com/amGQQdC.jpg
 
 **1. 經學院（madrasah）**，泛指所有伊斯蘭文化圈裡的學校，並非僅限於宗教學校，其特色是有著至少兩層樓高的宏偉大門，裡面呈現四合院格局並且有個偌大的露天中庭，周圍環繞著許多的房間，最大看點就是建築表面上以不同層次的藍綠色磁磚融合阿拉伯文字創造出的美麗幾何圖案。
 
-![](https://lifetimesojournertravel.files.wordpress.com/2018/09/23c11-f4475072.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/23c11-f4475072.jpg)
 
-![](https://lifetimesojournertravel.files.wordpress.com/2018/09/bfa81-f4127040.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/bfa81-f4127040.jpg)
 
 **2. 清真寺（mosque）**，伊斯蘭教的禮拜場所，格局和經學院有非常顯著的不同，其中最明顯的便是開放空間很多，從露天中庭一直延伸的屋頂下的柱廊。希瓦的清真寺不大，卻擁有非常特別的木造柱廊，數百根柱子貫穿全寺，每根上面都有著精美的浮雕。
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2018/09/45e06-f0410112.jpg)](https://lifetimesojournertravel.files.wordpress.com/2018/09/45e06-f0410112.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/45e06-f0410112.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/45e06-f0410112.jpg)
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2018/09/e54a8-f0463552.jpg)](https://lifetimesojournertravel.files.wordpress.com/2018/09/e54a8-f0463552.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/e54a8-f0463552.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/e54a8-f0463552.jpg)
 
 **3. 宣禮塔（minaret）**，挺拔高大的圓塔，用途是叫喚伊斯蘭教徒前往禮拜。希瓦擁有一棟56.6公尺高、排名全球第10（[維基百科上的列表](https://en.wikipedia.org/wiki/List_of_tallest_minarets)）的Islam Khoja Minaret，但最知名的地標卻是一棟開了工卻從未完成的小宣禮塔Kalta Minor，原本預計要蓋到70至80公尺高，卻在蓋到29公尺時就停工，已經蓋好的部分一點都不像是宣禮塔，反而比較像是一個大水槽，但因為這個大水槽的青藍色表面實在太過漂亮，因此成為希瓦最知名的地標。
 
-![](https://i.imgur.com/xUe0eb7.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/xUe0eb7.png)
 *像是個大水槽的希瓦地標小宣禮塔Kalta Minor*
 
-![](https://i.imgur.com/u6G5ZDR.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/u6G5ZDR.png)
 *希瓦最高的宣禮塔，56.6公尺高的Islam Khoja Minaret，排名世界第10（[維基百科上的列表](https://en.wikipedia.org/wiki/List_of_tallest_minarets)）。*
 
 在希瓦的這段時間，我把整座城繞了好幾次，試圖捕捉它在不同時間的不同面貌，也和好幾種不同的人擦身而過。
 
-![](https://lifetimesojournertravel.files.wordpress.com/2018/09/7becc-f3765888.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/7becc-f3765888.jpg)
 *希瓦城內一景。*
 
 ## 成功登上Ark Citadel的高台
@@ -129,7 +129,7 @@ image: https://i.imgur.com/amGQQdC.jpg
 
 我決定先在城堡門口逗留一下，看看有沒有什麼「方法」可以進去。那時候城堡門口正好有個小男孩，反覆的玩著「讓硬幣從斜坡上滾下」的遊戲；一見到我拿著單眼相機，就毫不怕生的拿起硬幣讓我拍照，還很有誠意的附上相當天真的微笑。
 
-![](https://lifetimesojournertravel.files.wordpress.com/2018/09/5eff0-f5329984.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/5eff0-f5329984.jpg)
 
 這時候來了一群似乎也是想要上去高台的遊客，到了城堡門口跟管理員好說歹說，結果不知怎的就真的這樣沒付錢就進去了；一看到這個畫面我馬上衝到門口，比手畫腳跟管理員說我要進去，並且指指方才免費進去的那批遊客。就這樣，沒有買100,000som通票的我成功進入了城堡與宮殿區，然後花了10,000som爬上裡面的高台。
 
@@ -137,16 +137,16 @@ image: https://i.imgur.com/amGQQdC.jpg
 
 看著他們拿著手機幫彼此拍照留念，我開始覺得自己應該也要留下「到此一遊」的證明，於是硬著頭皮比手畫腳請他們幫我拍照，結果得到意外的驚喜：我的照片不是個人的獨照，而是我和他們向朋友般搭著肩的合照！比起我一個外人孤零零的站在畫面裡，這種有溫度的旅遊紀念照價值更勝一籌呀！
 
-![](https://lifetimesojournertravel.files.wordpress.com/2018/09/abf97-f5612480.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/abf97-f5612480.jpg)
 *Kunya-Ark Citadel裡的高台，得先進入城堡中並且被收兩次錢才能上去*
 
-![](https://i.imgur.com/amGQQdC.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/amGQQdC.png)
 *高台上所見的古城全景*
 
-![](https://i.imgur.com/H2YILIS.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/H2YILIS.png)
 *原本請當地人幫我照相，結果得到的卻是我們都入了鏡的合照！*
 
-![](https://i.imgur.com/icuP6Fz.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/icuP6Fz.png)
 *宮殿內部雖然已經空無一物，牆面以及天花板的裝飾還是非常值得一看！*
 
 ## 再次回到城裡漫步
@@ -155,13 +155,13 @@ image: https://i.imgur.com/amGQQdC.jpg
 
 晚上與清晨，二度回到城裡散步，再一次的記錄下它不同時間的樣貌。
 
-![](https://lifetimesojournertravel.files.wordpress.com/2018/09/2e75c-f5230656.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/2e75c-f5230656.jpg)
 *城牆上的風景又是另一種風貌。*
 
-![](https://lifetimesojournertravel.files.wordpress.com/2018/09/8269b-f5259648.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/8269b-f5259648.jpg)
 *城牆上的風景又是另一種風貌。*
 
-![](https://i.imgur.com/7Si2SPt.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/7Si2SPt.png)
 *夜裡的小宣禮塔Kalta Minor，打上了燈光在建築群中更加顯眼*
 
 ## Jerome的不負責任心得
@@ -176,6 +176,6 @@ image: https://i.imgur.com/amGQQdC.jpg
 
 *本文是我在2018年獨自用42天時間跨越歐亞大陸之遊記連載的一部份，其他文章請見[跨越歐亞大旅行](/grand-trip)文章列表。*
 
-![](https://i.imgur.com/bpWMU8n.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/bpWMU8n.png)
 *夜間點燈之後的經學院。*
 

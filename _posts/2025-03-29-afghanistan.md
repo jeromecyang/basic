@@ -1,7 +1,7 @@
 ---
 date: 2025-03-29
 title: 阿富汗的族群版圖
-image: https://i.imgur.com/A5nxEAW.png
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-afghanistan.jpg
 layout: map
 permalink: map/afghanistan
 ---

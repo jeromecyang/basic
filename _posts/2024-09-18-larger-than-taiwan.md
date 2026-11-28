@@ -1,7 +1,7 @@
 ---
 date: 2024-09-18
 title: 以上這些州，面積都比台灣大！
-image: https://i.imgur.com/VRvLgal.png
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-larger-than-taiwan.jpg
 layout: map
 permalink: map/larger-than-taiwan
 ---

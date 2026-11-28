@@ -1,7 +1,7 @@
 ---
 date: 2023-10-14
 title: 今日歐洲的凱爾特國度
-image: https://i.imgur.com/b1uyYic.png
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-celtic-nations.jpg
 layout: map
 permalink: map/celtic-nations
 ---

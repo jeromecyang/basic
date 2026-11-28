@@ -1,6 +1,6 @@
 ---
 title: Ponie 涵芃
-image: https://i.imgur.com/lCpd5Di.png
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/guest-ponie.jpg
 instagram: https://www.instagram.com/hp_ponie
 website: https://www.instagram.com/soundoflifekeywords/
 ---

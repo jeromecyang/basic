@@ -8,12 +8,12 @@ tags:
 - North America
 - 'Cross-Culture'
 permalink: 2019/04/28/fortune-cookie
-image: 'https://i.imgur.com/B1iL3Dm.jpg'
+image: 'https://ik.imagekit.io/bg6mlrw7i/travelwok/B1iL3Dm.png'
 ---
 
 我家小妹曾經幾次問我，來美國玩可以帶什麼伴手禮回去，我總是回答：你不管帶什麼回去台灣大家大概都不覺得稀罕，但有一樣東西我可以保證是美國特有、而且絕對不會有第二個人把它拿來當伴手禮，那就是美國中餐館獨步全球的特產，幸運餅乾（fortune cookie）。
 
-![](https://i.imgur.com/B1iL3Dm.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/B1iL3Dm.png)
 *美國華人餐館裡必備的餐後廉價甜點，幸運餅乾。*
 
 ## 從日本到美國
@@ -22,7 +22,7 @@ image: 'https://i.imgur.com/B1iL3Dm.jpg'
 
 講到這裡，各位會不會覺得有點「怪怪的」？明明就是個「日系米国人」中特有的食品，怎麼突然就變成了中餐館裡的標配了呢？這就得要提到美國的黑歷史、日裔美國人在二戰期間的不幸遭遇。
 
-![](https://i.imgur.com/9VKjGb1.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/9VKjGb1.png)
 *舊金山金門公園、日人萩原真設計的日本庭園，幸運餅乾首次出現的地方。*
 
 ## 從日本店家到中國餐館
@@ -33,7 +33,7 @@ image: 'https://i.imgur.com/B1iL3Dm.jpg'
 
 這些集中營一直存在到1944年底，最高法院宣佈「無理由拘留美國公民」違憲，日裔人士才慢慢離開集中營回到正常生活。一般認為，就是在這段時間裡由於日裔人士被迫放棄事業、華裔接手他們留下的餐廳與烘培業，才連帶使得幸運餅乾從日裔變成華裔文化的一部份。
 
-![](https://i.imgur.com/lwmuDqJ.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/lwmuDqJ.png)
 *舊金山日本城裡，最早製作幸運餅乾的店家「勉強堂」，目前仍在營業。*
 
 ## 回望歷史
@@ -42,7 +42,7 @@ image: 'https://i.imgur.com/B1iL3Dm.jpg'
 
 就在我聽聞這段歷史的前一年2013年，日本女團AKB48單曲、由正好今天(2019/4/28)畢業的傳奇人物指原莉乃擔任center的《戀愛的幸運餅乾》（恋するフォーチュンクッキー）紅遍了大街小巷，造成了日本全民舞蹈風潮，也意外找回了他們和幸運餅乾的歷史淵源。幸運餅乾背後蘊藏的黑暗歷史，似乎已經被這首曲子的歡樂氣氛給沖淡；但那些目前正遭受壓迫的更多族群呢？他們也會有能如此輕鬆看待自己歷史的一天嗎？他們的壓迫者也會有朝一日承認自己的錯誤嗎？
 
-![](https://i.imgur.com/UFzHv9Z.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/UFzHv9Z.png)
 *位在加州極度偏遠的內華達山脈裡的原集中營Manzanar，是二次大戰珍珠港事件後，美國人集體管控日裔人士的地方。大部分建築已經消失，使剩下「慰靈塔」靜靜的兀立在不毛之地上。*
 
 ## 延伸閱讀

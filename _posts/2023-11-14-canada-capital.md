@@ -1,7 +1,7 @@
 ---
 date: 2023-11-14
 title: 加拿大首都的奇幻漂流
-image: https://i.imgur.com/Ol4iUA7.png
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-canada-capital.jpg
 layout: map
 permalink: map/canada-capital
 ---

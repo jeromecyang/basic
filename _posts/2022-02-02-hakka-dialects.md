@@ -1,11 +1,11 @@
 ---
 date: 2022-02-02
 title: 四海大平安：史上最好用的神秘五字訣，弄懂台灣客家話五大腔調！
-image: https://i.imgur.com/w8CEqvr.jpg
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-hakka-dialects.png
 layout: map
 permalink: map/hakka-dialects
 ---
-![](https://i.imgur.com/w8CEqvr.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-hakka-dialects.png)
 
 相信各位求學過程中一定背過各種奇奇怪怪的口訣，像是史上最不知所以然的那個 #俄德法美日奧義英 ；不過作為台灣人，其實有個更實用的神秘五字訣，那就是目前台灣客家話五大腔調的合稱：四（四縣）海（海陸）大（大埔）平（饒平）安（詔安）！
 
@@ -14,19 +14,19 @@ permalink: map/hakka-dialects
 在此謹以這套地圖向大家拜年，順便一起來認識一下台灣的客家語五大腔調吧！
 
 ### 四縣腔 (65.7%，此數字為南北四縣腔合計)
-![](https://i.imgur.com/q62QAL2.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/q62QAL2.png)
 台灣使用人數最多、範圍最廣的客家腔調，電視媒體與公共場所廣播幾乎都採用四縣腔。南部六堆地區因為地理隔離，已經逐漸形成與北部不同的「南四縣腔」。四縣腔與目前被視為「全球客家語代表」的梅縣話，同樣來自廣東東部原清代嘉應州地區。
 
 ### 海陸腔 (44.8%)
-![](https://i.imgur.com/LTBqXhV.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/LTBqXhV.png)
 台灣使用人數次多的客家腔調，新竹縣全境幾乎都是其勢力範圍，在桃園與花蓮部分鄉鎮市區亦為主要腔調。來自原清代惠州府之海豐、陸豐一帶（今汕尾市），相對接近珠江三角洲，可能受粵語影響較大，許多音調都和四縣腔正好相反。2021年知名台劇《茶金》是第一部使用海陸腔的影視作品。
 
 ### 大埔腔 (4.1%)
-![](https://i.imgur.com/NzpBLv9.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/NzpBLv9.png)
 目前主要分布於台中山線東勢、石岡、新社一帶。來自清代潮州府大埔縣（今改隸梅州市）。
 
 ### 饒平腔 (2.6%)
-![](https://i.imgur.com/esFSZMy.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/esFSZMy.png)
 來自清代潮州府饒平縣，目前幾乎僅剩點狀分佈，分散在各地的聚落之中，唯一有較多使用者的鄉鎮是苗栗縣卓蘭鎮。
 
 （題外話：卓蘭鎮內無論四縣、海陸、大埔、饒平都有一定數量的使用者，在台灣客語研究上是個很特別的案例。）
@@ -34,7 +34,7 @@ permalink: map/hakka-dialects
 （額外再補充：彰化縣永靖鄉為福佬客鄉鎮，原本也是屬於饒平客家，目前已經改用台灣閩南語，但因為原本語言的影響而出現極具特色的「永靖腔台語」。）
 
 ### 詔安腔 (1.7%)
-![](https://i.imgur.com/D4XAe97.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/D4XAe97.png)
 來自清代漳州府東部的詔安、雲霄、平和、南靖等縣，目前主要使用於雲林縣崙背鄉及鄰近的二崙、西螺部分聚落。「西螺七欠」（常被寫作西螺七嵌）就是這裡詔安客家人發展出來的祭祀與聯防組織。
 
 ### 補充說明：

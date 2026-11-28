@@ -13,15 +13,12 @@
       <h2>相關地圖</h2>
       <div class="related-grid">
         {%- for item in matched_maps -%}
-          {%- assign item_img = item.image.thumbnail | default: item.image | relative_url | escape -%}
+          {%- assign item_img = item.image.thumbnail | default: item.image | relative_url -%}
           <a class="related-card" href="{{ item.url | relative_url }}">
             {%- if item.image.thumbnail or item.image -%}
+              {%- capture item_thumb -%}{% include imagekit-url.html url=item_img tr='w-320,h-320,fo-auto,f-auto,q-auto' %}{%- endcapture -%}
               <div class="related-card__thumb">
-                {%- if item_img contains 'imgur.com' -%}
-                  <img src="{{ item_img | replace: '.png', 'b.png' | replace: '.jpg', 'b.jpg' }}" alt="" loading="lazy">
-                {%- else -%}
-                  <img src="{{ item_img }}" alt="" loading="lazy">
-                {%- endif -%}
+                <img src="{{ item_thumb | escape }}" alt="" loading="lazy">
               </div>
             {%- endif -%}
             <div class="related-card__body">

@@ -1,7 +1,7 @@
 ---
 date: 2024-03-06
 tilte: 菲律賓之三大島群
-image: https://i.imgur.com/kwDJnwE.png
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-philippines.jpg
 layout: map
 permalink: map/philippines
 ---

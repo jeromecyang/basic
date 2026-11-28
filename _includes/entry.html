@@ -8,12 +8,9 @@
   <div class="entry-card">
     {% if post.image.thumbnail or post.image %}
       <a class="entry-card__thumb" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">
-        {% assign entry_image = post.image.thumbnail | default: post.image | relative_url | escape %}
-        {% if entry_image contains 'imgur.com' %}
-          <img src="{{ entry_image | replace: '.png', 'b.png' | replace: '.jpg', 'b.jpg' }}" alt="" loading="lazy">
-        {% else %}
-          <img src="{{ entry_image }}" alt="" loading="lazy">
-        {% endif %}
+        {% assign entry_image = post.image.thumbnail | default: post.image | relative_url %}
+        {% capture entry_thumb %}{% include imagekit-url.html url=entry_image tr='w-320,h-320,fo-auto,f-auto,q-auto' %}{% endcapture %}
+        <img src="{{ entry_thumb | escape }}" alt="" loading="lazy">
       </a>
     {% endif %}
     <div class="entry-card__body">

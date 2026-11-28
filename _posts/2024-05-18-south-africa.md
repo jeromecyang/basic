@@ -1,7 +1,7 @@
 ---
 date: 2024-05-18
 title: 南非各地方市鎮的優勢語言，與母語人士佔全國人口比例
-image: https://i.imgur.com/bcsDgc0.png
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-south-africa.jpg
 layout: map
 permalink: map/south-africa
 ---

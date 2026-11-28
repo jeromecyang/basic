@@ -2,7 +2,7 @@
 layout: page
 title: 地圖
 permalink: /maps/
-image: https://i.imgur.com/6TTweoe.png
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/banner-maps.png
 ---
 
 {%- assign maps = site.posts | where: "layout", "map" -%}
@@ -26,9 +26,7 @@ image: https://i.imgur.com/6TTweoe.png
 <div id="maps-gallery" class="map-gallery-grid">
   {%- for post in maps limit: 24 -%}
     {%- assign preview_img = post.image | relative_url -%}
-    {%- if preview_img contains 'imgur.com' -%}
-      {%- assign preview_img = preview_img | replace: '.png', 'l.png' | replace: '.jpg', 'l.jpg' -%}
-    {%- endif -%}
+    {%- capture preview_img -%}{% include imagekit-url.html url=preview_img tr='w-900,f-auto,q-auto' %}{%- endcapture -%}
     <a class="map-card" href="{{ post.url | relative_url }}">
       <div class="map-card__media">
         <img src="{{ preview_img | escape }}" alt="{{ post.title | escape }}" loading="lazy">
@@ -48,9 +46,7 @@ image: https://i.imgur.com/6TTweoe.png
 <script id="maps-archive-data" type="application/json">[
 {%- for post in maps -%}
   {%- assign preview_img = post.image | relative_url -%}
-  {%- if preview_img contains 'imgur.com' -%}
-    {%- assign preview_img = preview_img | replace: '.png', 'l.png' | replace: '.jpg', 'l.jpg' -%}
-  {%- endif -%}
+  {%- capture preview_img -%}{% include imagekit-url.html url=preview_img tr='w-900,f-auto,q-auto' %}{%- endcapture -%}
   {
     "title": {{ post.title | markdownify | strip_html | normalize_whitespace | jsonify }},
     "url": {{ post.url | relative_url | jsonify }},

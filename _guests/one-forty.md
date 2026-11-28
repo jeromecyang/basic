@@ -1,7 +1,7 @@
 ---
 title: One-Forty
 subtitle: 關注東南亞移工的非營利組織
-image: https://i.imgur.com/o7Y4Z50.jpg
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/guest-one-forty.png
 highlight: true
 order: 3
 ---

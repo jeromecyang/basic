@@ -1,7 +1,7 @@
 ---
 date: 2023-12-26
 title: 東南亞四國移工歷年在台人數（1994-2023）
-image: https://i.imgur.com/kEL1fcU.png
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-se-in-taiwan.png
 layout: map
 permalink: map/se-in-taiwan
 ---

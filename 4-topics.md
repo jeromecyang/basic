@@ -2,7 +2,7 @@
 layout: page
 title: 主題索引
 permalink: /topics/
-image: https://i.imgur.com/gYG4pwA.png
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/banner-main.png
 ---
 
 {%- assign date_format = site.date_format | default: "%Y年%-m月%-d日" -%}

@@ -14,7 +14,7 @@ tags:
 - Travel
 - Unbeaten
 permalink: '2019/08/18/xinjing-what-was-going-on'
-image: http://lifetimesojournertravel.files.wordpress.com/2019/08/4bcf5-0j_bxidnx94e_7gz_.jpg
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/4bcf5-0j_bxidnx94e_7gz_.jpg
 featured_en: true
 ---
 
@@ -24,10 +24,10 @@ featured_en: true
 Imagine a place like this: it has unparalleled natural beauty, many splendid snow-capped peaks above 7,000m, breathtaking view of alpine lakes, valleys and desserts, as well as people of great hospitality. But meanwhile, you’re overwhelmingly surveilled by an authoritarian government. You see police around every street corner, and security check (with walk-through metal detector) is necessary when entering a store, a hotel or any public space. When moving from one city to another, you‘re stopped every 30km for a roadside check, and gas stations are fortified with barbed wire and barricades. Last but not least, you’re obligated to let the police install a client to scan the content of your phone, at least once a day.
 
 Yes, such a place does exist on earth, and its name is Xinjiang, China. This is what I experienced there in May 2018, before the re-education camps and other de-extremification initiatives were uncovered by western media.
-![](http://lifetimesojournertravel.files.wordpress.com/2019/08/4bcf5-0j_bxidnx94e_7gz_.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/4bcf5-0j_bxidnx94e_7gz_.jpg)
 
 Horse-drawn carriages are still used near the bazaar in Kuqa
-![](http://lifetimesojournertravel.files.wordpress.com/2019/08/b5644-0yngnim0h03zsfv5o.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/b5644-0yngnim0h03zsfv5o.jpg)
 
 Gaotai residence, a traditional settlement in Kashgar soon to be eliminated
 
@@ -36,7 +36,7 @@ Gaotai residence, a traditional settlement in Kashgar soon to be eliminated
 
 
 The word “Xinjiang” literally means “the new territory”, implying that it’s not part of the “core territory” or “inner land” of Han Chinese (the primary ethnic group of China). Historically, it’s been home to various Turkic-Muslim groups (Uyghurs, Kazakhs, Kirghiz), as well as some Mongol and Tajik groups, which are culturally and linguistically connected to Central Asia. If you travel along the Silk Road from Central Asia to Xinjiang, like what I did, you’ll clearly see the cultural continuity between them.
-![](http://lifetimesojournertravel.files.wordpress.com/2019/08/9a769-0mmhukendjk1xgnvc.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/9a769-0mmhukendjk1xgnvc.jpg)
 
 In many ways, Xinjiang is more similar to Central Asia than the Chinese inner land
 
@@ -51,10 +51,10 @@ Prior to 19th century, the concept “Xinjiang” didn’t exist. Today’s Xinj
 However, the situation changed toward the end of 19th century. The Russian empire expanded into Central Asia and made some Turkic-Muslim nations protectorates. Meanwhile, Turkic nationalism began to rise. The situation forced the Chinese Qing Dynasty to strengthen their control of Central Asia. After several wars and treaties, Russia and China split this region, and the Chinese part of Central Asia was made a province called “Xinjiang” in 1884.
 
 After then, the local Turkic-Muslim powers were gradually removed, although China’s control of Xinjiang was still quite loose prior to 1949. And the Uyghur identity was just about to form — keep in mind that before then they were just a bunch of culturally similar Turkic-Muslim states, not an ethnicity.
-![](http://lifetimesojournertravel.files.wordpress.com/2019/08/1a895-0-21ccr_tu3mttyqe.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/1a895-0-21ccr_tu3mttyqe.jpg)
 
 The Jiaohe ruin, an abandoned city-state on the ancient Silk Road near Turpan. As part of Central Asia, Xinjiang was made of numerous small nations like this, periodically subject to China.
-![](http://lifetimesojournertravel.files.wordpress.com/2019/08/4d444-09achnacuomrgfz_w.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/4d444-09achnacuomrgfz_w.jpg)
 
 Night market in Kashgar old town. Without the red lanterns, you probably wouldn’t think this was in China.
 
@@ -71,13 +71,13 @@ On my way down from Tashkurgan, a Tajik-majority county near the China-Pakistan 
 In his view, while the current overwhelming surveillance was very annoying even for him as a Han Chinese, he still considered it reasonable and necessary:
 
 “It was similarly chaotic in Tibet few years ago! The government had to replace the military leader, with someone who was capable of suppressing the local revolts. Now Tibet is much better… the locals have calmed down, and many young people went to work in factories. Right now the government is doing the same thing in Xinjiang. Hopefully things will get better…”
-![](http://lifetimesojournertravel.files.wordpress.com/2019/08/9c55e-0pla6uemneylgoqpf.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/9c55e-0pla6uemneylgoqpf.jpg)
 
 A Han Chinese gentleman drove me down from Tashkurgan, a very remote county on Karakoram, the major maintain range between China and Pakistan, where the famous k2 is located.
-![](http://lifetimesojournertravel.files.wordpress.com/2019/08/476a0-0hs7wmdwvrrshrs_3.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/476a0-0hs7wmdwvrrshrs_3.jpg)
 
 Karakul, the most beautiful and tranquil spot on the Karakoram highway
-![](http://lifetimesojournertravel.files.wordpress.com/2019/08/95302-0hspe6b-5t-5hcrzk.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/95302-0hspe6b-5t-5hcrzk.jpg)
 
 A snow-capped peak of Karakoram
 
@@ -92,13 +92,13 @@ The first city I stayed in Xinjiang was Kashgar, the major metropolis in souther
 At that moment, I suddenly realized the existence of discrimination. While both Han Chinese and other minorities experienced inconvenience, the latter were treated more harshly than the former.
 
 This was again verified when I went up to Tashkurgan. On the way, the bus was stopped almost once every 30km for security check. Right before we finally arrived at the destination, just about 0.5km way, we were stopped again! However, this time the police officer made it very plain: “alright, all the minority folks, please show your IDs!” And as expected, I was completely neglected because of my Han Chinese look.
-![](http://lifetimesojournertravel.files.wordpress.com/2019/08/519ce-0ewm3bd19ctdpusyy.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/519ce-0ewm3bd19ctdpusyy.jpg)
 
 Bus from Kashgar to Tashkurgan
-![](http://lifetimesojournertravel.files.wordpress.com/2019/08/d5861-0kharemb8iirpj-df.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/d5861-0kharemb8iirpj-df.jpg)
 
 Bus from Kashgar to Tashkurgan
-![](http://lifetimesojournertravel.files.wordpress.com/2019/08/f4243-0yc4i76hp4qjafvyp.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/f4243-0yc4i76hp4qjafvyp.jpg)
 
 Tashkurgan is named among the prettiest places of China. But despite its attractiveness, it’s a remote, poor county, and experiencing difficulties as the Chinese government imposed more and more surveillance on minority groups.
 
@@ -115,10 +115,10 @@ I had a ver rough night in Aksu, one of the few Han-majority cities in Xinjiang.
 “Is it not gasoline? Drink it now and prove it to me!”
 
 So I did. “What the heck is going on here?” I murmured in my heart. But that was not yet the worst. Only a few hotels in Xinjiang were allowed to take foreign guests, and some even told me that I had to register my name at the police station first. It took me 2 hours and even a visit to a police station to find a lodge for the night. It was post-midnight when I finally settled down that night.
-![](http://lifetimesojournertravel.files.wordpress.com/2019/08/a1f79-0mzkmbtd90avntntr.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/a1f79-0mzkmbtd90avntntr.jpg)
 
 The Han-majority city Aksu. Police was visible in every major intersection in this contemporary metropolis.
-![](http://lifetimesojournertravel.files.wordpress.com/2019/08/6c686-0ikok1onnjzl_s0vm.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/6c686-0ikok1onnjzl_s0vm.jpg)
 
 While passing security check, I was asked to drink from this bottle, in order to prove it was tea, instead of gasoline.
 
@@ -129,10 +129,10 @@ While passing security check, I was asked to drink from this bottle, in order to
 In another Uyghur city Kuqa, the old town was transformed by the recent security policy. If you have been to Central Asia, you probably know that the old town is a district made of many narrow and curvy side streets, among which you tend to find the most authentic culture of a city. So is the city Kuqa. However, what’s different is, since security check became mandatory, blockage was set at every entrance, and the house closest to the entrance was often turned into a security station. “This is now probably the safest gated community on earth.” I told myself.
 
 Living here was hard, both for Han Chinese and other groups. When I took a shared taxi from Ulugqat to Kashgar, with a Uyghur driver and two other Han passengers, the entire ride was full of complaint. The Uyghur driver complaint how many hassles he had to go through every day, and the two Han Chinese said it was not any better for them. One young man told, if you’re a registered resident of Xinjiang, you’re basically trapped here — it’s very hard to get a permission to travel internationally, nor to relocate to another province of China.
-![](http://lifetimesojournertravel.files.wordpress.com/2019/08/3b8e0-04g2qavuqn34wmlzh.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/3b8e0-04g2qavuqn34wmlzh.jpg)
 
 While maintaining strong Turkic atmosphere, Kuqa experienced more changes recently due to the government’s de-extremification effort. The house in the middle was turned into a security check station, and you can see the shields as well as the soldier in helmet in the front.
-![](http://lifetimesojournertravel.files.wordpress.com/2019/08/94681-0dhn4vr0vmgnh6bkt.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/94681-0dhn4vr0vmgnh6bkt.jpg)
 
 Kuqa is still a Uyghur-majority city
 
@@ -145,10 +145,10 @@ Back to my time Kashgar. I was fortunate enough to be invited into a local house
 When would Xinjiang change? When would all the inconvenience and unreasonable suppress end? I don’t know. The only thing I know is, the problems won’t be solved automatically when the Uyghur become more educated, or when Xinjiang gets stabler and wealthier (these are the reasons China uses to justify the re-education camps).
 
 Cultural differences are what makes Xinjiang a great place to visit. As a backpacker, I’d love to see the differences be understood, respected and embraced, rather than suppressed.
-![](http://lifetimesojournertravel.files.wordpress.com/2019/08/e3302-0odg6s1qygbdrusbc.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/e3302-0odg6s1qygbdrusbc.jpg)
 
 A Uyghur boy in Kashgar old town
-![](http://lifetimesojournertravel.files.wordpress.com/2019/08/60824-09fcpwwwvluxcoqyy.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/60824-09fcpwwwvluxcoqyy.jpg)
 
 Turkic architecture is well-preserved in Kashgar old town, but the Uyghur culture is being eroded quickly.
 
@@ -161,6 +161,6 @@ The hardest part is probably to get a visa to China. Particularly if you are vis
 My most recommended cities are: **Kashgar**, **Kuqa** and **Turpan**, all of which are located along the northern rim of the Taklamakan Desert and accessible by train. **Tashkurgan**, the most beautiful part of my journey in Xinjiang, can be reached from Kashgar by hiring a pick-up track (5 hrs) or taking a bus (6–8 hrs, depending on how many security checks you run into).
 
 
-![](http://lifetimesojournertravel.files.wordpress.com/2019/08/47c56-0gxtkk6sdm26lk6fy.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/47c56-0gxtkk6sdm26lk6fy.jpg)
 
 Xinjiang is changing and being modernized, while many lasting problems are yet to be solved.

@@ -1,7 +1,7 @@
 ---
 date: 2024-05-10
 title: 美國南北戰爭誰是北方？誰又是南方？
-image: https://i.imgur.com/ODzyhi5.png
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-us-civil-war.jpg
 layout: map
 permalink: map/us-civil-war
 ---

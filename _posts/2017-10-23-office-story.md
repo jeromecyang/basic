@@ -11,10 +11,10 @@ tags:
 - Japan
 - Arts
 permalink: 2017/10/23/office-story
-image: https://lifetimesojournertravel.files.wordpress.com/2017/10/2ac80-20161117_161919.jpg
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/2ac80-20161117_161919.jpg
 ---
 
-![](https://lifetimesojournertravel.files.wordpress.com/2017/10/e60de-20171020_173535.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/e60de-20171020_173535.jpg)
 *我的辦公室一角*
 
 《校對女王》（地味にスゴイ！校閲ガール・河野悦子）是一部2016年秋季水10（週三晚上10點）的小說改編日劇，雖然收視率不低，卻被同檔期人氣超旺的《月薪嬌妻》（逃げるは恥だが役に立つ）強壓，一直到最近才被我注意到。
@@ -24,7 +24,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2017/10/2ac80-2016111
 《校對女王》描述的是主角河野悦子（石原聰美飾演）——一個一心想當光鮮亮麗的時尚雜誌編輯、卻被丟到出版社地下室陰暗角落裡當校對的年近30女性——在自己不喜歡的工作環境裡慢慢愛上自己原本討厭的工作、甚至改變了整個辦公室文化的故事。劇中的許多橋段都讓我有非常強烈的角色帶入感，像是在沈悶無趣的辦公室裡放上小飾品、工作到一半突然大叫（間接促成同事之間交流）、整個部門同事一起吃便當、試圖改變公司文化等等，都是讓我看了覺得相當有共鳴的情節。
 
 在這篇文章裡，我嘗試把一些劇中的情節和我這幾年在辦公室裡類似的際遇並列呈現，當作是看完劇之後的心得報告，同時也回顧這幾年在我現在公司裡苦盡甘來的過程。
-![](https://lifetimesojournertravel.files.wordpress.com/2017/10/28251-main-img.png)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/28251-main-img.png)
 *圖片取自官網 http://www.ntv.co.jp/jimisugo/*
 
 ## 誤上賊船的感覺
@@ -38,7 +38,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2017/10/2ac80-2016111
 改組之後的第一年，公司環境變得很惡劣，離職率非常高，最後除了少數跟我一路奮鬥下來的工程師之外，80%以上都離職了。那為什麼我們這些工程師會有如此高的忠誠度，一路陪著公司生死與共的走下來？這還用問，當然是因為工作簽證啊！我們這些沒有離職的人只有一個共同點，就是都需要靠工作簽證才能合法待在美國，其他有美國籍、有綠卡或是有配偶簽證可以靠的人當然早就跑光了。
 
 就像我當時堅持下來的原因根本不是工作本身，而是工作簽證，《校對女王》裡的河野悦子之所以沒有離職，為的是要賭一個「如果表現好就可以換到雜誌編輯部門」的機會。選擇現在的工作其實是為了工作以外的其他目的，這情況在職場其實也不少見吧。
-![](https://lifetimesojournertravel.files.wordpress.com/2017/10/2ac80-20161117_161919.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/2ac80-20161117_161919.jpg)
 *辦公室位在港口邊，有著得天獨厚的窗景*
 
 ## 辦公室裡的小樂趣
@@ -48,14 +48,14 @@ image: https://lifetimesojournertravel.files.wordpress.com/2017/10/2ac80-2016111
 《校閱女王》裡的河野悦子是個熱情而且富有創意的人，踏入校閱部辦公室之後馬上覺得這個地方既沈悶又無聊，因此開始想辦法讓辦公室變得有趣，甚至刻意趁一大早同事都還沒到達辦公室的時候在所有人的座位旁放上可愛的章魚吊飾（因為劇中和她不打不相識的編輯綽號叫做章魚）。這幾年我也嘗試在辦公室裡開發各種小樂趣。
 
 
-![](https://lifetimesojournertravel.files.wordpress.com/2017/10/893c8-screen2bshot2b2017-10-222bat2b7.30.422bpm.png)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/893c8-screen2bshot2b2017-10-222bat2b7.30.422bpm.png)
 
 
 ### 1. 整個辦公室都是我的飛機觀景台
 
 我的辦公室位在市中心東邊的堡壘點（Fort Point）和海港（Seaport）區，一棟大樓的8樓，會議室的窗口正好正對的羅根國際機場（Boston Logan International Airport, BOS）的9/27跑道。辦公室本身就是個視野極佳的觀景台，從窗戶望出去幾分鐘就可以看到不少飛機起降。有時候我會電腦上開著Flightradar24（顯示全球飛機即時動態的網站），如果看到某些嬌客如海南航空的787或阿聯酋的380，便算好時間帶著相機跑到窗口去拍。在無趣的工作中找到些令人期待的小事物，在辦公室的時間就會變得快一些。
 
-![](https://lifetimesojournertravel.files.wordpress.com/2017/10/a5a4f-img_6549.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/a5a4f-img_6549.jpg)
 *從我辦公室窗戶看到的機場跑道*
 
 ### 2. 把辦公室當成語言教室
@@ -64,7 +64,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2017/10/2ac80-2016111
 
 ![](https://2.bp.blogspot.com/-22gJLX4E8kQ/We09WocT50I/AAAAAAAAYAU/s1600/20171011_171422.jpg)
 
-![](https://lifetimesojournertravel.files.wordpress.com/2017/10/36757-20171011_171450.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/36757-20171011_171450.jpg)
 *在辦公室裡練習各國語言*
 
 ### 3. 裝飾（惡搞）自己和別人的座位
@@ -73,7 +73,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2017/10/2ac80-2016111
 
 當然除了自己的座位之外，我有時候也「順手」佈置一下別人的座位。我有個很喜歡有事沒事驚呼「Holy Guacamole」（用來替代Holy Sxxt）的主管，他的座位名牌有一天就被我換上了「Holy Guacamole」的牌子（而且我當時還笨笨的以為是Wholly Guacamole）。當我在《校對女王》裡看到用章魚吊飾暗地裡嘲笑綽號章魚的編輯的橋段時，馬上就覺得，這傢伙根本就和我師出同門呀！
 
-![](https://lifetimesojournertravel.files.wordpress.com/2017/10/0b07c-20171011_171422.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/0b07c-20171011_171422.jpg)
 *我座位旁的「裝飾品」*
 
 ### 4. 透過吃喝和同事搏感情
@@ -82,7 +82,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2017/10/2ac80-2016111
 
 由於公司附近的食物大多比較貴，也不符合我們這些外國人的飲食習慣，大多數人選擇各自帶飯盒到辦公室，但即使如此我們還是固定會聚在一起午餐，生菜沙拉、美式手撕豬肉（Pull Pork）、各種印度馬撒拉（Masala）、台式紅燒牛肉麵出現在同一張餐桌上是我們的日常。這個默契讓我們這些工作狂養成了中午離開座位休息的習慣，每天午餐時間的交流也間接讓公司裡的溝通變得更加順暢。
 
-![](https://lifetimesojournertravel.files.wordpress.com/2017/10/ec624-20161121_115522.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/ec624-20161121_115522.jpg)
 *公司內部potluck*
 
 其他的小樂趣還有很多，從投玩具球、射玩具槍到沒事突然開始唱聖誕節歌曲這類無厘頭的行徑都有，這裡就不一一贅述。這家原本讓我每天只想逃離的公司，後來經歷組織重整，惡劣的主管被高層拔掉、換上充滿幽默感和活力的新主管，這些樂趣也累積的越來越多，去辦公室的心情也不再像過去那麼不甘願了。
@@ -95,12 +95,12 @@ image: https://lifetimesojournertravel.files.wordpress.com/2017/10/2ac80-2016111
 
 《校閱女王》裡，河野悅子透過校對書籍變得超級博學多聞，甚至在特別篇（SP，指日劇在本篇播畢一段時間後以特別節目的方式復活）裡還夢到自己參加益智問答節目贏得冠軍。日劇的設定是有點太超現實了，但能透過和同事的對話了解這個世界，那種獲得知識的興奮感常常讓我讓我更有動力去辦公室。
 
-![](https://lifetimesojournertravel.files.wordpress.com/2017/10/91cce-20170414_131547.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/91cce-20170414_131547.jpg)
 *我的同事們——其中正常人並不多*
 
 ## 夢想的職業與天賦所在的職業
 
-![](https://lifetimesojournertravel.files.wordpress.com/2017/10/63d16-screen2bshot2b2017-10-222bat2b7.27.412bpm.png)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/63d16-screen2bshot2b2017-10-222bat2b7.27.412bpm.png)
 
 日劇向來愛說教，《校對女王》特別篇的結尾，總結全劇核心價值的說教台詞讓我特別有感：「畢竟夢想所在的職業並不等於天賦所在的職業。」夢想是成為時尚雜誌編輯的河野悅子，在特別篇裡達成了夢想，但最後卻發現原來比起編輯，自己的天賦和熱情似乎更適合校對，這也讓我馬上想到自己——在研究所畢業之前，進入科技業從來就不是我的夢想，甚至這五年多工作下來很多時候我都想要逃離，也付諸行動嘗試了一些可能性。但最近我卻意識到一件事：即使當一輩子的軟體工程師仍然不是我的夢想，繼續留在科技業卻可能是對我來說最好的選項。
 

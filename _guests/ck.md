@@ -1,7 +1,7 @@
 ---
 title: CK 郭麗敏
 subtitle: 中亞之心 FUN絲路
-image: https://i.imgur.com/mDHmYao.jpg
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/guest-ck.jpg
 facebook: https://www.facebook.com/ck.funsilkroad/
 website: https://www.taisilk.org.tw/
 highlight: true

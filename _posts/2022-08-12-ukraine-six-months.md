@@ -1,11 +1,11 @@
 ---
 date: 2022-08-12
 title: 將近六個月過去，現在的他們家在何方？
-image: https://i.imgur.com/YhezCns.jpg
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-ukraine-six-months.png
 layout: map
 permalink: map/ukraine-six-months
 ---
-![](https://i.imgur.com/YhezCns.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-ukraine-six-months.png)
 
 開戰之初，烏克蘭情勢是全球焦點，當時我也製作了幾張圖分享當時難民遷移的動向；如今將近半年過去，或許是個回來關注烏克蘭的好機會。讓我們一起來看看最新的數據吧！
 

@@ -1,12 +1,12 @@
 ---
 date: 2021-02-02
 title: 娘娘不要走火山絕交事件現場
-image: https://i.imgur.com/rq0ypC8.jpg
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-acatenango.png
 layout: map
 permalink: map/acatenango
 ---
 
-![](https://i.imgur.com/rq0ypC8.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-acatenango.png)
 
 EP36的搭配服用圖說來啦！！
 

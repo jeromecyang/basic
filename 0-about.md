@@ -2,7 +2,7 @@
 layout: page
 title: 關於節目
 permalink: /about/
-image: https://i.imgur.com/nkdJSHK.png
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/banner-about.png
 ---
 
 《旅行熱炒店：世界地理人文探索頻道》是一個從旅行經驗出發的 PODCAST 節目。我們不只分享旅行故事，更重要的是：**透過旅行經驗去認識各地的地理、歷史、人文與社會議題**。
@@ -23,7 +23,7 @@ image: https://i.imgur.com/nkdJSHK.png
 
 ## 主持人（主廚）： Jerome Yang
 
-<img src="https://i.imgur.com/Jp9uV72.jpg" width="320">
+<img src="https://ik.imagekit.io/bg6mlrw7i/travelwok/about-host.jpg" width="320">
 
 出生成長於台灣台北，小時候熱愛騎腳踏車到處亂跑，長大後就進化成全球趴趴走。大學畢業於地理學系，碩士為地理資訊系統專業，目前於美商科技公司擔任軟體工程師，居住於北加州灣區。工作之餘持續探索世界，著重於冷門國家、史地人文與社會議題，並將所見所聞轉化為文字與聲音創作，2020年起經營《旅行熱炒店》Podcast 至今，並著有《美國後巷》一書。
 

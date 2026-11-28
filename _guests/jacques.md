@@ -4,7 +4,7 @@ facebook: https://www.facebook.com/jacques.story/
 instagram: https://www.instagram.com/jacques.story/
 youtube: https://www.youtube.com/channel/UCDf0ic-okgmyNhoqXXYIVCw
 subtitle: 《甲殼哥的非洲故事》
-image: https://i.imgur.com/SKsUu2y.jpg
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/guest-jacques.png
 highlight: true
 order: 15
 ---

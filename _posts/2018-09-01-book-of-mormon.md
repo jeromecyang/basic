@@ -32,7 +32,7 @@ My answer is, not at all! Indeed I wouldn’t say all the jokes and satires are 
 
 （警告：下面有微量劇情雷，但不會提到劇情如何發展，還未看過劇者仍可安心服用；另外，有少量兒童不宜議題，特此提醒。）
 
-![](https://lifetimesojournertravel.files.wordpress.com/2018/09/18de4-20150723_103032.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/18de4-20150723_103032.jpg)
 *The Mormon Temple in Salt Lake City, UT, where the headquarters of the Latter-Day Saints Church are located.*
 
 ## 1. “Hasa Diga Eebowai” - a expression of “truth” in human heart 說出真心話的大冒險

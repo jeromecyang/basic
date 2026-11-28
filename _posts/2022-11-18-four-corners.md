@@ -1,11 +1,11 @@
 ---
 date: 2022-11-18
 title: 廣袤紅土大地上的家園，走入美國西南四角落區的原住民文化遺址
-image: https://i.imgur.com/xUTyLC7.jpg
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-four-corners.png
 layout: map
 permalink: map/four-corners
 ---
-![](https://i.imgur.com/xUTyLC7.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-four-corners.png)
 
 對於有旅行收集癖的人來說，50個州、63座國家公園都是常見的目標，比較偏門的人如我則還會對5片海外屬地、21個加州的西班牙傳教所（Missions）有興趣，當然西南部的原住民文化遺跡也不會放過！
 
@@ -17,20 +17,20 @@ permalink: map/four-corners
 
 （圖片除特別說明外，皆由EP121來賓Coyote提供。）
 
-![](https://i.imgur.com/efgASd7.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/efgASd7.png)
 
-![](https://i.imgur.com/uVV0sXj.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/uVV0sXj.png)
 
-![](https://i.imgur.com/hHGcqVo.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/hHGcqVo.png)
 
-![](https://i.imgur.com/dWse3ez.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/dWse3ez.png)
 
-![](https://i.imgur.com/lv8qPVH.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/lv8qPVH.png)
 
-![](https://i.imgur.com/gQAplZs.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/gQAplZs.png)
 
-![](https://i.imgur.com/jbGqnYb.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/jbGqnYb.png)
 
-![](https://i.imgur.com/ri1AgQS.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/ri1AgQS.png)
 
-![](https://i.imgur.com/iEOTwz3.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/iEOTwz3.png)

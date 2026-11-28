@@ -1,11 +1,11 @@
 ---
 date: 2022-07-25
 title: 革命已經成功，同志們可以回家了！1911年，孫文提前結束的美國募款之旅
-image: https://i.imgur.com/WsPUdPU.jpg
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-sun-travel.png
 layout: map
 permalink: map/sun-travel
 ---
-![](https://i.imgur.com/WsPUdPU.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-sun-travel.png)
 
 「我也是看了報紙，才知道武昌起義成功的！」
 

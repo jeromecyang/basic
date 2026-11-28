@@ -10,7 +10,7 @@ tags:
 - Music
 - Arts
 permalink: 2017/10/26/frozen-localization
-image: https://lifetimesojournertravel.files.wordpress.com/2017/10/d98fe-b1sirg_iuaeso_e.jpg
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/d98fe-b1sirg_iuaeso_e.jpg
 ---
 
 兩個月前的一天晚上，我正在網路上查「開ける」這個日文字的意思，結果Google打進去第一個跳出來的不是日文辭書，而是個youtube的影片，標題是《とびら開けて》，點進去原來是日文版《冰雪奇緣》（Frozen）裡的《Love Is An Open Door》，是由日文版的配音演員現場演唱，而且兩個人竟然還在舞台上做出和動畫中一樣的動作，實在是太可愛了（已融化）！於是那天晚上我像是發現新大陸一樣，把所有日文版《冰雪奇緣》的歌曲全部找出來聽了好幾次，嘗試從裡面抓到幾個剛學會的日文單字。
@@ -86,11 +86,11 @@ image: https://lifetimesojournertravel.files.wordpress.com/2017/10/d98fe-b1sirg_
 
 這裡一個有趣的現象是：有些語言的使用者非常多，但迪士尼並沒有製作這些語言的本地化版本，像是孟加拉語（Bengali）、旁遮普語（Punjabi）、吳語（Wu）、爪哇語（Javanese）、泰盧固語（Telugu）、馬拉地語（Marathi）、泰米爾語（Tamil）等，這些語言的母語使用者都在7000萬人以上，但或許是因為有廣泛使用的替代性語言，因此就沒有必要另外製作本地化版本；反倒是歐洲不少小國，包括人口只有100萬出頭的愛沙尼亞、30萬出頭的冰島，仍然有自己的本地化版本。
 
-![](https://lifetimesojournertravel.files.wordpress.com/2017/10/4b9b9-avcw-63011.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/4b9b9-avcw-63011.jpg)
 *Source: http://www.disney.co.jp/movie/anayuki/character/character01.html*
 
 
-![](https://lifetimesojournertravel.files.wordpress.com/2017/10/4b9b9-avcw-63011.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/4b9b9-avcw-63011.jpg)
 *Source: http://www.disney.co.jp/movie/anayuki/character/character01.html*
 
 
@@ -104,7 +104,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2017/10/d98fe-b1sirg_
 
 
 
-![](https://lifetimesojournertravel.files.wordpress.com/2017/10/88b39-decimalseparator.png)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/88b39-decimalseparator.png)
 *綠色：小數點使用逗號的地區藍色：小數點使用一點的地區紅色：小數點使用阿拉伯式逗號的地區By NuclearVacuum - File:BlankMap-World6.svgiThe source code of this SVG is valid., CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=10843055*
 
 至於《冰雪奇緣》的本地化，除了配音和字幕之外，比較有趣的部分是如何在41個語言裡面找到艾莎（Elsa）和安娜（Anna），不僅要為他們配對白，也要能夠唱他們的歌曲。讓我意外的是，這個高難度的任務並不是像軟體翻譯那樣直接外包出去，而是由Disney Character Voices International這個迪士尼的子公司全權負責。迪士尼對配音與配唱者的要求是：聲線必須和原本的艾莎與安娜相似、是該語言的母語使用者、在當地有一定知名度，所以光是為了找41種語言裡的艾莎就試鏡了200多人。除此之外，迪士尼也有考慮到各國在音樂上的偏好，例如廣東話以及台灣版本的艾莎聲音必須比其他國家的細一些，「因為那是（這些地方）文化的一部分。」除此之外，更不用說翻譯的歌詞如何和動畫完美對嘴、有的配音者必須由其他人代唱這些細節了。
@@ -113,7 +113,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2017/10/d98fe-b1sirg_
 
 
 
-![](https://lifetimesojournertravel.files.wordpress.com/2017/10/3aa64-4884.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/3aa64-4884.jpg)
 *Source: https://tw.movies.yahoo.com/movieinfo_main.html/id=4884*
 
 
@@ -168,7 +168,7 @@ Cancel
 
 
 
-![](https://lifetimesojournertravel.files.wordpress.com/2017/10/d98fe-b1sirg_iuaeso_e.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/d98fe-b1sirg_iuaeso_e.jpg)
 *Source: https://www.boston.com/culture/movies/2014/10/31/they-cant-let-it-go-elsa-costumes-are-here-to-stay*
 
 

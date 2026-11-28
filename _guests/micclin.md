@@ -1,7 +1,7 @@
 ---
 title: 林晉弘
 subtitle: 《庭院上的故事》Podcaster
-image: https://i.imgur.com/YkU8YH0.jpg
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/guest-micclin.jpg
 instagram: https://www.instagram.com/storyontheyard/
 facebook: https://www.facebook.com/Storyontheyard/
 ---

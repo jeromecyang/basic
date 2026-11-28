@@ -1,7 +1,7 @@
 ---
 date: 2024-01-18
 title: 摩爾門經記載的美洲歷史
-image: https://i.imgur.com/NkAUICF.png
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-book-of-mormon.png
 layout: map
 permalink: map/book-of-mormon
 ---

@@ -1,7 +1,7 @@
 ---
 date: 2025-03-31
 title: 緬甸地震：美國地質調查局公布之麥卡利震度分級地圖
-image: https://i.imgur.com/2ON1B1W.png
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-burma-earthquake.jpg
 layout: map
 permalink: map/burma-earthquake
 ---

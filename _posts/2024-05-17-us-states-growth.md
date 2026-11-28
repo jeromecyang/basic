@@ -1,7 +1,7 @@
 ---
 date: 2024-05-17
 title: 2022年中至2023年中，美國淨遷入人口與淨遷出人口超過1萬人的各州
-image: https://i.imgur.com/lMXCgE6.png
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-us-states-growth.jpg
 layout: map
 permalink: map/us-states-growth
 ---

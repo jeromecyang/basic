@@ -1,11 +1,11 @@
 ---
 date: 2023-04-09
 title: 海外領土、王室屬地與構成國如何組成聯合王國？
-image: https://i.imgur.com/sAoTIxh.jpg
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-commonwealth-realm.png
 layout: map
 permalink: map/commonwealth-realm
 ---
-![](https://i.imgur.com/sAoTIxh.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-commonwealth-realm.png)
 
 🚢 週末有點閑暇，來聊聊英國的「王室屬地」與「海外領土」吧！
 

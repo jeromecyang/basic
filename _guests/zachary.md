@@ -3,7 +3,7 @@ title: Zachary
 facebook: https://www.facebook.com/whatszach
 youtube: https://www.youtube.com/channel/UCBPiaI2Buirrhokm7ddsdHg
 subtitle: 國際媒體記者
-image: https://i.imgur.com/dEE5nYW.jpg
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/guest-zachary.jpg
 highlight: true
 order: 7
 ---

@@ -11,12 +11,12 @@ tags:
 - Soviet
 - Travel
 permalink: 2019/06/11/why-caucasus
-image: https://cdn-images-1.medium.com/max/800/0*eLrIe92BpfKSWMqG
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/eLrIe92BpfKSWMqG.jpg
 ---
 
 5月下旬從高加索地區回來之後，最常被身邊朋友問到的問題就是「你為什麼會想去那裡？」作為系列文章的第一篇，本文希望讓大家對於高加索地區有個基本概念，並且稍微了解我為何會想去。
 
-![](https://cdn-images-1.medium.com/max/800/0*eLrIe92BpfKSWMqG)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/eLrIe92BpfKSWMqG.jpg)
 *Ushguli，位在喬治亞深山裡、有著千年歷史的村莊*
 
 
@@ -24,7 +24,7 @@ image: https://cdn-images-1.medium.com/max/800/0*eLrIe92BpfKSWMqG
 
 
 高加索山（或高加索地區）是位在黑海與裡海之間的一道山脈，也被用來指山脈周圍的地區，山脈以北由俄羅斯境內的好幾個自治共和國（類似中國的少數民族自治區）管轄，以南則是一般通稱的「高加索三國」——喬治亞、亞美尼亞、亞塞拜然，整個範圍在1991年之前完全屬於蘇聯領土，蘇聯解體之後馬上就陷入各種武裝衝突中，而這不難理解——不算大的範圍裡有著如此多的國家與自治區，錯綜複雜的文化與族群組成讓這塊土地上佈滿了導火線。
-![](http://lifetimesojournertravel.files.wordpress.com/2019/06/e8a4a-1qehsaoe9drcclka3uqauqg.png)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/e8a4a-1qehsaoe9drcclka3uqauqg.png)
 
 
 ### 高加索地區有什麼特色？
@@ -34,17 +34,17 @@ image: https://cdn-images-1.medium.com/max/800/0*eLrIe92BpfKSWMqG
 
 **1.多元：**如前段所言，高加索地區文化非常多元，光是語言就有好幾十種。或許你會說，歐洲大陸不也是這樣嗎？但高加索地區的語言歧異度遠超過歐洲——大多數歐洲語言都是屬於相互關聯的印歐語族（Indo-European Language Family），而高加索地區不只三個國家的官方語言都屬於不同語族，如果加上少數族群的語言的話更囊括了至少五個語族之多，更不用說喬治亞與和亞美尼亞與至今仍然使用各自獨有的書寫系統。
 
-![](https://cdn-images-1.medium.com/max/800/0*FXWvGM5dMB187eOK)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/FXWvGM5dMB187eOK.jpg)
 *高加索三國語言及文化相當多元，圖為喬治亞首都第比利斯的Didude市場*
 
 **2. 古老：**喬治亞和亞美尼亞早在希臘時代就已經以王國的形式出現在地圖上，後來雖然強盛時領土廣闊、積弱時被其他帝國統治，其獨特的文化認同卻一直延續到今天，某種程度上來說是和希臘、羅馬「同梯」古代文明的活化石。因此來這裡可以見到已經建立超過2800年的城市葉里溫、已經作為國教超過1700年的亞美尼亞教會，還有可能已經持續居住了幾千年的高海拔村落。
 
-![](https://cdn-images-1.medium.com/max/800/0*k6sKno6-emTe9nNv)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/k6sKno6-emTe9nNv.jpg)
 *位在亞塞拜然北邊山間的聚落Xhinalug，同樣擁有千年歷史，至今仍然相當程度保存原本生活方式*
 
 **3. 蘇聯風味：**1991年蘇聯解體之後，幾乎所有成員國都經歷了很長一段經濟倒退、發展遲緩的時期，這意外的使得許多蘇聯時代的硬體被完整保留下來，而且至今還在使用中（雖然軟體上可能多少已有更新），如同一座動態博物館，讓我們即使在2019年仍有機會可以窺見80年代的蘇聯樣貌。
 
-![](https://cdn-images-1.medium.com/max/800/0*_qroZh-TiWa-WXd7)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/qroZh-TiWa-WXd7.jpg)
 *亞美尼亞首都葉里溫的階梯廣場Cascade Complex，典型的蘇聯式紀念碑建築*
 
 
@@ -67,7 +67,7 @@ image: https://cdn-images-1.medium.com/max/800/0*eLrIe92BpfKSWMqG
   3. 阿爾札赫（Artsakh），亞塞拜然境內亞美尼亞裔多數的地區，目前實質上獨立，被亞美尼亞視為領土一部份，也只能從亞美尼亞側前往；但如果護照上有其入境紀錄，會被亞塞拜然拒絕入境。
 
 
-![](http://lifetimesojournertravel.files.wordpress.com/2019/06/0febc-1w5w5udt6eyfwldw0n0c8ug.png)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/0febc-1w5w5udt6eyfwldw0n0c8ug.png)
 
 整體來說，高加索地區目前是非常安全的——沒有武裝衝突，治安狀況也非常好，甚至比西歐與南歐大城市更好一些；但是出發前最好能先了解當地的歷史，特別是族群之間的衝突，避免在旅行中挑起當地人的禁忌話題。喬治亞人和亞塞拜然人都不喜歡俄羅斯、亞塞拜然和亞美尼亞視彼此為宿敵，這兩點是值得留心的。
 
@@ -108,5 +108,5 @@ image: https://cdn-images-1.medium.com/max/800/0*eLrIe92BpfKSWMqG
 
 總結以上幾點我會這樣說：如果你打算到高加索地區自助旅行，最好先有在東亞、西歐以外國家，特別是東歐或前蘇聯國的自助經驗，對於掌握旅程中的不確定性有一定能力，並且有辦法在語言不通的情況下旅行。如果你具有以上的經驗和能力，我會說高加索地區自助旅行真的不難——不但不難，而且和充滿著樂趣！
 
-![](https://cdn-images-1.medium.com/max/800/0*gUW0Ja18Rg8r7RBF)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/gUW0Ja18Rg8r7RBF.jpg)
 *喬治亞首都第比利斯舊城，擁有融合東西方文化的建築風格*

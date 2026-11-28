@@ -11,7 +11,7 @@ tags:
 - Travel
 - Russia
 permalink: 2018/06/09/lake-baikal
-image: https://lifetimesojournertravel.files.wordpress.com/2018/06/b160c-img_6214.jpg
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/b160c-img_6214.jpg
 ---
 
 首先來解釋一下標題。出發前在網路上做功課時發現一個現象，那就是這幾年不少中亞北亞的遊記喜歡用「藍眼睛」來稱呼知名湖泊，例如西伯利亞的藍眼睛等等的。網路文章之間相互抄襲借用本是常態，不過我在這裡想要提一下「藍眼睛」這個哏的始祖：2000年杜蘊慈、黃惠玲著、大塊文化出版的中亞遊記書《地圖上的藍眼睛》。兩位當時年紀30左右的女性作者，在資訊相對貧乏的20年前就勇闖中亞，並且想出了「地圖上的藍眼睛」這樣易懂卻又生動的書名，書中描寫的風景與人文多年前就深深吸引了我，堪稱台灣旅遊文學中的經典。因此在「藍眼睛」一詞被到處濫用的今日，我想指出這個哏的原始出處是有必要的。
@@ -19,7 +19,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2018/06/b160c-img_621
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2018/06/b160c-img_6214.jpg)](https://lifetimesojournertravel.files.wordpress.com/2018/06/b160c-img_6214.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/b160c-img_6214.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/b160c-img_6214.jpg)
 
 
 
@@ -36,7 +36,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2018/06/b160c-img_621
 （話說上車前知道這一路風景一定好，我不斷跟司機說我要坐前座拍照，但不知什麼原因他一直不答應，我只好從後面第一排用長鏡頭往前伸。）
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2018/06/fedbb-img_5968.jpg)](https://lifetimesojournertravel.files.wordpress.com/2018/06/fedbb-img_5968.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/fedbb-img_5968.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/fedbb-img_5968.jpg)
 
 
 
@@ -44,7 +44,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2018/06/b160c-img_621
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2018/06/d1347-img_6022.jpg)](https://lifetimesojournertravel.files.wordpress.com/2018/06/d1347-img_6022.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/d1347-img_6022.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/d1347-img_6022.jpg)
 
 
 
@@ -52,7 +52,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2018/06/b160c-img_621
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2018/06/9651d-img_6033.jpg)](https://lifetimesojournertravel.files.wordpress.com/2018/06/9651d-img_6033.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/9651d-img_6033.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/9651d-img_6033.jpg)
 
 
 
@@ -68,7 +68,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2018/06/b160c-img_621
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2018/06/c6b14-img_6259.jpg)](https://lifetimesojournertravel.files.wordpress.com/2018/06/c6b14-img_6259.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/c6b14-img_6259.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/c6b14-img_6259.jpg)
 
 
 
@@ -76,7 +76,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2018/06/b160c-img_621
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2018/06/102b6-img_6044.jpg)](https://lifetimesojournertravel.files.wordpress.com/2018/06/102b6-img_6044.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/102b6-img_6044.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/102b6-img_6044.jpg)
 
 
 
@@ -92,7 +92,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2018/06/b160c-img_621
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2018/06/dd1a6-img_6255.jpg)](https://lifetimesojournertravel.files.wordpress.com/2018/06/dd1a6-img_6255.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/dd1a6-img_6255.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/dd1a6-img_6255.jpg)
 
 
 
@@ -100,7 +100,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2018/06/b160c-img_621
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2018/06/52727-img_6075.jpg)](https://lifetimesojournertravel.files.wordpress.com/2018/06/52727-img_6075.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/52727-img_6075.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/52727-img_6075.jpg)
 
 
 
@@ -127,7 +127,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2018/06/b160c-img_621
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2018/06/8fedf-img_6136.jpg)](https://lifetimesojournertravel.files.wordpress.com/2018/06/8fedf-img_6136.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/8fedf-img_6136.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/8fedf-img_6136.jpg)
 
 
 
@@ -157,7 +157,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2018/06/b160c-img_621
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2018/06/5667f-img_6089.jpg)](https://lifetimesojournertravel.files.wordpress.com/2018/06/5667f-img_6089.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/5667f-img_6089.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/5667f-img_6089.jpg)
 
 
 
@@ -184,7 +184,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2018/06/b160c-img_621
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2018/06/af79e-img_6096.jpg)](https://lifetimesojournertravel.files.wordpress.com/2018/06/af79e-img_6096.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/af79e-img_6096.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/af79e-img_6096.jpg)
 
 
 
@@ -192,7 +192,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2018/06/b160c-img_621
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2018/06/e4c96-img_6116.jpg)](https://lifetimesojournertravel.files.wordpress.com/2018/06/e4c96-img_6116.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/e4c96-img_6116.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/e4c96-img_6116.jpg)
 
 
 
@@ -200,7 +200,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2018/06/b160c-img_621
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2018/06/9c81a-img_6118.jpg)](https://lifetimesojournertravel.files.wordpress.com/2018/06/9c81a-img_6118.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/9c81a-img_6118.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/9c81a-img_6118.jpg)
 
 
 
@@ -216,7 +216,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2018/06/b160c-img_621
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2018/06/89e29-img_6216.jpg)](https://lifetimesojournertravel.files.wordpress.com/2018/06/89e29-img_6216.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/89e29-img_6216.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/89e29-img_6216.jpg)
 
 
 
@@ -272,7 +272,7 @@ Nikita's的晚餐也讓我印象深刻，當晚光是魚肉料理就有魚湯、
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2018/06/9281c-img_6175.jpg)](https://lifetimesojournertravel.files.wordpress.com/2018/06/9281c-img_6175.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/9281c-img_6175.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/9281c-img_6175.jpg)
 
 
 
@@ -296,7 +296,7 @@ Nikita's的晚餐也讓我印象深刻，當晚光是魚肉料理就有魚湯、
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2018/06/040f4-img_6221.jpg)](https://lifetimesojournertravel.files.wordpress.com/2018/06/040f4-img_6221.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/040f4-img_6221.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/040f4-img_6221.jpg)
 
 
 
@@ -331,7 +331,7 @@ Nikita's的晚餐也讓我印象深刻，當晚光是魚肉料理就有魚湯、
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2018/06/0d490-img_6140.jpg)](https://lifetimesojournertravel.files.wordpress.com/2018/06/0d490-img_6140.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/0d490-img_6140.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/0d490-img_6140.jpg)
 
 
 

@@ -1,7 +1,7 @@
 ---
 title: 客家小瑪 (Hakka Luna)
 subtitle: 作家、歷史老師、博士生
-image: https://i.imgur.com/j6rBU6z.png
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/guest-luna.png
 website: https://linktr.ee/hakkaluna
 facebook: https://www.facebook.com/Medusa.1st.princess/
 instagram: https://instagram.com/hakkaluna

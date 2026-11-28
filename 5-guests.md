@@ -2,7 +2,7 @@
 layout: page
 title: 來賓
 permalink: /guests/
-image: https://i.imgur.com/gYG4pwA.png
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/banner-main.png
 ---
 
 <p>感謝曾經來到《旅行熱炒店》分享故事與專業見解的所有來賓（共 {{ site.guests.size }} 位）。點選任一來賓卡片可閱讀簡介並瀏覽所有參與單集：</p>

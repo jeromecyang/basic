@@ -9,7 +9,7 @@ tags:
 - Cross-Culture
 - Immigration
 permalink: 2017/10/15/chinatown-october
-image: https://lifetimesojournertravel.files.wordpress.com/2017/10/62a86-img_1736.jpg
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/62a86-img_1736.jpg
 ---
 
 十月，對於美國的華埠（中國城）來說是相當忙碌的一個月，因為這裡的人要慶祝所謂的「國慶」，而且不只是一個，而是兩個相隔九天、不知道究竟是屬於一個還是兩個不同國家的「國慶節」。而我，其實也就只是個常常在華埠出入的局外人，完全沒有參與過僑界的活動，只不過每年這樣看著十月一次又一次的來到，覺得應該要記錄一下自己的觀察，於是刻意在今年的10月11日，下班之後掛著單眼相機，把自己當成一個觀光客，稍微記錄自己所看到的華埠。
@@ -20,7 +20,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2017/10/62a86-img_173
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2017/10/62a86-img_1736.jpg)](https://lifetimesojournertravel.files.wordpress.com/2017/10/62a86-img_1736.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/62a86-img_1736.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/62a86-img_1736.jpg)
 
 
 
@@ -36,7 +36,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2017/10/62a86-img_173
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2017/10/b28e7-img_1749.jpg)](https://lifetimesojournertravel.files.wordpress.com/2017/10/b28e7-img_1749.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/b28e7-img_1749.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/b28e7-img_1749.jpg)
 
 
 
@@ -44,7 +44,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2017/10/62a86-img_173
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2017/10/ba51b-img_1743.jpg)](https://lifetimesojournertravel.files.wordpress.com/2017/10/ba51b-img_1743.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/ba51b-img_1743.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/ba51b-img_1743.jpg)
 
 
 
@@ -68,7 +68,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2017/10/62a86-img_173
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2017/10/77c7e-img_1730.jpg)](https://lifetimesojournertravel.files.wordpress.com/2017/10/77c7e-img_1730.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/77c7e-img_1730.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/77c7e-img_1730.jpg)
 
 
 
@@ -76,7 +76,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2017/10/62a86-img_173
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2017/10/74990-img_1747.jpg)](https://lifetimesojournertravel.files.wordpress.com/2017/10/74990-img_1747.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/74990-img_1747.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/74990-img_1747.jpg)
 
 
 
@@ -132,7 +132,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2017/10/62a86-img_173
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2017/10/1d2fd-img_1728.jpg)](https://lifetimesojournertravel.files.wordpress.com/2017/10/1d2fd-img_1728.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/1d2fd-img_1728.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/1d2fd-img_1728.jpg)
 
 
 
@@ -148,7 +148,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2017/10/62a86-img_173
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2017/10/674b0-img_1744.jpg)](https://lifetimesojournertravel.files.wordpress.com/2017/10/674b0-img_1744.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/674b0-img_1744.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/674b0-img_1744.jpg)
 
 
 
@@ -164,7 +164,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2017/10/62a86-img_173
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2017/10/1354e-img_1734.jpg)](https://lifetimesojournertravel.files.wordpress.com/2017/10/1354e-img_1734.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/1354e-img_1734.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/1354e-img_1734.jpg)
 
 
 
@@ -180,7 +180,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2017/10/62a86-img_173
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2017/10/56b58-img_1729.jpg)](https://lifetimesojournertravel.files.wordpress.com/2017/10/56b58-img_1729.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/56b58-img_1729.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/56b58-img_1729.jpg)
 
 
 
@@ -196,7 +196,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2017/10/62a86-img_173
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2017/10/40deb-img_1748.jpg)](https://lifetimesojournertravel.files.wordpress.com/2017/10/40deb-img_1748.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/40deb-img_1748.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/40deb-img_1748.jpg)
 
 
 
@@ -204,7 +204,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2017/10/62a86-img_173
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2017/10/284a2-img_1746.jpg)](https://lifetimesojournertravel.files.wordpress.com/2017/10/284a2-img_1746.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/284a2-img_1746.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/284a2-img_1746.jpg)
 
 
 
@@ -220,7 +220,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2017/10/62a86-img_173
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2017/10/13b59-img_1735.jpg)](https://lifetimesojournertravel.files.wordpress.com/2017/10/13b59-img_1735.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/13b59-img_1735.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/13b59-img_1735.jpg)
 
 
 
@@ -228,7 +228,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2017/10/62a86-img_173
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2017/10/ea740-img_1742.jpg)](https://lifetimesojournertravel.files.wordpress.com/2017/10/ea740-img_1742.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/ea740-img_1742.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/ea740-img_1742.jpg)
 
 
 
@@ -236,7 +236,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2017/10/62a86-img_173
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2017/10/5010b-img_1737.jpg)](https://lifetimesojournertravel.files.wordpress.com/2017/10/5010b-img_1737.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/5010b-img_1737.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/5010b-img_1737.jpg)
 
 
 
@@ -244,7 +244,7 @@ image: https://lifetimesojournertravel.files.wordpress.com/2017/10/62a86-img_173
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2017/10/baac2-20170719_191126.jpg)](https://lifetimesojournertravel.files.wordpress.com/2017/10/baac2-20170719_191126.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/baac2-20170719_191126.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/baac2-20170719_191126.jpg)
 
 
 
@@ -261,9 +261,9 @@ ROC是一面我們從小就熟悉的旗幟，但總是要長大了之後才知�
 所謂的華人，或者英文裡所說的Chinese，一定要用PRC政府規定的旗幟來代表嗎？這無關對於PRC政權是否支持，存粹只是針對「什麼旗幟或符號可以代表這一群人」。在這裡我看到了多種可能性，而且這些可能性在2017年的波士頓，可以毫不衝突的同時展現在華埠裡面。
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2017/10/d6858-img_1731.jpg)](https://lifetimesojournertravel.files.wordpress.com/2017/10/d6858-img_1731.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/d6858-img_1731.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/d6858-img_1731.jpg)
 
 
 
 
-[![](https://lifetimesojournertravel.files.wordpress.com/2017/10/d0375-img_1740.jpg)](https://lifetimesojournertravel.files.wordpress.com/2017/10/d0375-img_1740.jpg)
+[![](https://ik.imagekit.io/bg6mlrw7i/travelwok/d0375-img_1740.jpg)](https://ik.imagekit.io/bg6mlrw7i/travelwok/d0375-img_1740.jpg)

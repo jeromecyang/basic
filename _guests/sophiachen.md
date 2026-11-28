@@ -1,7 +1,7 @@
 ---
 title: 陳菲婭 Sophia Chen
 subtitle: 人道地理人｜島嶼性與韌性研究者
-image: https://i.imgur.com/2PFtsxs.png
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/guest-sophiachen.png
 ---
 陳菲婭 Sophia Chen，加拿大蒙特婁人，母語閩東話，父語法文。成長於多重語境交錯的日常，自小體會到語言即疆界，能言者方得其位。受訓於麥基爾大學與洛桑聯邦理工學院，三重地理人（自然、城市、空間資訊工程），專研災害風險、島嶼韌性與邊緣社群的空間正義。現任加拿大紅十字會全國社區地圖（community mapping）項目負責人，並長期擔任聯合國經濟及社會理事會（ECOSOC）與國際勞工組織（ILO）永續工作與經濟（SDG8）政策領域的青年代表。
 

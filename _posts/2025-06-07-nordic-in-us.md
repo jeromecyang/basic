@@ -1,7 +1,7 @@
 ---
 date: 2025-06-07
 title: 美國北歐族裔
-image: https://i.imgur.com/JZx3j4c.png
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-nordic-in-us.jpg
 layout: map
 permalink: map/nordic-in-us
 ---

@@ -1,11 +1,11 @@
 ---
 date: 2023-05-12
 title: 新加坡人的族群組成
-image: https://i.imgur.com/uAD5qnQ.jpg
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-singaporean.png
 layout: map
 permalink: map/singaporean
 ---
-![](https://i.imgur.com/uAD5qnQ.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-singaporean.png)
 
 🇸🇬 當我第一眼看到新加坡人口普查數據的時候，整個人欣喜若狂：「Ｘ，挖到寶了！！！」
 

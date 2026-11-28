@@ -12,13 +12,13 @@ tags:
 - Travel
 - Unbeaten
 permalink: '2019/08/09/siberian-railway'
-image: https://cdn-images-1.medium.com/max/800/0*_PRhztht7avQuQ0n
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/PRhztht7avQuQ0n.jpg
 featured_en: true
 ---
 
 Last June (2018), I took the Trans-Siberian Railway from Zabaykalsk in the Far East all the way to St Petersburg via Lake Baikal, Ekaterinburg, Kazan and Moscow. Since it’s a week-long train ride, most travelers would divide it into several segments, so did I. Nevertheless, there was still an extremely long train ride from Irkutsk (gateway to Lake Baikal) and Ekaterinburg, which took 52 hours (3 nights and 2 days). This is the longest continuous train ride in my life (second longest: Chicago to LA on the Amtrak Southwest Chief, 42 hours).
-![](https://cdn-images-1.medium.com/max/800/0*_PRhztht7avQuQ0n)At Novosibirsk (literally “New Siberia”), a major city and train stop in Siberia
-![](https://cdn-images-1.medium.com/max/800/0*LvfKmCoANu1IKv7I)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/PRhztht7avQuQ0n.jpg)At Novosibirsk (literally “New Siberia”), a major city and train stop in Siberia
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/LvfKmCoANu1IKv7I.jpg)
 
 Typical scenery along the Trans-Siberian Railway
 So, how did it feel like to spend 52 hours on a train? To be honest, it was very fun!
@@ -41,22 +41,22 @@ So, how did it feel like to spend 52 hours on a train? To be honest, it was very
 **Bored?** Not really. Siberia is gorgeous in the summer. It might not be astonishing at all, but the beautiful and tranquil prairie, forest and villages flying by had never got me tired.
 
 
-![](https://cdn-images-1.medium.com/max/800/0*-xQHNXzKdSSubhI7)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/xQHNXzKdSSubhI7.jpg)
 
 Inside the train — each section has 6 berths, 2 on one side and 4 on the other. Folding tables are used during daytime.
-![](https://cdn-images-1.medium.com/max/800/0*nTRKqubPmrriunRv)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/nTRKqubPmrriunRv.jpg)
 
 My Uzbek friend used a pen and a notebook to show me how the Uzbek flag looks like
-![](https://cdn-images-1.medium.com/max/800/0*-tLjEq6j1aUJVJfD)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/tLjEq6j1aUJVJfD.jpg)
 
 Every meal can be a feast when you meet some incredibly generous people.
-![](https://cdn-images-1.medium.com/max/800/0*VPZOkmIsBP4Po-HD)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/VPZOkmIsBP4Po-HD.jpg)
 
 The train tends to stop for a long time at major cities, when you can get out of the train and stretch
-![](https://cdn-images-1.medium.com/max/800/0*5ptn9P4nzLEmhSJ_)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/5ptn9P4nzLEmhSJ_.jpg)
 
 Along the way
-![](https://cdn-images-1.medium.com/max/800/0*xWbGdJN4tlWi-3gR)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/xWbGdJN4tlWi-3gR.jpg)
 
 Along the way
 
@@ -85,16 +85,16 @@ If you travel like me on the mainline from Zabaykalsk (across the border from Ma
 **Kazan:** capital of Tartarstan, a Turkic-majority autonomous republic within the Russian Federation. Splendid mosques and sophisticated Orthodox churches stand here side by side.
 
 
-![](https://cdn-images-1.medium.com/max/800/0*UuhdI3Q5RTgsQLPl)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/UuhdI3Q5RTgsQLPl.jpg)
 
 Ulan-Ude
-![](https://cdn-images-1.medium.com/max/800/0*KyezXx_RjgBJml1B)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/KyezXx_RjgBJml1B.jpg)
 
 130 Kvartal in Irkutsk
-![](https://cdn-images-1.medium.com/max/800/0*N9YrHUvDi0TSsHZd)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/N9YrHUvDi0TSsHZd.jpg)
 
 Ganina Yama near Ekaterinburg, where several delicate wooden churches stand
-![](https://cdn-images-1.medium.com/max/800/0*VD2oPsPN31YGd214)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/VD2oPsPN31YGd214.jpg)
 
 Mosque in Kazan
 
@@ -122,6 +122,6 @@ Mosque in Kazan
 **If you cannot find ticket from city A to city B, try to break it down into more segments.** There tends to be more options if you go by shorter segments, and may cost less as well.
 
 
-![](https://cdn-images-1.medium.com/max/800/0*tLznjtt_hJiXjc-H)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/tLznjtt_hJiXjc-H.jpg)
 
 The beginning of the grand railway, Moscow

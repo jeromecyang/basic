@@ -1,18 +1,18 @@
 ---
 date: 2021-09-26
 title: 俄羅斯與他的快樂夥伴們，那些傻傻分不清楚的東方/共產陣營組織
-image: https://i.imgur.com/BFJA8ng.jpg
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-eastern-bloc.jpg
 layout: map
 permalink: map/eastern-bloc
 ---
 
-![](https://i.imgur.com/BFJA8ng.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-eastern-bloc.jpg)
 
 透過EP70詳（冗）細（長）的介紹，我們又解鎖了一個前蘇聯國家：亞美尼亞！但在創作過程中我發現，許多成長於非共產國家的人常常搞不清楚「蘇聯」、「東歐」、「第二世界」、「華沙公約」組織之間的關係，往往將他們當成一群「差不多」的國家；我猜要是考試中出現「羅馬尼亞是不是前蘇聯國家」這種題目，掙扎的人恐怕不在少數吧。
 
 但這完全是情有可原的——畢竟，這些由東方/共產陣營發展出來的聯盟有好多個，每個涵蓋的範圍都不一樣，而且還隨著時間不斷改變，一般人沒事無聊也不會去記這些東西。因此，這集的補充圖表，就嘗試用「類地圖」的呈現方式，幫大家整理一下這些組織——畢竟，其中好幾位蘇聯的前夥伴們，現在可是瘋狂捐疫苗給台灣的大恩人啊～😂
 
-![](https://i.imgur.com/2SfCiyS.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/2SfCiyS.jpg)
 
 1. 蘇聯（蘇維埃社會主義共和國聯盟，USSR）
 
@@ -30,40 +30,40 @@ permalink: map/eastern-bloc
 - 高加索3國原本為一國，稱為外高加索，後來才分割。
 - 波羅的海3國後來才併入，摩爾多瓦與中亞5國也都是後來才一一成立。
 
-![](https://i.imgur.com/AeI0yX9.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/AeI0yX9.jpg)
 
 2. 華沙公約組織（友好合作互助條約，Warsaw Pact）
 - 1955-1991年之間存在、與北約對抗的共產國家政治軍事同盟
 - 阿爾巴尼亞於1961年停止參與，1968年正式退出
 - 南斯拉夫於組織成立前就和蘇聯關係破裂
 
-![](https://i.imgur.com/uPX8HUe.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/uPX8HUe.jpg)
 
 3. 經濟互助委員會（COMECON）
 - 1949-1991年之間存在、與歐洲經濟共同體對抗的共產國家經濟同盟
 - 阿爾巴尼亞於1961年停止參與，1987年正式退出
 - 其他還有許多國家都曾以觀察員身份列席，族繁不及備載
 
-![](https://i.imgur.com/bzN5aUM.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/bzN5aUM.jpg)
 
 4. 獨立國家國協（獨立國家聯合體，CIS）
 - 1991年成立、由前蘇聯成員國組成、類似大英國協的地區政治協調組織
 - 15國中原本除了波羅的海3國都有簽署，但喬治亞2008年退出，烏克蘭與土庫曼則未正式加入，因此目前成員僅有9國
 
-![](https://i.imgur.com/fsrvmzM.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/fsrvmzM.jpg)
 
 5. 集體安全條約組織（CSTO）
 - 1992年成立、目前由6個前蘇聯成員國組成的軍事聯盟
 - 原本有9國，喬治亞、亞塞拜然與烏茲別克退出，其中喬治亞未來可能加入北約陣營
 
-![](https://i.imgur.com/gl5Sh6I.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/gl5Sh6I.jpg)
 
 6. 歐亞經濟聯盟（EAEU）
 - 2011年成立、目前由5個前蘇聯成員國組成的經濟合作組織
 - 比起上面CSTO少了塔吉克，主因為塔吉克與吉爾吉斯之間的邊界糾紛，但塔吉克未來仍然可能加入
 - 烏茲別克現為觀察員，可能在未來1-2年內成為成員國
 
-![](https://i.imgur.com/ucwP2K1.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/ucwP2K1.jpg)
 
 7. 捐贈疫苗給台灣的國家們
 - 截至2021年9月止，前述國家中慷慨向台灣捐贈疫苗的國家

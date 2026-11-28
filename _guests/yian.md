@@ -1,7 +1,7 @@
 ---
 title: 李易安
 subtitle: 報導者記者、作家、譯者
-image: https://i.imgur.com/pFu3BOL.jpg
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/guest-yian.jpg
 highlight: true
 order: 4
 ---

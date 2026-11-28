@@ -1,12 +1,12 @@
 ---
 date: 2021-02-17
 title: 神社在台灣
-image: https://i.imgur.com/NSuW1GZ.jpg
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-taiwan-jinja.jpg
 layout: map
 permalink: map/taiwan-jinja
 ---
 
-![](https://i.imgur.com/NSuW1GZ.jpg)
+![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-taiwan-jinja.jpg)
 
 EP38的搭配服用地圖終於來了！毫無意外的，當然就是做全台灣的神社分佈圖啦！廢話不多說，以下摘錄幾個重點——
 
