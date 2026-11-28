@@ -4,6 +4,9 @@ title: 東非漫威宇宙之歷史連動
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-east-africa-history.jpg
 layout: map
 permalink: map/east-africa-history
+tags:
+- East Africa
+- Geopolitics
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-east-africa-history.jpg)

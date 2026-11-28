@@ -4,6 +4,9 @@ title: 從埃及、蘇丹、衣索比亞、肯亞到坦尚尼亞的陸路旅行�
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-north-east-africa.png
 layout: map
 permalink: map/north-east-africa
+tags:
+- North Africa
+- East Africa
 ---
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-north-east-africa.png)
 

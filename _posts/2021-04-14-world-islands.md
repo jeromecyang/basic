@@ -4,6 +4,9 @@ title: 這是一張世界地圖（當所有大陸都消失、只剩下島嶼時�
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-world-islands.png
 layout: map
 permalink: map/world-islands
+tags:
+- Other
+- Landscape
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-world-islands.png)

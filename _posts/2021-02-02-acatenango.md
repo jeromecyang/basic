@@ -4,6 +4,11 @@ title: 娘娘不要走火山絕交事件現場
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-acatenango.png
 layout: map
 permalink: map/acatenango
+tags:
+- Central America
+- Latin America
+- Landscape
+- Outdoor
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-acatenango.png)

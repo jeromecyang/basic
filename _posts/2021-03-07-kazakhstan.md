@@ -4,6 +4,9 @@ title: 哈薩克，廖珮岑的遊牧過渡帶探索路線
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-kazakhstan.jpg
 layout: map
 permalink: map/kazakhstan
+tags:
+- Central Asia
+- Soviet
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-kazakhstan.jpg)

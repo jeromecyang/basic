@@ -4,6 +4,10 @@ title: 第二次世界大戰期間美國強制拘留日裔人士
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-japanese-internment.png
 layout: map
 permalink: map/japanese-internment
+tags:
+- North America
+- US West
+- Immigration
 ---
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-japanese-internment.png)
 

@@ -4,6 +4,9 @@ title: 南美各國人口與面積占整個南美洲的比例
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-south-america.jpg
 layout: map
 permalink: map/south-america
+tags:
+- South America
+- Latin America
 ---
 🇧🇷 終於，節目上聊了兩集巴西之後，我們的貼文分享也要趕上了！
 

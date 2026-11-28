@@ -4,6 +4,11 @@ image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-north-caucasus.png
 date: 2022-05-01
 layout: map
 permalink: map/north-caucasus
+tags:
+- Caucasus
+- Eastern Europe
+- Soviet
+- Geopolitics
 ---
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-north-caucasus.png)
 

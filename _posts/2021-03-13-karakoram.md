@@ -4,6 +4,10 @@ title: 在世界屋脊上背包旅行
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-karakoram.png
 layout: map
 permalink: map/karakoram
+tags:
+- Central Asia
+- South Asia
+- Landscape
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-karakoram.png)

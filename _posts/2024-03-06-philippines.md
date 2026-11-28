@@ -4,6 +4,8 @@ tilte: 菲律賓之三大島群
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-philippines.jpg
 layout: map
 permalink: map/philippines
+tags:
+- Southeast Asia
 ---
 EP167終於聊到東亞島鏈上的鄰居，菲律賓。這個人口超過一億、擁有7641座島嶼、82個省的複雜國家，我們可以先從「三大島群」的概念開始認識它：
 

@@ -4,6 +4,12 @@ image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-fortune-cookie-sf.png
 date: 2022-06-17
 layout: map
 permalink: map/fortune-cookie-sf
+tags:
+- North America
+- US West
+- Food
+- Immigration
+- Cross-Culture
 ---
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-fortune-cookie-sf.png)
 

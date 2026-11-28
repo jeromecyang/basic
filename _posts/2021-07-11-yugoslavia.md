@@ -4,6 +4,9 @@ title: 政治實體中有政治實體：南斯拉夫的聯邦體制（1974-1992�
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-yugoslavia.jpg
 layout: map
 permalink: map/yugoslavia
+tags:
+- Southeastern Europe
+- Geopolitics
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-yugoslavia.jpg)

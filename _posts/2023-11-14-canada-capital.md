@@ -4,6 +4,10 @@ title: 加拿大首都的奇幻漂流
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-canada-capital.jpg
 layout: map
 permalink: map/canada-capital
+tags:
+- North America
+- Colonialism
+- Language
 ---
 最早殖民加拿大核心地帶的是法國人。在19世紀中期以前，加拿大的人口是以法語使用者為多數；後來隨著英語人口追上法語人口，兩派人馬的較勁成為加拿大19世紀政治的基調，而這個現象也反映在首都的選擇上。
 

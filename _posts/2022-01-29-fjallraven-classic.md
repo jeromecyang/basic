@@ -4,6 +4,10 @@ title: Fjällräven Classic Sweden，跟著瑞典戶外品牌行走國王小徑�
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-fjallraven-classic.png
 layout: map
 permalink: map/fjallraven-classic
+tags:
+- Northern Europe
+- Arctic
+- Outdoor
 ---
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-fjallraven-classic.png)
 

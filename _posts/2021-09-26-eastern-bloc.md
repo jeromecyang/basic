@@ -4,6 +4,12 @@ title: 俄羅斯與他的快樂夥伴們，那些傻傻分不清楚的東方/共
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-eastern-bloc.jpg
 layout: map
 permalink: map/eastern-bloc
+tags:
+- Eastern Europe
+- Caucasus
+- Central Asia
+- Soviet
+- Geopolitics
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-eastern-bloc.jpg)

@@ -4,6 +4,10 @@ title: 紐約市各區居民的最大宗海外出生地
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-us-backstreet-3.png
 layout: map
 permalink: map/us-backstreet-3
+tags:
+- North America
+- US Northeast
+- Immigration
 ---
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-us-backstreet-3.png)
 

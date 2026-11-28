@@ -4,6 +4,10 @@ title: 被遺忘的難民熱點：委內瑞拉人大量出走中
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-venezuela.jpg
 layout: map
 permalink: map/venezuela
+tags:
+- South America
+- Latin America
+- Immigration
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-venezuela.jpg)

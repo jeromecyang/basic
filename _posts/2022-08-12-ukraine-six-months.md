@@ -4,6 +4,11 @@ title: 將近六個月過去，現在的他們家在何方？
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-ukraine-six-months.png
 layout: map
 permalink: map/ukraine-six-months
+tags:
+- Eastern Europe
+- Soviet
+- Geopolitics
+- Immigration
 ---
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-ukraine-six-months.png)
 

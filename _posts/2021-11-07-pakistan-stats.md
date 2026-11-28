@@ -4,6 +4,8 @@ title: 用統計數字認識巴基斯坦——貧窮率、成人識字率之性�
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-pakistan-stats.jpg
 layout: map
 permalink: map/pakistan-stats
+tags:
+- South Asia
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-pakistan-stats.jpg)

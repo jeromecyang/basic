@@ -4,6 +4,10 @@ title: 日本的朝聖之路，四國八十八箇所
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-shikoku-trail.jpg
 layout: map
 permalink: map/shikoku-trail
+tags:
+- Northeast Asia
+- Outdoor
+- Religion
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-shikoku-trail.jpg)

@@ -4,6 +4,10 @@ title: 以上這些州，面積都比台灣大！
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-larger-than-taiwan.jpg
 layout: map
 permalink: map/larger-than-taiwan
+tags:
+- North America
+- Taiwan
+- US Magnifier
 ---
 🇺🇸 不只是佛羅里達，美國還有很多州，面積都比＿＿大！！
 

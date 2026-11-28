@@ -4,6 +4,11 @@ title: 重返冷戰最前線，阿留申群島
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-us-backstreet-1.jpg
 layout: map
 permalink: map/us-backstreet-1
+tags:
+- Alaska
+- Arctic
+- North America
+- Landscape
 ---
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-us-backstreet-1.jpg)
 

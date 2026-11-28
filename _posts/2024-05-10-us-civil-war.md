@@ -4,6 +4,10 @@ title: 美國南北戰爭誰是北方？誰又是南方？
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-us-civil-war.jpg
 layout: map
 permalink: map/us-civil-war
+tags:
+- North America
+- US South
+- Colonialism
 ---
 不少國家都曾經有過「戰南北」的歷史，美國也是其中之一。
 

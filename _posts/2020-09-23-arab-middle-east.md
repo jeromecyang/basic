@@ -4,6 +4,10 @@ title: 阿拉伯國家？中東國家？或者以上皆是？
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-arab-middle-east.jpg
 layout: map
 permalink: map/arab-middle-east
+tags:
+- Middle East
+- North Africa
+- Islam
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-arab-middle-east.jpg)

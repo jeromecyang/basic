@@ -4,6 +4,10 @@ title: 印度尼西亞，34個省級行政區的主要宗教版圖
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-indonesia.png
 layout: map
 permalink: map/indonesia
+tags:
+- Southeast Asia
+- Islam
+- Religion
 ---
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-indonesia.png)
 

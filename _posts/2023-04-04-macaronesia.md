@@ -4,6 +4,10 @@ title: 歐洲人航向西方的前哨站：馬卡羅尼西亞
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-macaronesia.png
 layout: map
 permalink: map/macaronesia
+tags:
+- Southern Europe
+- North Africa
+- Landscape
 ---
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-macaronesia.png)
 

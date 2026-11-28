@@ -4,6 +4,10 @@ title: 法屬印度支那的構成，保護國、殖民地與租界
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-french-indochina.png
 layout: map
 permalink: map/french-indochina
+tags:
+- Southeast Asia
+- Western Europe
+- Colonialism
 ---
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-french-indochina.png)
 

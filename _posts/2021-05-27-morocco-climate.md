@@ -4,6 +4,9 @@ title: 從氣候分區認識摩洛哥
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-morocco-climate.jpg
 layout: map
 permalink: map/morocco-climate
+tags:
+- North Africa
+- Landscape
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-morocco-climate.jpg)

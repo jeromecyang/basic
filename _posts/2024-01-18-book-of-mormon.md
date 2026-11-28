@@ -4,6 +4,9 @@ title: 摩爾門經記載的美洲歷史
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-book-of-mormon.png
 layout: map
 permalink: map/book-of-mormon
+tags:
+- North America
+- Religion
 ---
 📯📯 摩爾門經裡面到底在寫什麼？
 

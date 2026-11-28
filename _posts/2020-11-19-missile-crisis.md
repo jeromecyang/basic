@@ -4,6 +4,10 @@ title: 最接近第三次世界大戰的時刻：古巴飛彈危機
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-missile-crisis.jpg
 layout: map
 permalink: map/missile-crisis
+tags:
+- Caribbean
+- Latin America
+- Geopolitics
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-missile-crisis.jpg)

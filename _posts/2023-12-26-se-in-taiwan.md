@@ -4,6 +4,10 @@ title: 東南亞四國移工歷年在台人數（1994-2023）
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-se-in-taiwan.png
 layout: map
 permalink: map/se-in-taiwan
+tags:
+- Taiwan
+- Southeast Asia
+- Immigration
 ---
 知道當聽到「移工」一詞，各位腦海中浮出的是怎樣的面貌與職業？
 

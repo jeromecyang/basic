@@ -4,6 +4,10 @@ title: 法國海外部分
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-oversea-france.jpg
 layout: map
 permalink: map/oversea-france
+tags:
+- Western Europe
+- Colonialism
+- Geopolitics
 ---
 ⛵「殖民時代」聽起來或許有點遙遠，但當年歐洲國家取得的土地，不少到了今天仍然是他們的領土！透過這張圖，讓我們來認識一下法國遍佈全球、而且人口眾多的海外部分。
 

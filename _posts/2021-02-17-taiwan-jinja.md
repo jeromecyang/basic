@@ -4,6 +4,11 @@ title: 神社在台灣
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-taiwan-jinja.jpg
 layout: map
 permalink: map/taiwan-jinja
+tags:
+- Taiwan
+- Northeast Asia
+- Religion
+- Colonialism
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-taiwan-jinja.jpg)

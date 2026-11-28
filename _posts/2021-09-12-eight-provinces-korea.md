@@ -4,6 +4,9 @@ title: 朝鮮八道：1945年，南北分治之前的行政區劃
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-eight-provinces-korea.jpg
 layout: map
 permalink: map/eight-provinces-korea
+tags:
+- Northeast Asia
+- Geopolitics
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-eight-provinces-korea.jpg)

@@ -4,6 +4,12 @@ title: 非洲的主要語系，與較多人使用的語言分佈
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-african-languages.png
 layout: map
 permalink: map/african-languages
+tags:
+- East Africa
+- West Africa
+- North Africa
+- Southern Africa
+- Language
 ---
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-african-languages.png)
 

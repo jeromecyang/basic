@@ -4,6 +4,9 @@ title: 你的網路不是你的網路：那些實施網路審查的國家們
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-censorship.jpg
 layout: map
 permalink: map/censorship
+tags:
+- Geopolitics
+- Travel Guide
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-censorship.jpg)

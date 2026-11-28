@@ -4,6 +4,10 @@ title: 米國人的第二名語言：美國各郡在英語之外最多人使用�
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-us-second-language.jpg
 layout: map
 permalink: map/us-second-language
+tags:
+- North America
+- Language
+- Immigration
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-us-second-language.jpg)

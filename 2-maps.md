@@ -10,7 +10,10 @@ image: https://ik.imagekit.io/bg6mlrw7i/travelwok/banner-maps.png
 
 <div class="archive-controls" aria-label="地圖篩選工具">
   <div class="archive-controls__row">
-    <input type="search" id="map-filter-query" class="archive-search-input" placeholder="搜尋地圖標題或說明關鍵字…" aria-label="搜尋地圖">
+    <input type="search" id="map-filter-query" class="archive-search-input" placeholder="搜尋地圖標題、說明或標籤…" aria-label="搜尋地圖">
+    <select id="map-filter-tag" class="archive-select" aria-label="依主題篩選">
+      <option value="">全部主題</option>
+    </select>
   </div>
   <div class="archive-controls__row archive-controls__row--meta">
     <div id="map-year-chips" class="filter-chip-group" role="group" aria-label="依年份篩選地圖">
@@ -54,6 +57,7 @@ image: https://ik.imagekit.io/bg6mlrw7i/travelwok/banner-maps.png
     "date": {{ post.date | date: "%Y-%m-%d" | jsonify }},
     "dateLabel": {{ post.date | date: date_format | jsonify }},
     "year": {{ post.date | date: "%Y" | jsonify }},
+    "tags": {{ post.tags | default: empty | jsonify }},
     "excerpt": {{ post.excerpt | default: post.content | strip_html | normalize_whitespace | truncate: 100 | jsonify }}
   }{% unless forloop.last %},{% endunless %}
 {%- endfor -%}
@@ -64,6 +68,7 @@ document.addEventListener('DOMContentLoaded', function () {
   var dataEl = document.getElementById('maps-archive-data');
   var gridEl = document.getElementById('maps-gallery');
   var queryEl = document.getElementById('map-filter-query');
+  var tagEl = document.getElementById('map-filter-tag');
   var yearChipsEl = document.getElementById('map-year-chips');
   var countEl = document.getElementById('map-filter-count');
   var resetEl = document.getElementById('map-filter-reset');
@@ -74,11 +79,15 @@ document.addEventListener('DOMContentLoaded', function () {
   try { items = JSON.parse(dataEl.textContent); } catch (e) { return; }
 
   var PAGE_SIZE = 24;
-  var state = { query: '', year: '', visible: PAGE_SIZE };
+  var state = { query: '', year: '', tag: '', visible: PAGE_SIZE };
+  var tagLabels = {{ site.data.tags | jsonify }};
+  function tagLabel(t) { return tagLabels[t] || t; }
 
   var yearCounts = {};
+  var tagCounts = {};
   items.forEach(function (it) {
     if (it.year) yearCounts[it.year] = (yearCounts[it.year] || 0) + 1;
+    (it.tags || []).forEach(function (t) { tagCounts[t] = (tagCounts[t] || 0) + 1; });
   });
 
   Object.keys(yearCounts).sort().reverse().forEach(function (y) {
@@ -89,6 +98,17 @@ document.addEventListener('DOMContentLoaded', function () {
     btn.textContent = y + ' (' + yearCounts[y] + ')';
     yearChipsEl.appendChild(btn);
   });
+
+  if (tagEl) {
+    Object.keys(tagCounts).sort(function (a, b) {
+      return tagCounts[b] - tagCounts[a] || tagLabel(a).localeCompare(tagLabel(b), 'zh-Hant-TW');
+    }).forEach(function (t) {
+      var opt = document.createElement('option');
+      opt.value = t;
+      opt.textContent = tagLabel(t) + ' (' + tagCounts[t] + ')';
+      tagEl.appendChild(opt);
+    });
+  }
 
   function norm(s) { return (s || '').toLowerCase(); }
 
@@ -128,8 +148,10 @@ document.addEventListener('DOMContentLoaded', function () {
     var terms = norm(state.query).trim().split(/\s+/).filter(Boolean);
     return items.filter(function (it) {
       if (state.year && it.year !== state.year) return false;
+      if (state.tag && (!it.tags || it.tags.indexOf(state.tag) === -1)) return false;
       if (terms.length) {
-        var hay = norm(it.title + ' ' + it.excerpt);
+        var tagText = (it.tags || []).map(function (t) { return t + ' ' + tagLabel(t); }).join(' ');
+        var hay = norm(it.title + ' ' + it.excerpt + ' ' + tagText);
         for (var i = 0; i < terms.length; i++) {
           if (hay.indexOf(terms[i]) === -1) return false;
         }
@@ -150,7 +172,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
   function updateStatus(shown, total) {
     countEl.textContent = '顯示 ' + shown + ' / ' + total + ' 張地圖';
-    resetEl.hidden = !(state.query.trim() || state.year);
+    resetEl.hidden = !(state.query.trim() || state.year || state.tag);
 
     var remaining = total - shown;
     if (remaining > 0) {
@@ -230,9 +252,18 @@ document.addEventListener('DOMContentLoaded', function () {
     render();
   });
 
+  if (tagEl) {
+    tagEl.addEventListener('change', function () {
+      state.tag = tagEl.value;
+      state.visible = PAGE_SIZE;
+      render();
+    });
+  }
+
   resetEl.addEventListener('click', function () {
-    state = { query: '', year: '', visible: PAGE_SIZE };
+    state = { query: '', year: '', tag: '', visible: PAGE_SIZE };
     queryEl.value = '';
+    if (tagEl) tagEl.value = '';
     yearChipsEl.querySelectorAll('[data-map-year]').forEach(function (b) {
       b.classList.toggle('is-active', b.getAttribute('data-map-year') === '');
     });

@@ -4,6 +4,11 @@ title: 國際特快車：連結多個移民社區的紐約地鐵7號線
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-international-exp.png
 layout: map
 permalink: map/international-exp
+tags:
+- North America
+- US Northeast
+- Immigration
+- Rail
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-international-exp.png)

@@ -4,6 +4,11 @@ title: El Camino Real：加州版的朝聖之路與21間傳教所
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-us-backstreet-2.jpg
 layout: map
 permalink: map/us-backstreet-2
+tags:
+- North America
+- US West
+- Religion
+- Colonialism
 ---
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-us-backstreet-2.jpg)
 

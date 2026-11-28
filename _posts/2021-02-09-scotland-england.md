@@ -4,6 +4,9 @@ title: 蘇格蘭與英格蘭邊界到底在哪裡？
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-scotland-england.jpg
 layout: map
 permalink: map/scotland-england
+tags:
+- Western Europe
+- Geopolitics
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-scotland-england.jpg)

@@ -4,6 +4,10 @@ title: 日前接受加冕的查爾斯三世，究竟擔任了多少國家的元�
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-charles-iii.png
 layout: map
 permalink: map/charles-iii
+tags:
+- Western Europe
+- Colonialism
+- Geopolitics
 ---
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-charles-iii.png)
 

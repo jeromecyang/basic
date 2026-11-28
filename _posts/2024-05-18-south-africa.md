@@ -4,6 +4,9 @@ title: 南非各地方市鎮的優勢語言，與母語人士佔全國人口比�
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-south-africa.jpg
 layout: map
 permalink: map/south-africa
+tags:
+- Southern Africa
+- Language
 ---
 🇿🇦 迪士尼動畫《獅子王》裡，動物們說著唱著的是什麼語言？——關於南非的語言 🇿🇦
 

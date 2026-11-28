@@ -4,6 +4,10 @@ title: 美國北歐族裔
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-nordic-in-us.jpg
 layout: map
 permalink: map/nordic-in-us
+tags:
+- North America
+- Northern Europe
+- Immigration
 ---
 ⛵ 今天我們所稱的「美國白人」，不少其實是在四五代前才從歐洲移居北美，在這片土地上的歷史不過100年出頭（可能比很多閩客家族在台灣的時間還短），而且多數來自歐陸各國，家鄉人說的根本不是英語。Podcasts EP229 中和大家分享了加州的瑞典移民小鎮，作為延伸補充，這裡就讓我們來認識一下現今美國的北歐族裔及其分佈。
 

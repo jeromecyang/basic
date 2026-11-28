@@ -4,6 +4,8 @@ title: 台灣人搬家都搬到哪去了？社會增加率最高的20個鄉鎮�
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-taiwan-social-increase-rate.png
 layout: map
 permalink: map/taiwan-social-increase-rate
+tags:
+- Taiwan
 ---
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-taiwan-social-increase-rate.png)
 

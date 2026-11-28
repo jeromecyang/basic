@@ -4,6 +4,10 @@ title: 這13個國家/地區，超過15%的人口為海外印度裔！
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-oversea-indian.png
 layout: map
 permalink: map/oversea-indian
+tags:
+- South Asia
+- Immigration
+- Colonialism
 ---
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-oversea-indian.png)
 

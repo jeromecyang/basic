@@ -4,6 +4,9 @@ title: 四海大平安：史上最好用的神秘五字訣，弄懂台灣客家�
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-hakka-dialects.png
 layout: map
 permalink: map/hakka-dialects
+tags:
+- Taiwan
+- Language
 ---
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-hakka-dialects.png)
 

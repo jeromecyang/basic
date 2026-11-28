@@ -4,6 +4,10 @@ title: 德涅斯特河沿岸（德左）
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-transnistria.jpg
 layout: map
 permalink: map/transnistria
+tags:
+- Eastern Europe
+- Soviet
+- Geopolitics
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-transnistria.jpg)

@@ -4,6 +4,9 @@ title: 緬甸地震：美國地質調查局公布之麥卡利震度分級地圖
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-burma-earthquake.jpg
 layout: map
 permalink: map/burma-earthquake
+tags:
+- Southeast Asia
+- Landscape
 ---
 地震發生之後，總覺得身為地圖控應該要來做點什麼，但又正好跟緬甸非常不熟。於是花了些時間研究緬甸的行政區劃、民族分布，重新了解不同的震度分級，並且想辦法把美國地質調查局的圖層弄到電腦上，終於製造出了這張圖。
 

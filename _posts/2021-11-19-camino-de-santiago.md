@@ -4,6 +4,10 @@ title: 朝見聖雅各的多種選擇，聖雅各之路重要路線概覽
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-camino-de-santiago.jpg
 layout: map
 permalink: map/camino-de-santiago
+tags:
+- Southern Europe
+- Outdoor
+- Religion
 ---
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-camino-de-santiago.jpg)
 

@@ -4,6 +4,9 @@ title: 苗栗共和國與衣索比亞聯邦民主共和國
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-ethiopia-miaoli.png
 layout: map
 permalink: map/ethiopia-miaoli
+tags:
+- East Africa
+- Taiwan
 ---
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-ethiopia-miaoli.png)
 

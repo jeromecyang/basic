@@ -4,6 +4,9 @@ title: 革命已經成功，同志們可以回家了！1911年，孫文提前結
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-sun-travel.png
 layout: map
 permalink: map/sun-travel
+tags:
+- North America
+- Immigration
 ---
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-sun-travel.png)
 

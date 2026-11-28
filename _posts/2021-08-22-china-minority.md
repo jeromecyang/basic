@@ -4,6 +4,10 @@ title: 用少數民族自治地方來畫中國西部地圖
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-china-minority.jpg
 layout: map
 permalink: map/china-minority
+tags:
+- Northeast Asia
+- Central Asia
+- Indigenous
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-china-minority.jpg)

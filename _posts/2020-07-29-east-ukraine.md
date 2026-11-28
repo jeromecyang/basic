@@ -4,6 +4,10 @@ title: 「不顧基輔反對」從烏克蘭獨立的兩小國：盧甘斯克、�
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-east-ukraine.jpg
 layout: map
 permalink: map/east-ukraine
+tags:
+- Eastern Europe
+- Soviet
+- Geopolitics
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-east-ukraine.jpg)

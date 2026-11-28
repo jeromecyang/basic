@@ -4,6 +4,8 @@ title: 我都唸IKEA！斯德哥爾摩市區地圖
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-stockholm.png
 layout: map
 permalink: map/stockholm
+tags:
+- Northern Europe
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-stockholm.png)

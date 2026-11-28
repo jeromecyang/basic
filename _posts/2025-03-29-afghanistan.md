@@ -4,6 +4,10 @@ title: 阿富汗的族群版圖
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-afghanistan.jpg
 layout: map
 permalink: map/afghanistan
+tags:
+- Central Asia
+- Islam
+- Geopolitics
 ---
 好久沒推出地圖作品了，今天我們就來用地圖聊聊EP221、EP222的主角——阿富汗吧！
 

@@ -4,6 +4,10 @@ title: 西印度群島至今仍存在的非本地政權
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-west-indies-territories.jpg
 layout: map
 permalink: map/west-indies-territories
+tags:
+- Caribbean
+- Colonialism
+- Geopolitics
 ---
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-west-indies-territories.jpg)
 

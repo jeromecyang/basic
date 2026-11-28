@@ -4,6 +4,8 @@ title: 台灣人搬家都搬到哪去了？續篇：2017-2021年總社會增加�
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-taiwan-social-increase.png
 layout: map
 permalink: map/taiwan-social-increase
+tags:
+- Taiwan
 ---
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-taiwan-social-increase.png)
 

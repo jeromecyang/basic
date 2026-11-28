@@ -4,6 +4,8 @@ title: 2/6土耳其敘利亞地震，影響了哪些省份與人口？
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-syria-earthquake.png
 layout: map
 permalink: map/syria-earthquake
+tags:
+- Middle East
 ---
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-syria-earthquake.png)
 

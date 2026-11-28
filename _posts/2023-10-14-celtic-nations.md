@@ -4,6 +4,9 @@ title: 今日歐洲的凱爾特國度
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-celtic-nations.jpg
 layout: map
 permalink: map/celtic-nations
+tags:
+- Western Europe
+- Language
 ---
 不知道大家有沒有發現，保留凱爾特文化認同的地方幾乎都正好是半島，或者本身就是另一座島嶼？
 

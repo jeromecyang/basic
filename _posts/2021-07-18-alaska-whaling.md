@@ -4,6 +4,11 @@ title: 弓頭鯨遷徙路線與阿拉斯加捕鯨部落
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-alaska-whaling.jpg
 layout: map
 permalink: map/alaska-whaling
+tags:
+- Alaska
+- Arctic
+- North America
+- Indigenous
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-alaska-whaling.jpg)

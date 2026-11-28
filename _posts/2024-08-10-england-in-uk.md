@@ -4,6 +4,9 @@ title: 英格蘭佔了英國的多少百分比？
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-england-in-uk.jpg
 layout: map
 permalink: map/england-in-uk
+tags:
+- Western Europe
+- Geopolitics
 ---
 🏴󠁧󠁢󠁥󠁮󠁧󠁿 慶祝台灣選手隔空打贏英格蘭作家，來聊聊英格蘭吧（硬要蹭時事😂）！
 

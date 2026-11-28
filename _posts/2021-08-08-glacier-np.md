@@ -4,6 +4,12 @@ title: 冰河國家公園 Many Glacier 健行步道推薦
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-glacier-np.jpg
 layout: map
 permalink: map/glacier-np
+tags:
+- North America
+- US West
+- Landscape
+- Outdoor
+- Travel Guide
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-glacier-np.jpg)

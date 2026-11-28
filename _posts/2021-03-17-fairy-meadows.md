@@ -4,6 +4,10 @@ title: Fairy Meadows與Nanga Prabat健行
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-fairy-meadows.png
 layout: map
 permalink: map/fairy-meadows
+tags:
+- South Asia
+- Landscape
+- Outdoor
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-fairy-meadows.png)

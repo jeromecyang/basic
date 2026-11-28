@@ -4,6 +4,9 @@ title: 被出賣的那些人：大西洋奴隸貿易的出發地與目的地
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-slave-trade.jpg
 layout: map
 permalink: map/slave-trade
+tags:
+- West Africa
+- Colonialism
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-slave-trade.jpg)

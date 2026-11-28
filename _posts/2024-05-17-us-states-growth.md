@@ -4,6 +4,9 @@ title: 2022年中至2023年中，美國淨遷入人口與淨遷出人口超過1�
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-us-states-growth.jpg
 layout: map
 permalink: map/us-states-growth
+tags:
+- North America
+- Immigration
 ---
 前幾天美國人口統計局公佈了2023年的幾項人口推估指標，這些指標是以統計方法估算2023年7月1日的人口概況，用這些數值與2022年推估值比較，就可以看出人口的變化。
 

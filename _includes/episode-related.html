@@ -50,10 +50,7 @@
 
 {%- if has_locs or useful_tags.size > 0 -%}
   {%- for candidate in site.posts -%}
-    {%- if candidate.url == page.url -%}
-      {%- continue -%}
-    {%- endif -%}
-    {%- if page.maps and page.maps contains candidate.slug -%}
+    {%- if candidate.url == page.url or candidate.layout == "map" -%}
       {%- continue -%}
     {%- endif -%}
 

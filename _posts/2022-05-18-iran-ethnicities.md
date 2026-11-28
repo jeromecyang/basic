@@ -4,6 +4,9 @@ title: 伊朗的族群版圖
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-iran-ethnicities.png
 layout: map
 permalink: map/iran-ethnicities
+tags:
+- Middle East
+- Islam
 ---
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-iran-ethnicities.png)
 

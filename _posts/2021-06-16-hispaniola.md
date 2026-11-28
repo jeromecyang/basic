@@ -4,6 +4,10 @@ title: 同島不同命：海地與多明尼加共和國
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-hispaniola.jpg
 layout: map
 permalink: map/hispaniola
+tags:
+- Caribbean
+- Latin America
+- Geopolitics
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-hispaniola.jpg)

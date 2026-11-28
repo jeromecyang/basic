@@ -4,6 +4,12 @@ title: 我在火車上待了128小時：橫貫歐亞大陸旅行
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-trans-siberia.png
 layout: map
 permalink: map/trans-siberia
+tags:
+- Eastern Europe
+- Central Asia
+- Soviet
+- Grand Trip
+- Rail
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-trans-siberia.png)

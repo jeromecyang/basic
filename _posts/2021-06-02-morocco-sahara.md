@@ -4,6 +4,10 @@ title: 從馬拉喀什前進撒哈拉沙漠之路，標準撒哈拉沙漠團路�
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-morocco-sahara.jpg
 layout: map
 permalink: map/morocco-sahara
+tags:
+- North Africa
+- Landscape
+- Travel Guide
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-morocco-sahara.jpg)

@@ -4,6 +4,9 @@ title: 跟著我們一起認識四個非洲國家
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-east-africa.jpg
 layout: map
 permalink: map/east-africa
+tags:
+- East Africa
+- Colonialism
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-east-africa.jpg)

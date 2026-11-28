@@ -4,6 +4,10 @@ title: 中華民國在西印度群島的邦交國與前邦交國
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-west-indies-diplomacy.jpg
 layout: map
 permalink: map/west-indies-diplomacy
+tags:
+- Caribbean
+- Diplomacy
+- Taiwan
 ---
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-west-indies-diplomacy.jpg)
 

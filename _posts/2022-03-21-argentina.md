@@ -4,6 +4,10 @@ image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-argentina.png
 date: 2022-03-21
 layout: map
 permalink: map/argentina
+tags:
+- South America
+- Latin America
+- Landscape
 ---
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-argentina.png)
 

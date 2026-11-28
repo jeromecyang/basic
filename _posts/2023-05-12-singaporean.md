@@ -4,6 +4,10 @@ title: 新加坡人的族群組成
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-singaporean.png
 layout: map
 permalink: map/singaporean
+tags:
+- Southeast Asia
+- Immigration
+- Cross-Culture
 ---
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-singaporean.png)
 

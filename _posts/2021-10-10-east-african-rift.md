@@ -4,6 +4,9 @@ title: 湖泊、火山與國界的幕後推手，東非大裂谷
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-east-african-rift.jpg
 layout: map
 permalink: map/east-african-rift
+tags:
+- East Africa
+- Landscape
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-east-african-rift.jpg)

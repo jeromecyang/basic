@@ -4,6 +4,11 @@ title: 廣袤紅土大地上的家園，走入美國西南四角落區的原住�
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-four-corners.png
 layout: map
 permalink: map/four-corners
+tags:
+- North America
+- US West
+- Indigenous
+- Landscape
 ---
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-four-corners.png)
 

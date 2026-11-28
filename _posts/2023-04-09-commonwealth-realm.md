@@ -4,6 +4,10 @@ title: 海外領土、王室屬地與構成國如何組成聯合王國？
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-commonwealth-realm.png
 layout: map
 permalink: map/commonwealth-realm
+tags:
+- Western Europe
+- Colonialism
+- Geopolitics
 ---
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-commonwealth-realm.png)
 

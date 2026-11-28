@@ -4,6 +4,11 @@ title: 阿拉斯加油管與聯邦政府所屬自然保護區
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-alaska-pipeline.jpg
 layout: map
 permalink: map/alaska-pipeline
+tags:
+- Alaska
+- Arctic
+- North America
+- Sustainability
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-alaska-pipeline.jpg)

@@ -4,6 +4,11 @@ title: 海洋奇緣，從台灣出發！——南島語系如何走向全世界
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-austronesian.jpg
 layout: map
 permalink: map/austronesian
+tags:
+- Taiwan
+- Oceania
+- Indigenous
+- Language
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-austronesian.jpg)

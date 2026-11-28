@@ -4,6 +4,8 @@ title: 西印度群島組成國家/地區與島群分佈
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-west-indies.jpg
 layout: map
 permalink: map/west-indies
+tags:
+- Caribbean
 ---
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-west-indies.jpg)
 

@@ -4,6 +4,10 @@ title: 我的越南鄰居：那些生活在你我身邊的越南朋友
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-vietnam-in-taiwan.png
 layout: map
 permalink: map/vietnam-in-taiwan
+tags:
+- Taiwan
+- Southeast Asia
+- Immigration
 ---
 
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/zTRtM7s.png)

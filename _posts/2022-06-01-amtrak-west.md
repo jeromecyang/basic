@@ -4,6 +4,11 @@ title: 美國西部長途列車與國家公園分佈
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-amtrak-west.png
 layout: map
 permalink: map/amtrak-west
+tags:
+- North America
+- US West
+- Rail
+- Landscape
 ---
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-amtrak-west.png)
 

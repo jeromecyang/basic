@@ -4,6 +4,10 @@ title: 帖木兒王朝的帝都，撒馬爾罕城市散策
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/map-samarkand.png
 layout: map
 permalink: map/samarkand
+tags:
+- Central Asia
+- Islam
+- Soviet
 ---
 ![](https://ik.imagekit.io/bg6mlrw7i/travelwok/map-samarkand.png)
 
