@@ -29,7 +29,7 @@ In this article, I will first go through Luther’s life briefly, and explain wh
 Luther was born in Eisleben in 1483. He went to University of Erfurt and received his master's degree in 1505. Afterward, he attended a law school briefly, but then dropped out and entered a monastery as a monk in the same year. In 1508, he was appointed to teach theology in Wittenberg, where he spent almost the rest of his life ministering. In the following years, he ministered in Wittenberg while seeing the corruption of the Roman Catholicism. Reading the Books of Hebrews, Galatians and Romans in the bible led him to be convinced that human are saved by grace alone, and no human effort can contribute to salvation. On October 31, 2517, he sent a letter to his bishop to protest against the sale of indulgence.
 
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Der_Anschlag_von_Luthers_95_Thesen.jpg/800px-Der_Anschlag_von_Luthers_95_Thesen.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Der_Anschlag_von_Luthers_95_Thesen.jpg/960px-Der_Anschlag_von_Luthers_95_Thesen.jpg)
 *Source: https://commons.wikimedia.org/wiki/File:Der_Anschlag_von_Luthers_95_Thesen.jpg*
 
 While having no intention to split from the the Roman Catholic initially, this act and following movements quickly developed into a schism. After his excommunication, his church was no longer subject to the Pope, as well as all the Catholic doctrines and rules. However, built on top of the reformed theology and doctrines, how should the new church be organized? How should they worship? What should be taught? As the church leader of Wittenberg, these are things he inevitably had to deal with.
@@ -195,7 +195,7 @@ Learning church history is a good way to understand the historic context of the 
 
 
 
-![](https://upload.wikimedia.org/wikipedia/en/thumb/9/90/EinFesteBurg.jpg/1010px-EinFesteBurg.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/EinFesteBurg.jpg/960px-EinFesteBurg.jpg)
 *Source: https://en.wikipedia.org/wiki/File:EinFesteBurg.jpg*
 
 
