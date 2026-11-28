@@ -24,6 +24,9 @@
     {%- if candidate.url == page.url -%}
       {%- continue -%}
     {%- endif -%}
+    {%- if page.maps and page.maps contains candidate.slug -%}
+      {%- continue -%}
+    {%- endif -%}
 
     {%- assign matched_loc = false -%}
     {%- if has_locs and candidate.locations and loc_matches.size < max_related -%}
@@ -58,8 +61,8 @@
 {%- assign related_posts = loc_matches | concat: tag_matches -%}
 {%- if related_posts.size > 0 -%}
   {%- assign date_format = site.date_format | default: "%Y年%-m月%-d日" -%}
-  <section class="episode-related" aria-label="相關單集與地圖">
-    <h2>相關單集與地圖</h2>
+  <section class="episode-related" aria-label="相關單集">
+    <h2>相關單集</h2>
     <div class="related-grid">
       {%- for item in related_posts limit: max_related -%}
         {%- assign item_type = item.layout | default: "post" -%}

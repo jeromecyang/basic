@@ -1,0 +1,41 @@
+{%- if page.maps and page.maps.size > 0 -%}
+  {%- assign map_posts = site.posts | where: "layout", "map" -%}
+  {%- assign matched_maps = "" | split: "|" -%}
+  {%- for map_slug in page.maps -%}
+    {%- assign map_post = map_posts | where: "slug", map_slug | first -%}
+    {%- if map_post -%}
+      {%- assign matched_maps = matched_maps | push: map_post -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- if matched_maps.size > 0 -%}
+    {%- assign date_format = site.date_format | default: "%Y年%-m月%-d日" -%}
+    <section class="episode-related episode-maps" aria-label="相關地圖">
+      <h2>相關地圖</h2>
+      <div class="related-grid">
+        {%- for item in matched_maps -%}
+          {%- assign item_img = item.image.thumbnail | default: item.image | relative_url | escape -%}
+          <a class="related-card" href="{{ item.url | relative_url }}">
+            {%- if item.image.thumbnail or item.image -%}
+              <div class="related-card__thumb">
+                {%- if item_img contains 'imgur.com' -%}
+                  <img src="{{ item_img | replace: '.png', 'b.png' | replace: '.jpg', 'b.jpg' }}" alt="" loading="lazy">
+                {%- else -%}
+                  <img src="{{ item_img }}" alt="" loading="lazy">
+                {%- endif -%}
+              </div>
+            {%- endif -%}
+            <div class="related-card__body">
+              <div class="related-card__meta">
+                <span class="search-badge search-badge--map">MAP</span>
+                {%- if item.date -%}
+                  <time datetime="{{ item.date | date_to_xmlschema }}">{{ item.date | date: date_format }}</time>
+                {%- endif -%}
+              </div>
+              <div class="related-card__title">{{ item.title | markdownify | strip_html }}</div>
+            </div>
+          </a>
+        {%- endfor -%}
+      </div>
+    </section>
+  {%- endif -%}
+{%- endif -%}
