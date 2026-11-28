@@ -81,16 +81,6 @@ defaults:
       type: "guests"
     values:
       layout: guest
-  - scope:
-      path: "_posts/*-ep[0-9]*.md"
-      type: "posts"
-    values:
-      permalink: /podcast-:title
-  - scope:
-      path: "_posts/*-sp[0-9]*.md"
-      type: "posts"
-    values:
-      permalink: /podcast-:title
 
 search: true
 future: true

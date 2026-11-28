@@ -17,6 +17,7 @@ timeline:
 locations:
 - location-slug
 layout: episode
+permalink: podcast-epNNN
 ---
 Episode intro (shown on both the website and Podcast RSS description).
 
