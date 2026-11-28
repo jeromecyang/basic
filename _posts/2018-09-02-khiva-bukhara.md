@@ -7,9 +7,8 @@ title: 藍綠色瓷瓦的國度：希瓦
 tags:
 - Central Asia
 - Grand Trip
-- Muslim
+- Islam
 - Soviet
-- Travel
 permalink: 2018/09/02/khiva-bukhara
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/amGQQdC.png
 ---

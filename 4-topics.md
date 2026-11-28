@@ -11,7 +11,7 @@ image: https://ik.imagekit.io/bg6mlrw7i/travelwok/banner-main.png
 
 <div class="archive-controls" aria-label="主題篩選">
   <div class="archive-controls__row">
-    <input type="search" id="topic-filter-input" class="archive-search-input" placeholder="篩選主題名稱（例如：Taiwan、Central Asia、Soviet…）" aria-label="篩選主題">
+    <input type="search" id="topic-filter-input" class="archive-search-input" placeholder="篩選主題名稱（例如：台灣、中亞、前蘇聯…）" aria-label="篩選主題">
     <button type="button" id="topic-show-all" class="archive-reset-btn" hidden>顯示全部主題</button>
   </div>
   <div id="topics-cloud" class="topics-cloud" role="list" aria-label="所有主題標籤"></div>
@@ -51,8 +51,16 @@ document.addEventListener('DOMContentLoaded', function () {
   try { raw = JSON.parse(dataEl.textContent); } catch (e) { return; }
 
   var TYPE_LABELS = { episode: 'PODCAST', map: 'MAP', post: 'POST' };
+  var tagLabels = {{ site.data.tags | jsonify }};
+  function tagLabel(name) {
+    return tagLabels[name] || name;
+  }
+  function matchesTagQuery(name, q) {
+    if (!q) return true;
+    return name.toLowerCase().indexOf(q) !== -1 || tagLabel(name).toLowerCase().indexOf(q) !== -1;
+  }
   var tagNames = Object.keys(raw).sort(function (a, b) {
-    return raw[b].length - raw[a].length || a.localeCompare(b);
+    return raw[b].length - raw[a].length || tagLabel(a).localeCompare(tagLabel(b), 'zh-Hant-TW');
   });
 
   var selectedTag = '';
@@ -62,10 +70,12 @@ document.addEventListener('DOMContentLoaded', function () {
     try {
       var decoded = decodeURIComponent(window.location.hash.slice(1));
       if (raw[decoded]) return decoded;
-      // Case-insensitive fallback
+      // Case-insensitive English key or zh-TW display label fallback
       var lower = decoded.toLowerCase();
       for (var i = 0; i < tagNames.length; i++) {
-        if (tagNames[i].toLowerCase() === lower) return tagNames[i];
+        if (tagNames[i].toLowerCase() === lower || tagLabel(tagNames[i]).toLowerCase() === lower) {
+          return tagNames[i];
+        }
       }
     } catch (e) {}
     return '';
@@ -76,12 +86,12 @@ document.addEventListener('DOMContentLoaded', function () {
     cloudEl.textContent = '';
     var frag = document.createDocumentFragment();
     tagNames.forEach(function (name) {
-      if (q && name.toLowerCase().indexOf(q) === -1) return;
+      if (!matchesTagQuery(name, q)) return;
       var btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'filter-chip' + (selectedTag === name ? ' is-active' : '');
       btn.setAttribute('data-topic', name);
-      btn.textContent = '#' + name + ' (' + raw[name].length + ')';
+      btn.textContent = '#' + tagLabel(name) + ' (' + raw[name].length + ')';
       frag.appendChild(btn);
     });
     cloudEl.appendChild(frag);
@@ -93,7 +103,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
     var h2 = document.createElement('h2');
     h2.className = 'topic-section__title';
-    h2.textContent = '#' + name;
+    h2.textContent = '#' + tagLabel(name);
     var countBadge = document.createElement('span');
     countBadge.className = 'topic-section__count';
     countBadge.textContent = posts.length + ' 篇';
@@ -141,7 +151,7 @@ document.addEventListener('DOMContentLoaded', function () {
     } else {
       var q = (filterInput.value || '').trim().toLowerCase();
       var visibleTags = tagNames.filter(function (n) {
-        return !q || n.toLowerCase().indexOf(q) !== -1;
+        return matchesTagQuery(n, q);
       });
       if (!visibleTags.length) {
         var empty = document.createElement('p');

@@ -23,6 +23,14 @@ sitemap: false
       {%- endfor -%}
     {%- endif -%}
   {%- endcapture -%}
+  {%- capture tag_terms -%}
+    {%- if post.tags -%}
+      {%- for tag in post.tags -%}
+        {%- assign tag_zh = site.data.tags[tag] -%}
+        {{ tag }} {% if tag_zh and tag_zh != tag %}{{ tag_zh }} {% endif %}
+      {%- endfor -%}
+    {%- endif -%}
+  {%- endcapture -%}
   {%- assign raw_excerpt = post.excerpt | default: post.content | strip_html | normalize_whitespace | truncate: 120 -%}
   {
     "title": {{ post.title | strip_html | normalize_whitespace | jsonify }},
@@ -30,7 +38,7 @@ sitemap: false
     "type": {{ post_type | jsonify }},
     "date": {{ post.date | date: "%Y-%m-%d" | jsonify }},
     "excerpt": {{ raw_excerpt | jsonify }},
-    "tags": {{ post.tags | join: " " | jsonify }},
+    "tags": {{ tag_terms | strip | jsonify }},
     "locations": {{ loc_names | strip | jsonify }},
     "guests": {{ guest_names | strip | jsonify }}
   }{% unless forloop.last and about_page == nil %},{% endunless %}

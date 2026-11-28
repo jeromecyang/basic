@@ -7,8 +7,7 @@ title: 2018年5月，我的「新疆經驗」
 tags:
 - Central Asia
 - Grand Trip
-- Muslim
-- Travel
+- Islam
 permalink: 2018/11/04/xinjiang-experience
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/79d54-img_20180524_085312.jpg
 ---

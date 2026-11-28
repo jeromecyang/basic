@@ -8,8 +8,6 @@ tags:
 - Eastern Europe
 - English
 - Soviet
-- Travel
-- Unbeaten
 permalink: '2019/08/04/estonia-tartu-cathedral'
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/KUXwB5KANHdN340P.jpg
 featured_en: true

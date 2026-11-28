@@ -7,9 +7,8 @@ title: 沿著一帶一路，從帕米爾高原走進中國新疆
 tags:
 - Central Asia
 - Grand Trip
-- Muslim
+- Islam
 - Soviet
-- Travel
 permalink: 2018/10/08/pamir-highway-zh
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/5aca1-img_20180521_074720.jpg
 ---

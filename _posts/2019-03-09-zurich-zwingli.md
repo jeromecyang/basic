@@ -5,7 +5,6 @@ excerpt: 中學時期讀歐洲歷史的時候，通常講到宗教改革，老�
 layout: post
 title: 遇見宗教改革者慈運理——蘇黎世轉機快閃半日遊
 tags:
-- Travel
 - Western Europe
 permalink: 2019/03/09/zurich-zwingli
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/35b1d-img_2137.jpg

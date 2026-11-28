@@ -9,8 +9,6 @@ tags:
 - Eastern Europe
 - Grand Trip
 - Soviet
-- Travel
-- Russia
 permalink: 2018/06/08/china-to-russia
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/2ef68-img_20180604_194329.jpg
 ---

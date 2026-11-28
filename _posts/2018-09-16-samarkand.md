@@ -7,9 +7,8 @@ title: 在帖木兒帝國首都撒馬爾罕遇見全世界
 tags:
 - Central Asia
 - Grand Trip
-- Muslim
+- Islam
 - Soviet
-- Travel
 permalink: 2018/09/16/samarkand
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/f5e1e-f6593152.jpg
 ---

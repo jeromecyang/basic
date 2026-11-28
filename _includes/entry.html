@@ -31,7 +31,8 @@
       {% if post.tags and post.tags.size > 0 %}
         <div class="entry-tags entry-tags--compact">
           {% for tag in post.tags limit: 3 %}
-            <a href="{{ '/topics/' | relative_url }}#{{ tag | uri_escape }}" class="tag-pill tag-pill--sm">#{{ tag }}</a>
+            {% assign tag_label = site.data.tags[tag] | default: tag %}
+            <a href="{{ '/topics/' | relative_url }}#{{ tag | uri_escape }}" class="tag-pill tag-pill--sm">#{{ tag_label }}</a>
           {% endfor %}
         </div>
       {% endif %}

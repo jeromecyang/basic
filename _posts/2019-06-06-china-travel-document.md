@@ -6,11 +6,9 @@ date: 2019-06-06 02:14:35+00:00
 excerpt: 目前大多數國家給予台灣護照的待遇大多不錯，即使不承認台灣、不願意在護照上發簽證、蓋入境章，通常也至少接受作為身分證件使用；但有幾個國家比較特別，視台灣護照為廢紙，若要出入這些國家就必須弄到一份由中國官方核發的文件，唯一的選項就是旅行證。本文分享的兩個使用經驗，一個便是拿來出入中國（2018年5月），另一個則是用來入境喬治亞、亞塞拜然這兩個不接受台灣護照的國家（2019年5月）。
 layout: post
 title: 「中華人民共和國旅行證」使用經驗談（中國、喬治亞、亞塞拜然）
-tags:
 #- Caucasus
 #- Central Asia
 #- Soviet
-- Travel
 permalink: 2019/06/06/china-travel-document
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/3edd3-1s_6-lixsecadiyyfajfscq.jpg
 ---

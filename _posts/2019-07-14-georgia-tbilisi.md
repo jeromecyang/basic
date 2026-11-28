@@ -9,7 +9,6 @@ title: 高加索三國八日遊記 (1) 喬治亞第比利斯、Mtskheta
 tags:
 - Caucasus
 - Soviet
-- Travel
 permalink: 2019/07/14/georgia-tbilisi
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/GuFPHsstn1uUDinz.jpg
 featured: true

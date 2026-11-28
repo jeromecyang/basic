@@ -8,8 +8,6 @@ tags:
 - Eastern Europe
 - Grand Trip
 - Soviet
-- Travel
-- Russia
 permalink: 2018/06/09/lake-baikal
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/b160c-img_6214.jpg
 ---

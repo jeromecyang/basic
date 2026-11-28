@@ -10,9 +10,7 @@ tags:
 - Central Asia
 - English
 - Grand Trip
-- Muslim
-- Travel
-- Unbeaten
+- Islam
 permalink: '2019/08/18/xinjing-what-was-going-on'
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/4bcf5-0j_bxidnx94e_7gz_.jpg
 featured_en: true

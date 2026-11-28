@@ -1,0 +1,52 @@
+# English tag -> Traditional Chinese (Taiwan) display name mapping.
+# Post front matter keeps the original English tag keys; templates and scripts
+# look up display names here and fall back to the original key if unmapped.
+
+# Continents & Regions
+"Caribbean": "加勒比海"
+"Caucasus": "高加索"
+"Central America": "中美洲"
+"Central Asia": "中亞"
+"Central Europe": "中歐"
+"East Africa": "東非"
+"East Asia": "東亞"
+"Eastern Europe": "東歐"
+"Latin America": "拉丁美洲"
+"Middle East": "中東"
+"North Africa": "北非"
+"North America": "北美洲"
+"Northeast Asia": "東北亞"
+"Northern Europe": "北歐"
+"Oceania": "大洋洲"
+"South America": "南美洲"
+"South Asia": "南亞"
+"Southeast Asia": "東南亞"
+"Southeastern Europe": "東南歐"
+"Southern Africa": "南部非洲"
+"Southern Europe": "南歐"
+"Soviet": "前蘇聯"
+"West Africa": "西非"
+"Western Europe": "西歐"
+
+# Countries, States & Cities
+"Alaska": "阿拉斯加"
+"Boston": "波士頓"
+"Taiwan": "台灣"
+"US Midwest": "美國中西部"
+"US Northeast": "美國東北部"
+"US South": "美國南方"
+"US West": "美國西部"
+
+# Themes & Topics
+"Cross-Culture": "跨文化"
+"English": "英文文章"
+"Food": "飲食文化"
+"Grand Trip": "跨越歐亞大旅行"
+"Immigration": "移民"
+"Indigenous": "原住民族"
+"Islam": "伊斯蘭"
+"Landscape": "自然景觀"
+"Other": "其他"
+"Outdoor": "戶外活動"
+"Q&A": "Q&A 問答"
+"Sustainability": "永續發展"

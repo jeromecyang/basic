@@ -7,7 +7,6 @@ title: 高加索三國八日遊記 (2) 比遙遠更遙遠的所在：喬治亞Sv
 tags:
 - Caucasus
 - Soviet
-- Travel
 permalink: '2019/08/17/georgia-svaneti'
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/48JBcq7xiEL37CNm.jpg
 ---

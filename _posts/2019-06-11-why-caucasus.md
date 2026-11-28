@@ -9,7 +9,6 @@ title: 高加索三國八日遊記 (0) 為什麼要去高加索地區旅遊？�
 tags:
 - Caucasus
 - Soviet
-- Travel
 permalink: 2019/06/11/why-caucasus
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/eLrIe92BpfKSWMqG.jpg
 ---

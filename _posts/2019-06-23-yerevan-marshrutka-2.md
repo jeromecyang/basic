@@ -11,7 +11,6 @@ title: 高加索三國八日遊記 (5) 「葉爾溫，馬舒卡！」：從喬�
 tags:
 - Caucasus
 - Soviet
-- Travel
 permalink: 2019/06/23/yerevan-marshrutka-2
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/w3irGPFofC83ybaL.jpg
 ---

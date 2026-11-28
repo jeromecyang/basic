@@ -88,6 +88,8 @@ document.addEventListener('DOMContentLoaded', function () {
   var PAGE_SIZE = 20;
   var state = { query: '', year: '', tag: '', format: 'all', visible: PAGE_SIZE };
   var topicsBase = {{ '/topics/' | relative_url | jsonify }};
+  var tagLabels = {{ site.data.tags | jsonify }};
+  function tagLabel(t) { return tagLabels[t] || t; }
 
   // Populate years & tags
   var yearCounts = {};
@@ -105,11 +107,11 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 
   Object.keys(tagCounts).sort(function (a, b) {
-    return tagCounts[b] - tagCounts[a] || a.localeCompare(b);
+    return tagCounts[b] - tagCounts[a] || tagLabel(a).localeCompare(tagLabel(b), 'zh-Hant-TW');
   }).forEach(function (t) {
     var opt = document.createElement('option');
     opt.value = t;
-    opt.textContent = t + ' (' + tagCounts[t] + ')';
+    opt.textContent = tagLabel(t) + ' (' + tagCounts[t] + ')';
     tagEl.appendChild(opt);
   });
 
@@ -177,7 +179,7 @@ document.addEventListener('DOMContentLoaded', function () {
         var tl = document.createElement('a');
         tl.className = 'tag-pill tag-pill--sm';
         tl.href = topicsBase + '#' + encodeURIComponent(t);
-        tl.textContent = '#' + t;
+        tl.textContent = '#' + tagLabel(t);
         tagsDiv.appendChild(tl);
       });
       body.appendChild(tagsDiv);
@@ -203,7 +205,8 @@ document.addEventListener('DOMContentLoaded', function () {
       if (state.format === 'solo' && it.hasGuest) return false;
       if (state.format === 'guest' && !it.hasGuest) return false;
       if (terms.length) {
-        var hay = norm(it.title + ' ' + it.excerpt + ' ' + it.guests + ' ' + (it.tags || []).join(' '));
+        var tagText = (it.tags || []).map(function (t) { return t + ' ' + tagLabel(t); }).join(' ');
+        var hay = norm(it.title + ' ' + it.excerpt + ' ' + it.guests + ' ' + tagText);
         for (var i = 0; i < terms.length; i++) {
           if (hay.indexOf(terms[i]) === -1) return false;
         }
@@ -291,7 +294,19 @@ document.addEventListener('DOMContentLoaded', function () {
   // Support URL query params (?tag=...&year=...&format=...)
   try {
     var params = new URLSearchParams(window.location.search);
-    if (params.get('tag')) { state.tag = params.get('tag'); tagEl.value = state.tag; }
+    if (params.get('tag')) {
+      var rawTag = params.get('tag');
+      if (tagCounts[rawTag]) {
+        state.tag = rawTag;
+      } else {
+        var lowerTag = rawTag.toLowerCase();
+        var matchedKey = Object.keys(tagCounts).find(function (k) {
+          return k.toLowerCase() === lowerTag || tagLabel(k).toLowerCase() === lowerTag;
+        });
+        state.tag = matchedKey || rawTag;
+      }
+      tagEl.value = state.tag;
+    }
     if (params.get('year')) { state.year = params.get('year'); yearEl.value = state.year; }
     if (params.get('q')) { state.query = params.get('q'); queryEl.value = state.query; }
     if (params.get('format') === 'solo' || params.get('format') === 'guest') {

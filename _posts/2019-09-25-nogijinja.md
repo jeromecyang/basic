@@ -6,10 +6,7 @@ layout: post
 title: 「賣台界第一把交椅」乃木希典，與東京乃木神社
 tags:
 - East Asia
-- Japan
-- Nogizaka46
 - Taiwan
-- Tokyo
 permalink: '2019/09/25/nogijinja'
 image: 'https://ik.imagekit.io/bg6mlrw7i/travelwok/72251401_445038006360152_1736253865281454080_n.jpg'
 ---

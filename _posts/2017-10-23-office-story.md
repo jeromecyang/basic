@@ -5,11 +5,8 @@ excerpt: 《校對女王》描述的是主角河野悦子（石原聰美飾演�
 layout: post
 title: 談日劇《校對女王》，與我這幾年來的辦公室生存史
 tags:
-- About
 - Boston
 - Cross-Culture
-- Japan
-- Arts
 permalink: 2017/10/23/office-story
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/2ac80-20161117_161919.jpg
 ---

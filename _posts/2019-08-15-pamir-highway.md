@@ -8,10 +8,8 @@ tags:
 - Central Asia
 - English
 - Grand Trip
-- Muslim
+- Islam
 - Soviet
-- Travel
-- Unbeaten
 permalink: '2019/08/15/pamir-highway'
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/1BKgp1EAAoYuIKtK.jpg
 featured_en: true

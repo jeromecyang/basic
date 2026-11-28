@@ -5,7 +5,6 @@ excerpt: 來美國已經七年又三個月，這幾年我一直沒有認真的�
 layout: post
 title: 我最近想要寫的題材：從波士頓看到的世界
 tags:
-- About
 - Boston
 - Cross-Culture
 permalink: 2017/10/07/boston-world

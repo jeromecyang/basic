@@ -7,7 +7,6 @@ layout: post
 title: 一位19世紀美國學者在札幌的日子：麻州大學與北海道大學創校者克拉克的跨文化故事
 tags:
 - Cross-Culture
-- Japan
 permalink: 2018/01/20/william-clark
 image: https://upload.wikimedia.org/wikipedia/ja/a/a6/ClarkBoysBeAmbitious.jpg
 ---
