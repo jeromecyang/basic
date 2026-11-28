@@ -142,34 +142,75 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   }
 
-  function render() {
-    var filtered = getFiltered();
-    var shown = Math.min(state.visible, filtered.length);
+  function getColCount() {
+    if (window.innerWidth <= 540) return 1;
+    if (window.innerWidth <= 900) return 2;
+    return 3;
+  }
 
-    gridEl.textContent = '';
-    if (!filtered.length) {
-      var empty = document.createElement('p');
-      empty.className = 'archive-empty';
-      empty.textContent = '沒有符合條件的地圖，請嘗試其他關鍵字或年份。';
-      gridEl.appendChild(empty);
-    } else {
-      var frag = document.createDocumentFragment();
-      for (var i = 0; i < shown; i++) {
-        frag.appendChild(buildCard(filtered[i]));
-      }
-      gridEl.appendChild(frag);
-    }
+  var activeCols = [];
+  var renderedCount = 0;
+  var currentColCount = getColCount();
 
-    countEl.textContent = '顯示 ' + shown + ' / ' + filtered.length + ' 張地圖';
+  function updateStatus(shown, total) {
+    countEl.textContent = '顯示 ' + shown + ' / ' + total + ' 張地圖';
     resetEl.hidden = !(state.query.trim() || state.year);
 
-    var remaining = filtered.length - shown;
+    var remaining = total - shown;
     if (remaining > 0) {
       moreEl.hidden = false;
       moreEl.textContent = '顯示更多地圖（還有 ' + remaining + ' 張）';
     } else {
       moreEl.hidden = true;
     }
+  }
+
+  function render() {
+    var filtered = getFiltered();
+    var shown = Math.min(state.visible, filtered.length);
+    currentColCount = getColCount();
+
+    gridEl.textContent = '';
+    activeCols = [];
+    renderedCount = 0;
+
+    if (!filtered.length) {
+      gridEl.classList.remove('is-masonry');
+      var empty = document.createElement('p');
+      empty.className = 'archive-empty';
+      empty.textContent = '沒有符合條件的地圖，請嘗試其他關鍵字或年份。';
+      gridEl.appendChild(empty);
+    } else {
+      gridEl.classList.add('is-masonry');
+      var frag = document.createDocumentFragment();
+      for (var c = 0; c < currentColCount; c++) {
+        var col = document.createElement('div');
+        col.className = 'map-gallery-col';
+        activeCols.push(col);
+        frag.appendChild(col);
+      }
+      for (var i = 0; i < shown; i++) {
+        activeCols[i % currentColCount].appendChild(buildCard(filtered[i]));
+      }
+      gridEl.appendChild(frag);
+      renderedCount = shown;
+    }
+
+    updateStatus(shown, filtered.length);
+  }
+
+  function appendMore() {
+    var filtered = getFiltered();
+    var target = Math.min(state.visible, filtered.length);
+    if (!activeCols.length || activeCols.length !== getColCount()) {
+      render();
+      return;
+    }
+    for (var i = renderedCount; i < target; i++) {
+      activeCols[i % currentColCount].appendChild(buildCard(filtered[i]));
+    }
+    renderedCount = target;
+    updateStatus(target, filtered.length);
   }
 
   var timer;
@@ -204,7 +245,17 @@ document.addEventListener('DOMContentLoaded', function () {
 
   moreEl.addEventListener('click', function () {
     state.visible += PAGE_SIZE;
-    render();
+    appendMore();
+  });
+
+  var resizeTimer;
+  window.addEventListener('resize', function () {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(function () {
+      if (getColCount() !== currentColCount) {
+        render();
+      }
+    }, 150);
   });
 
   render();

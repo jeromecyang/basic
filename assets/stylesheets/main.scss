@@ -978,6 +978,7 @@ main > .inner,
 .map-gallery-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
   gap: 18px;
 
   @media (max-width: 900px) {
@@ -987,6 +988,20 @@ main > .inner,
   @media (max-width: 540px) {
     grid-template-columns: 1fr;
   }
+
+  &.is-masonry {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+  }
+}
+
+.map-gallery-col {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
 }
 
 .map-card {
@@ -1009,17 +1024,12 @@ main > .inner,
   }
 
   &__media {
-    aspect-ratio: 4 / 3;
     background: #f2f2f2;
     overflow: hidden;
-    display: flex;
-    align-items: center;
-    justify-content: center;
 
     img {
       width: 100%;
-      height: 100%;
-      object-fit: cover;
+      height: auto;
       display: block;
     }
   }
