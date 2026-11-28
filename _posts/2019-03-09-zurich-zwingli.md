@@ -6,6 +6,7 @@ layout: post
 title: 遇見宗教改革者慈運理——蘇黎世轉機快閃半日遊
 tags:
 - Western Europe
+- Religion
 permalink: 2019/03/09/zurich-zwingli
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/35b1d-img_2137.jpg
 ---

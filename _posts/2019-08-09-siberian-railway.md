@@ -9,6 +9,7 @@ tags:
 - English
 - Grand Trip
 - Soviet
+- Rail
 permalink: '2019/08/09/siberian-railway'
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/PRhztht7avQuQ0n.jpg
 featured_en: true

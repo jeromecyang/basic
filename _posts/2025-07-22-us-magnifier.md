@@ -3,6 +3,7 @@ itemtype: post
 title: 米國放大鏡系列單集索引
 tags:
 - North America
+- US Magnifier
 layout: post
 permalink: 2025/07/22/us-magnifier
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/ep189.jpg

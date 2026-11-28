@@ -6,6 +6,7 @@ layout: post
 title: 西非三國（貝南、多哥、迦納）自助旅行經驗與攻略分享
 tags:
 - West Africa
+- Travel Guide
 permalink: 2019/12/14/west-africa-zh
 image: 'https://ik.imagekit.io/bg6mlrw7i/travelwok/JoLD34z.jpg'
 featured: true

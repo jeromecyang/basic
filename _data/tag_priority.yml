@@ -1,0 +1,70 @@
+# Tag specificity priority for related episodes/posts (_includes/episode-related.html).
+# Lower number = higher priority (smaller/more specific geography comes first).
+#
+# Tier 1: City / State / Country (smallest geography)
+# Tier 2: Subregion (US subregions, Caucasus, Caribbean, Central America, Arctic)
+# Tier 3: Sub-continental Region (Northeast Asia, Central Asia, South America, etc.)
+# Tier 4: Specific Themes & Series
+# Tier 5: Macro-region / Broad Catch-all (North America, Latin America, Soviet, etc.)
+
+# Tier 1 — City / State / Country
+"Alaska": 1
+"Boston": 1
+"Taiwan": 1
+
+# Tier 2 — Subregion
+"Arctic": 2
+"Caribbean": 2
+"Caucasus": 2
+"Central America": 2
+"US Midwest": 2
+"US Northeast": 2
+"US South": 2
+"US West": 2
+
+# Tier 3 — Sub-continental Region
+"Central Asia": 3
+"Central Europe": 3
+"East Africa": 3
+"Eastern Europe": 3
+"Middle East": 3
+"North Africa": 3
+"Northeast Asia": 3
+"Northern Europe": 3
+"Oceania": 3
+"South America": 3
+"South Asia": 3
+"Southeast Asia": 3
+"Southeastern Europe": 3
+"Southern Africa": 3
+"Southern Europe": 3
+"West Africa": 3
+"Western Europe": 3
+
+# Tier 4 — Themes & Series
+"Colonialism": 4
+"Cross-Culture": 4
+"Diplomacy": 4
+"Food": 4
+"Geopolitics": 4
+"Grand Trip": 4
+"Immigration": 4
+"Indigenous": 4
+"Islam": 4
+"Landscape": 4
+"Language": 4
+"Live Event": 4
+"Outdoor": 4
+"Q&A": 4
+"Rail": 4
+"Religion": 4
+"Sustainability": 4
+"Travel Guide": 4
+"US Magnifier": 4
+
+# Tier 5 — Macro-region / Broad Catch-all
+"English": 5
+"Latin America": 5
+"North America": 5
+"Other": 5
+"Soviet": 5

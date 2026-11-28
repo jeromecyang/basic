@@ -7,6 +7,7 @@ excerpt: 'In addition to a church leader and a theologian, Martin Luther was als
 tags:
 - English
 - Western Europe
+- Religion
 permalink: 2017/10/31/martin-luther-musician
 image: http://lutheranreformation.org/wp-content/uploads/2016/02/Luther-and-Family.jpg
 ---

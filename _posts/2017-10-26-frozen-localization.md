@@ -6,6 +6,7 @@ layout: post
 title: 從《冰雪奇緣》的多國語言版本談軟體的本地化（Localization）
 tags:
 - Cross-Culture
+- Language
 permalink: 2017/10/26/frozen-localization
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/d98fe-b1sirg_iuaeso_e.jpg
 ---

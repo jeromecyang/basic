@@ -12,6 +12,8 @@ tags:
 #- Caucasus
 #- Central Asia
 #- Soviet
+- Diplomacy
+- Travel Guide
 permalink: 2019/06/06/china-travel-document
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/3edd3-1s_6-lixsecadiyyfajfscq.jpg
 ---

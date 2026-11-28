@@ -5,9 +5,10 @@ excerpt: 隨著選舉將近，「賣台」又成了台灣人圈子裡的熱門�
 layout: post
 title: 「賣台界第一把交椅」乃木希典，與東京乃木神社
 tags:
-- East Asia
-- Taiwan
 - Northeast Asia
+- Taiwan
+- Religion
+- Colonialism
 permalink: '2019/09/25/nogijinja'
 image: 'https://ik.imagekit.io/bg6mlrw7i/travelwok/72251401_445038006360152_1736253865281454080_n.jpg'
 ---

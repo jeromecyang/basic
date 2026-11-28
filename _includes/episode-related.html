@@ -1,6 +1,14 @@
 {%- assign max_related = 6 -%}
 {%- assign loc_matches = "" | split: "|" -%}
-{%- assign tag_matches = "" | split: "|" -%}
+{%- assign t1_multi = "" | split: "|" -%}
+{%- assign t1_single = "" | split: "|" -%}
+{%- assign t2_multi = "" | split: "|" -%}
+{%- assign t2_single = "" | split: "|" -%}
+{%- assign t3_multi = "" | split: "|" -%}
+{%- assign t3_single = "" | split: "|" -%}
+{%- assign t4_multi = "" | split: "|" -%}
+{%- assign t4_single = "" | split: "|" -%}
+{%- assign t5_matches = "" | split: "|" -%}
 
 {%- assign has_locs = false -%}
 {%- if page.locations and page.locations.size > 0 -%}
@@ -18,6 +26,27 @@
     {%- assign useful_tags = page.tags -%}
   {%- endif -%}
 {%- endif -%}
+
+{%- assign prio_map = site.data.tag_priority -%}
+{%- assign t1_tags = "" | split: "|" -%}
+{%- assign t2_tags = "" | split: "|" -%}
+{%- assign t3_tags = "" | split: "|" -%}
+{%- assign t4_tags = "" | split: "|" -%}
+{%- assign t5_tags = "" | split: "|" -%}
+{%- for t in useful_tags -%}
+  {%- assign p = prio_map[t] | default: 4 -%}
+  {%- if p == 1 -%}
+    {%- assign t1_tags = t1_tags | push: t -%}
+  {%- elsif p == 2 -%}
+    {%- assign t2_tags = t2_tags | push: t -%}
+  {%- elsif p == 3 -%}
+    {%- assign t3_tags = t3_tags | push: t -%}
+  {%- elsif p == 4 -%}
+    {%- assign t4_tags = t4_tags | push: t -%}
+  {%- else -%}
+    {%- assign t5_tags = t5_tags | push: t -%}
+  {%- endif -%}
+{%- endfor -%}
 
 {%- if has_locs or useful_tags.size > 0 -%}
   {%- for candidate in site.posts -%}
@@ -40,25 +69,110 @@
 
     {%- if matched_loc -%}
       {%- assign loc_matches = loc_matches | push: candidate -%}
+      {%- if loc_matches.size >= max_related -%}
+        {%- break -%}
+      {%- endif -%}
       {%- continue -%}
     {%- endif -%}
 
-    {%- if useful_tags.size > 0 and candidate.tags and tag_matches.size < max_related -%}
-      {%- assign matched_tag = false -%}
-      {%- for t in useful_tags -%}
-        {%- if candidate.tags contains t -%}
-          {%- assign matched_tag = true -%}
-          {%- break -%}
+    {%- if useful_tags.size > 0 and candidate.tags and candidate.tags.size > 0 -%}
+      {%- assign best_tier = 0 -%}
+
+      {%- if t1_tags.size > 0 -%}
+        {%- for t in t1_tags -%}
+          {%- if candidate.tags contains t -%}
+            {%- assign best_tier = 1 -%}
+            {%- break -%}
+          {%- endif -%}
+        {%- endfor -%}
+      {%- endif -%}
+
+      {%- assign filled_t1 = loc_matches.size | plus: t1_multi.size | plus: t1_single.size -%}
+      {%- if best_tier == 0 and t2_tags.size > 0 and filled_t1 < max_related -%}
+        {%- for t in t2_tags -%}
+          {%- if candidate.tags contains t -%}
+            {%- assign best_tier = 2 -%}
+            {%- break -%}
+          {%- endif -%}
+        {%- endfor -%}
+      {%- endif -%}
+
+      {%- assign filled_t2 = filled_t1 | plus: t2_multi.size | plus: t2_single.size -%}
+      {%- if best_tier == 0 and t3_tags.size > 0 and filled_t2 < max_related -%}
+        {%- for t in t3_tags -%}
+          {%- if candidate.tags contains t -%}
+            {%- assign best_tier = 3 -%}
+            {%- break -%}
+          {%- endif -%}
+        {%- endfor -%}
+      {%- endif -%}
+
+      {%- assign filled_t3 = filled_t2 | plus: t3_multi.size | plus: t3_single.size -%}
+      {%- if best_tier == 0 and t4_tags.size > 0 and filled_t3 < max_related -%}
+        {%- for t in t4_tags -%}
+          {%- if candidate.tags contains t -%}
+            {%- assign best_tier = 4 -%}
+            {%- break -%}
+          {%- endif -%}
+        {%- endfor -%}
+      {%- endif -%}
+
+      {%- assign filled_t4 = filled_t3 | plus: t4_multi.size | plus: t4_single.size -%}
+      {%- if best_tier == 0 and t5_tags.size > 0 and filled_t4 < max_related and t5_matches.size < max_related -%}
+        {%- for t in t5_tags -%}
+          {%- if candidate.tags contains t -%}
+            {%- assign best_tier = 5 -%}
+            {%- break -%}
+          {%- endif -%}
+        {%- endfor -%}
+      {%- endif -%}
+
+      {%- if best_tier > 0 -%}
+        {%- if best_tier == 5 -%}
+          {%- assign t5_matches = t5_matches | push: candidate -%}
+        {%- else -%}
+          {%- assign match_count = 0 -%}
+          {%- for t in useful_tags -%}
+            {%- if candidate.tags contains t -%}
+              {%- assign match_count = match_count | plus: 1 -%}
+              {%- if match_count >= 2 -%}
+                {%- break -%}
+              {%- endif -%}
+            {%- endif -%}
+          {%- endfor -%}
+
+          {%- if best_tier == 1 -%}
+            {%- if match_count >= 2 -%}
+              {%- assign t1_multi = t1_multi | push: candidate -%}
+            {%- elsif t1_single.size < max_related -%}
+              {%- assign t1_single = t1_single | push: candidate -%}
+            {%- endif -%}
+          {%- elsif best_tier == 2 -%}
+            {%- if match_count >= 2 -%}
+              {%- assign t2_multi = t2_multi | push: candidate -%}
+            {%- elsif t2_single.size < max_related -%}
+              {%- assign t2_single = t2_single | push: candidate -%}
+            {%- endif -%}
+          {%- elsif best_tier == 3 -%}
+            {%- if match_count >= 2 -%}
+              {%- assign t3_multi = t3_multi | push: candidate -%}
+            {%- elsif t3_single.size < max_related -%}
+              {%- assign t3_single = t3_single | push: candidate -%}
+            {%- endif -%}
+          {%- elsif best_tier == 4 -%}
+            {%- if match_count >= 2 -%}
+              {%- assign t4_multi = t4_multi | push: candidate -%}
+            {%- elsif t4_single.size < max_related -%}
+              {%- assign t4_single = t4_single | push: candidate -%}
+            {%- endif -%}
+          {%- endif -%}
         {%- endif -%}
-      {%- endfor -%}
-      {%- if matched_tag -%}
-        {%- assign tag_matches = tag_matches | push: candidate -%}
       {%- endif -%}
     {%- endif -%}
   {%- endfor -%}
 {%- endif -%}
 
-{%- assign related_posts = loc_matches | concat: tag_matches -%}
+{%- assign related_posts = loc_matches | concat: t1_multi | concat: t1_single | concat: t2_multi | concat: t2_single | concat: t3_multi | concat: t3_single | concat: t4_multi | concat: t4_single | concat: t5_matches -%}
 {%- if related_posts.size > 0 -%}
   {%- assign date_format = site.date_format | default: "%Y年%-m月%-d日" -%}
   <section class="episode-related" aria-label="相關單集">
