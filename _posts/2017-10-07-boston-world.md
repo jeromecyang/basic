@@ -7,6 +7,8 @@ title: 我最近想要寫的題材：從波士頓看到的世界
 tags:
 - Boston
 - Cross-Culture
+- North America
+- US Northeast
 permalink: 2017/10/07/boston-world
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/d0375-img_1740.jpg
 ---

@@ -8,6 +8,8 @@ tags:
 - Boston
 - Cross-Culture
 - Immigration
+- North America
+- US Northeast
 permalink: 2017/10/15/chinatown-october
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/62a86-img_1736.jpg
 ---

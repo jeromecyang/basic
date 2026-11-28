@@ -8,6 +8,8 @@ tags:
 - Boston
 - Cross-Culture
 - Immigration
+- North America
+- US Northeast
 permalink: 2018/01/06/boston-cambodian-1
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/2d4ca-img_2919.jpg
 ---

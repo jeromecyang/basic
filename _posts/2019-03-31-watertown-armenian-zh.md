@@ -10,6 +10,9 @@ tags:
 - Boston
 - Cross-Culture
 - Immigration
+- North America
+- US Northeast
+- Food
 permalink: 2019/03/31/watertown-armenian-zh
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/a7309-img_20190324_125413.jpg
 ---

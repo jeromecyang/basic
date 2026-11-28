@@ -3,6 +3,8 @@ itemtype: post
 date: 2020-02-20
 layout: post
 title: 我如何決定去哪裡旅行
+tags:
+- Other
 permalink: '2020/02/20/find-destinations'
 image: 'https://ik.imagekit.io/bg6mlrw7i/travelwok/58GfAAr.png'
 excerpt: 上禮拜在營會分享之後，有不只一個人跑來問我如何決定去哪裡旅行，回來之後覺得其實這個問題簡直可以寫篇文章來談啊！於是就有了這篇。

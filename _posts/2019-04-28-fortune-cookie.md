@@ -7,6 +7,8 @@ title: 幸運餅乾（Fortune Cookie）的不幸故事：幸運餅乾簡史
 tags:
 - North America
 - 'Cross-Culture'
+- Food
+- Immigration
 permalink: 2019/04/28/fortune-cookie
 image: 'https://ik.imagekit.io/bg6mlrw7i/travelwok/B1iL3Dm.png'
 ---

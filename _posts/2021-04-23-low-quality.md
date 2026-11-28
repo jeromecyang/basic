@@ -3,6 +3,8 @@ itemtype: post
 date: 2021-04-23
 layout: post
 title: 旅行熱炒店EP38-EP47的音質，究竟是花生省魔術（發生什麼事）？
+tags:
+- Other
 permalink: 2021/04/23/low-quality
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/VbPesqZ.png
 excerpt: 因為實在太多聽眾反映了，決定寫篇文章來反省（懺悔？）一下。這篇會好好回顧當時錄音的情況，以及我當時的缺失所在，最後會分享我自己學到的功課與未來改進措施，懇請耳朵已經受到傷害的大家再給我們一個機會！

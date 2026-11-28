@@ -8,6 +8,8 @@ excerpt: 前幾天終於去看了近期在波士頓巡演的當紅音樂劇《�
 tags:
 - Boston
 - Cross-Culture
+- North America
+- US Northeast
 permalink: 2018/09/01/book-of-mormon
 image: https://bookofmormonbroadway.com/images/gallery/DaveThomasBrownasElder%20Price-center-CodyJamisonStrandasElderCunningham-farright-and-company-inTheBookofMormon452.jpg
 ---

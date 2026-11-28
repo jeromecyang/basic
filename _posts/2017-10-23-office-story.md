@@ -7,6 +7,8 @@ title: 談日劇《校對女王》，與我這幾年來的辦公室生存史
 tags:
 - Boston
 - Cross-Culture
+- North America
+- US Northeast
 permalink: 2017/10/23/office-story
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/2ac80-20161117_161919.jpg
 ---

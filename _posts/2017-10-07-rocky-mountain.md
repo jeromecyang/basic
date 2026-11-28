@@ -6,6 +6,8 @@ layout: post
 title: 一座山脈、兩片領土、三個國家公園：洛磯山脈裡的無國界旅行
 tags:
 - North America
+- Landscape
+- Outdoor
 permalink: 2017/10/07/rocky-mountain
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/2c6ca-20170701_121315.jpg
 ---

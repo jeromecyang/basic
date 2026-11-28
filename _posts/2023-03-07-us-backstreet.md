@@ -2,6 +2,9 @@
 itemtype: post
 date: 2023-03-07
 title: 主廚JEROME首部文字作品《美國後巷》全面上市！
+tags:
+- North America
+- Other
 layout: post
 permalink: 2023/03/07/us-backstreet
 image: https://im2.book.com.tw/image/getImage?i=https://www.books.com.tw/img/001/095/05/0010950525.jpg&w=300&h=300

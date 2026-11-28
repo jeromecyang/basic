@@ -2,6 +2,8 @@
 itemtype: post
 date: 2024-01-24
 title: 旅行熱炒店誠徵來賓（2024年企劃）
+tags:
+- Other
 layout: post
 permalink: 2024/01/24/guests-wanted
 image: https://cdn-icons-png.flaticon.com/512/9242/9242134.png

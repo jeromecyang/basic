@@ -6,6 +6,7 @@ permalink: 2024/06/10/el-salvador
 image: https://ik.imagekit.io/bg6mlrw7i/travelwok/LqEYjth.png
 tags:
 - Central America
+- Latin America
 excerpt: 薩爾瓦多是中美洲最小的國家，然而正是因為它小，從太平洋岸一路玩到高聳的火山都不需要太長的車程，對於時間有限的旅人來說，是個相當值得推薦的國家！
 featured: true
 ---
