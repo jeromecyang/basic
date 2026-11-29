@@ -38,7 +38,9 @@ actions:
   {% endfor %}
 </div>
 
-前往[全部單集](/episodes/)，尋找更多內容！
+<div class="archive-more-wrap">
+  <a href="{{ '/episodes/' | relative_url }}" class="archive-more-btn">前往全部單集，尋找更多內容！</a>
+</div>
 
 ## 聯繫回饋
 
