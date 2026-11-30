@@ -1,7 +1,6 @@
 ---
 date: 2026-01-01T08:00:00.000Z # UTC timestamp
 title: EPNNN Episode Title
-image: https://ik.imagekit.io/bg6mlrw7i/epNNN.png
 tags:
 - Other
 episode: 273 # Integer (no leading zeros); omit for SP bonus episodes and set guid manually
