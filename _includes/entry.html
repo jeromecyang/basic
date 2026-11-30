@@ -6,11 +6,16 @@
 
 <article class="entry">
   <div class="entry-card">
-    {% if post.image.thumbnail or post.image %}
+    {%- assign entry_raw_img = post.image.thumbnail | default: post.image | default: "" | strip -%}
+    {% if entry_raw_img != "" %}
       <a class="entry-card__thumb" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">
-        {% assign entry_image = post.image.thumbnail | default: post.image | relative_url %}
+        {% assign entry_image = entry_raw_img | relative_url %}
         {% capture entry_thumb %}{% include imagekit-url.html url=entry_image tr='w-320,h-320,fo-auto,f-auto,q-auto' %}{% endcapture %}
         <img src="{{ entry_thumb | escape }}" alt="" loading="lazy">
+      </a>
+    {% elsif post.layout == 'episode' %}
+      <a class="entry-card__thumb entry-card__thumb--placeholder" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">
+        {% include episode-placeholder.html title=title episode=post.episode variant="thumb" %}
       </a>
     {% endif %}
     <div class="entry-card__body">

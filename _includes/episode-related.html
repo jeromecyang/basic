@@ -177,12 +177,18 @@
     <div class="related-grid">
       {%- for item in related_posts limit: max_related -%}
         {%- assign item_type = item.layout | default: "post" -%}
-        {%- assign item_img = item.image.thumbnail | default: item.image | relative_url -%}
+        {%- assign item_raw_img = item.image.thumbnail | default: item.image | default: "" | strip -%}
         <a class="related-card" href="{{ item.url | relative_url }}">
-          {%- if item.image.thumbnail or item.image -%}
+          {%- if item_raw_img != "" -%}
+            {%- assign item_img = item_raw_img | relative_url -%}
             {%- capture item_thumb -%}{% include imagekit-url.html url=item_img tr='w-320,h-320,fo-auto,f-auto,q-auto' %}{%- endcapture -%}
             <div class="related-card__thumb">
               <img src="{{ item_thumb | escape }}" alt="" loading="lazy">
+            </div>
+          {%- elsif item_type == "episode" -%}
+            {%- assign item_title = item.title | markdownify | strip_html | normalize_whitespace -%}
+            <div class="related-card__thumb related-card__thumb--placeholder" aria-hidden="true">
+              {% include episode-placeholder.html title=item_title episode=item.episode variant="compact" %}
             </div>
           {%- endif -%}
           <div class="related-card__body">

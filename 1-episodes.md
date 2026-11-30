@@ -43,8 +43,13 @@ image: https://ik.imagekit.io/bg6mlrw7i/travelwok/banner-main.png
 
 <script id="episodes-archive-data" type="application/json">[
 {%- for post in episodes -%}
-  {%- assign thumb = post.image.thumbnail | default: post.image | relative_url -%}
-  {%- capture thumb -%}{% include imagekit-url.html url=thumb tr='w-320,h-320,fo-auto,f-auto,q-auto' %}{%- endcapture -%}
+  {%- assign raw_img = post.image.thumbnail | default: post.image | default: "" | strip -%}
+  {%- if raw_img != "" -%}
+    {%- assign thumb_url = raw_img | relative_url -%}
+    {%- capture thumb -%}{% include imagekit-url.html url=thumb_url tr='w-320,h-320,fo-auto,f-auto,q-auto' %}{%- endcapture -%}
+  {%- else -%}
+    {%- assign thumb = "" -%}
+  {%- endif -%}
   {%- capture g_names -%}
     {%- if post.guests -%}
       {%- for g_slug in post.guests -%}
@@ -55,6 +60,7 @@ image: https://ik.imagekit.io/bg6mlrw7i/travelwok/banner-main.png
   {%- endcapture -%}
   {
     "title": {{ post.title | markdownify | strip_html | normalize_whitespace | jsonify }},
+    "episode": {{ post.episode | default: "" | jsonify }},
     "url": {{ post.url | relative_url | jsonify }},
     "img": {{ thumb | jsonify }},
     "date": {{ post.date | date: "%Y-%m-%d" | jsonify }},
@@ -119,6 +125,65 @@ document.addEventListener('DOMContentLoaded', function () {
     return (s || '').toLowerCase();
   }
 
+  function createGlobeSvg() {
+    var ns = 'http://www.w3.org/2000/svg';
+    var svg = document.createElementNS(ns, 'svg');
+    svg.setAttribute('class', 'ep-placeholder__globe');
+    svg.setAttribute('viewBox', '0 0 64 64');
+    svg.setAttribute('fill', 'none');
+    svg.setAttribute('stroke', 'currentColor');
+    svg.setAttribute('aria-hidden', 'true');
+    var shapes = [
+      ['circle', { cx: '32', cy: '32', r: '24', 'stroke-width': '3' }],
+      ['ellipse', { cx: '32', cy: '32', rx: '11', ry: '24', 'stroke-width': '2.5' }],
+      ['line', { x1: '8', y1: '32', x2: '56', y2: '32', 'stroke-width': '2.5' }],
+      ['path', { d: 'M12.5 20.5 C21 23.5 43 23.5 51.5 20.5', 'stroke-width': '2.2' }],
+      ['path', { d: 'M12.5 43.5 C21 40.5 43 40.5 51.5 43.5', 'stroke-width': '2.2' }]
+    ];
+    shapes.forEach(function (s) {
+      var el = document.createElementNS(ns, s[0]);
+      Object.keys(s[1]).forEach(function (k) { el.setAttribute(k, s[1][k]); });
+      svg.appendChild(el);
+    });
+    return svg;
+  }
+
+  function buildPlaceholder(it) {
+    var box = document.createElement('div');
+    box.className = 'ep-placeholder ep-placeholder--thumb';
+    box.setAttribute('aria-hidden', 'true');
+    box.appendChild(createGlobeSvg());
+
+    var rawTitle = (it.title || '').trim();
+    var badgeText = '';
+    var displayTitle = rawTitle;
+    var spaceIdx = rawTitle.indexOf(' ');
+    if (spaceIdx > 0) {
+      var firstToken = rawTitle.slice(0, spaceIdx);
+      var prefix = firstToken.slice(0, 2).toUpperCase();
+      if (prefix === 'EP' || prefix === 'SP') {
+        badgeText = firstToken;
+        displayTitle = rawTitle.slice(spaceIdx + 1).trim();
+      }
+    }
+    if (!badgeText && it.episode !== '' && it.episode != null) {
+      badgeText = 'EP' + it.episode;
+    }
+
+    if (badgeText) {
+      var badge = document.createElement('span');
+      badge.className = 'ep-placeholder__badge';
+      badge.textContent = badgeText;
+      box.appendChild(badge);
+    }
+
+    var titleSpan = document.createElement('span');
+    titleSpan.className = 'ep-placeholder__title';
+    titleSpan.textContent = displayTitle;
+    box.appendChild(titleSpan);
+    return box;
+  }
+
   function buildCard(it) {
     var article = document.createElement('article');
     article.className = 'entry';
@@ -126,19 +191,22 @@ document.addEventListener('DOMContentLoaded', function () {
     var wrap = document.createElement('div');
     wrap.className = 'entry-card';
 
+    var thumbWrap = document.createElement('a');
+    thumbWrap.href = it.url;
+    thumbWrap.tabIndex = -1;
+    thumbWrap.setAttribute('aria-hidden', 'true');
     if (it.img) {
-      var thumbWrap = document.createElement('a');
       thumbWrap.className = 'entry-card__thumb';
-      thumbWrap.href = it.url;
-      thumbWrap.tabIndex = -1;
-      thumbWrap.setAttribute('aria-hidden', 'true');
       var img = document.createElement('img');
       img.src = it.img;
       img.alt = '';
       img.loading = 'lazy';
       thumbWrap.appendChild(img);
-      wrap.appendChild(thumbWrap);
+    } else {
+      thumbWrap.className = 'entry-card__thumb entry-card__thumb--placeholder';
+      thumbWrap.appendChild(buildPlaceholder(it));
     }
+    wrap.appendChild(thumbWrap);
 
     var body = document.createElement('div');
     body.className = 'entry-card__body';

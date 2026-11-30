@@ -37,7 +37,6 @@ layout: null
     <item>
       <title>{{ episode.title | xml_escape }}</title>
       <itunes:author>{{ site.author | xml_escape }}</itunes:author>
-      <itunes:image href="{% include podcast-image-url.html url=episode.image %}"/>
       <enclosure type="audio/mpeg" url="https://jeromecyang.github.io/{{ episode.filepath | xml_escape }}" length="{{ episode.filesize | default: 392741 }}"/>
       {%- assign ep_guid = episode.guid -%}
       {%- unless ep_guid -%}

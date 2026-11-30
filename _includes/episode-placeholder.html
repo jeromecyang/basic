@@ -1,0 +1,29 @@
+{%- assign raw_title = include.title | default: "" | strip -%}
+{%- assign variant = include.variant | default: "thumb" -%}
+{%- assign first_token = raw_title | split: " " | first -%}
+{%- assign token_prefix = first_token | slice: 0, 2 | upcase -%}
+{%- assign ep_badge = "" -%}
+{%- assign display_title = raw_title -%}
+{%- if token_prefix == "EP" or token_prefix == "SP" -%}
+  {%- assign token_with_space = first_token | append: " " -%}
+  {%- if raw_title contains token_with_space -%}
+    {%- assign ep_badge = first_token -%}
+    {%- assign display_title = raw_title | remove_first: token_with_space | strip -%}
+  {%- endif -%}
+{%- endif -%}
+{%- if ep_badge == "" and include.episode and include.episode != "" -%}
+  {%- assign ep_badge = "EP" | append: include.episode -%}
+{%- endif -%}
+<div class="ep-placeholder ep-placeholder--{{ variant }}" aria-hidden="true">
+  <svg class="ep-placeholder__globe" viewBox="0 0 64 64" fill="none" stroke="currentColor" aria-hidden="true">
+    <circle cx="32" cy="32" r="24" stroke-width="3"/>
+    <ellipse cx="32" cy="32" rx="11" ry="24" stroke-width="2.5"/>
+    <line x1="8" y1="32" x2="56" y2="32" stroke-width="2.5"/>
+    <path d="M12.5 20.5 C21 23.5 43 23.5 51.5 20.5" stroke-width="2.2"/>
+    <path d="M12.5 43.5 C21 40.5 43 40.5 51.5 43.5" stroke-width="2.2"/>
+  </svg>
+  {%- if ep_badge != "" -%}
+    <span class="ep-placeholder__badge">{{ ep_badge | escape }}</span>
+  {%- endif -%}
+  <span class="ep-placeholder__title">{{ display_title | escape }}</span>
+</div>
