@@ -7,6 +7,7 @@ episode: 273 # Integer (no leading zeros); omit for SP bonus episodes and set gu
 player:
   spotify: ''
   apple: ''
+  youtube: ''
 duration: '00:00'
 filepath: travel-wok-files-04/epNNN.mp3
 filesize: 0 # Bytes: run `stat -f%z path/to/epNNN.mp3`
