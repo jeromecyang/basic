@@ -522,6 +522,11 @@ main > .inner,
     color: #fff !important;
   }
 
+  &--audio {
+    background: #c84b31;
+    color: #fff !important;
+  }
+
   &--embed {
     background: #fff;
     color: #444;
@@ -1820,6 +1825,135 @@ main > .inner,
     }
   }
 }
+
+/* Featured Audio & Radio Interviews (About page) */
+.interviews-section {
+  margin: 0.75rem 0 1.5rem;
+
+  &__intro {
+    margin: 0 0 1rem;
+    color: #555;
+    font-size: 0.94rem;
+  }
+}
+
+.interview-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+
+  @media (max-width: 680px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.interview-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 15px 16px;
+  border: 1px solid #e6e6e6;
+  border-radius: 12px;
+  background: #fff;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+
+  &:hover {
+    border-color: tomato;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+  }
+
+  &__meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px 10px;
+  }
+
+  &__show {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: #fff1ed;
+    color: #c84b31;
+    font-size: 0.78rem;
+    font-weight: 700;
+    line-height: 1.45;
+
+    &--radio {
+      background: #eef4f8;
+      color: #2c5e8a;
+    }
+  }
+
+  &__info {
+    font-size: 0.78rem;
+    color: #777;
+    font-variant-numeric: tabular-nums;
+  }
+
+  &__title {
+    margin: 0;
+    font-size: 0.98rem;
+    font-weight: 600;
+    line-height: 1.5;
+    color: #222;
+  }
+
+  &__summary {
+    margin: 0;
+    font-size: 0.86rem;
+    line-height: 1.55;
+    color: #555;
+  }
+
+  &__links {
+    margin-top: auto;
+    padding-top: 4px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+}
+
+.interviews-more {
+  margin-top: 1rem;
+  padding: 14px 18px;
+  background: #f9f8f6;
+  border: 1px solid #e6e2dc;
+  border-radius: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 18px;
+
+  &__text {
+    flex: 1 1 260px;
+    min-width: 0;
+  }
+
+  &__heading {
+    display: block;
+    font-size: 0.95rem;
+    color: #222;
+    margin-bottom: 2px;
+  }
+
+  &__desc {
+    margin: 0;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: #555;
+  }
+
+  &__cta {
+    flex-shrink: 0;
+    padding: 7px 15px;
+    font-size: 0.84rem;
+  }
+}
+
 
 
 

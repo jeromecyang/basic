@@ -1,0 +1,47 @@
+playlist_url: https://open.spotify.com/playlist/1LzK6nj1RI2bZMY5WWwzRm
+
+featured:
+  - show: 週報時光機
+    type: Podcast
+    title: EP244｜幸運餅乾怎麼來的？台灣難以體驗的臥鋪列車，揭密美國冷門旅遊路線
+    date: "2023-12"
+    duration: "41 分鐘"
+    spotify: https://open.spotify.com/episode/6LK8D55BoI0PGll7enJmp0
+    apple: https://podcasts.apple.com/tw/podcast/id1524265897?i=1000637366561
+
+  - show: 解鎖地球
+    type: Podcast
+    title: Ep.60 波斯 x 突厥 x 蒙古混血的烏茲別克｜帖木兒最後榮光撒馬爾罕
+    date: "2021-03"
+    duration: "55 分鐘"
+    spotify: https://open.spotify.com/episode/3Alzb9MPtsgbCY6t4KZ2UO
+    apple: https://podcasts.apple.com/tw/podcast/id1476564589?i=1000511326940
+
+  - show: 北加州洋行
+    type: Podcast
+    title: EP55｜加州淘金、華人移民史與景點
+    date: "2022-02"
+    duration: "60 分鐘"
+    spotify: https://open.spotify.com/episode/1QUYum1wzYfqTG8ZtYDark
+    apple: https://podcasts.apple.com/tw/podcast/id1530157398?i=1000550748287
+
+  - show: 程人頻道
+    type: Podcast
+    title: EP174｜前端鐵三角溝通？軟工生活新型態！《美國後巷》買起來。
+    date: "2023-04"
+    duration: "58 分鐘"
+    spotify: https://open.spotify.com/episode/1nF62tA2B8iDeVIAp5GsA1
+    apple: https://podcasts.apple.com/tw/podcast/id1533113063?i=1000609288383
+
+  - show: 美國台灣觀測站
+    type: Podcast
+    title: 觀測站讀書會：《美國後巷》，你想像的「美國」夠美國嗎？
+    date: "2023-04"
+    duration: "43 分鐘"
+    spotify: https://open.spotify.com/episode/1typpms0pwcVAupk9vpTWd
+    apple: https://podcasts.apple.com/tw/podcast/id1508245836?i=1000609800084
+
+  - show: 政大之聲 FM88.7
+    type: 廣播
+    title: 《帕卡斯特音像館》Episode 1
+    audio: http://vnccuaudio.nccu.edu.tw/Audio/0217_1.mp3

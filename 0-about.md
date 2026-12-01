@@ -23,8 +23,6 @@ image: https://ik.imagekit.io/bg6mlrw7i/travelwok/banner-about.png
 
 ## 主持人（主廚）： Jerome Yang
 
-<img src="https://ik.imagekit.io/bg6mlrw7i/travelwok/about-host.jpg" width="320">
-
 出生成長於台灣台北，小時候熱愛騎腳踏車到處亂跑，長大後就進化成全球趴趴走。大學畢業於地理學系，碩士為地理資訊系統專業，目前於美商科技公司擔任軟體工程師，居住於北加州灣區。工作之餘持續探索世界，著重於冷門國家、史地人文與社會議題，並將所見所聞轉化為文字與聲音創作，2020年起經營《旅行熱炒店》Podcast 至今，並著有《美國後巷》一書。
 
 歡迎邀請受訪、演講、邀稿，但請留意配合返台時間（通常為年底）。以下主題都歡迎邀約：深度史地人文分享、自助旅行經驗、社會與環境議題、社會科教學、聲音與圖文創作等。
@@ -33,17 +31,17 @@ image: https://ik.imagekit.io/bg6mlrw7i/travelwok/banner-about.png
 
 * [《美國後巷：非典型旅人的美國探索紀實》](https://www.books.com.tw/products/0010950525)，時報出版，2023/3/1。
 
-#### 聲音受訪
-
-<iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/1LzK6nj1RI2bZMY5WWwzRm?utm_source=generator" width="100%" height="380" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
-
 #### 文字受訪
 
-* 台灣大學杜鵑花節地理系友採訪，[專訪斜槓軟體工程師楊佳榮：技能來自人生不同階段際遇的組合](http://140.112.63.111/geogflower/)
+* [從臺灣出發 《旅行熱炒店》楊佳榮用聲音「料理」世界地圖](https://ocacnews.net/article/434189)（僑務委員會——僑新聞）
+* [專訪斜槓軟體工程師楊佳榮：技能來自人生不同階段際遇的組合](http://140.112.63.111/geogflower/)（台灣大學杜鵑花節地理系友採訪）
 
-#### 廣播受訪
+#### 合作演講單位
 
-* 政大之聲FM88.7《帕卡斯特音像館》，[Episode 1](http://vnccuaudio.nccu.edu.tw/Audio/0217_1.mp3)。
+* 2025：高雄城市書展、台北市立圖書館、國立資訊圖書館、花蓮雨樵懶人書店。
+* 2024：南投高中、中科實中、文昌國中、陽明高中、台北市立圖書館天母分館、成功大學創意產業研究所、小港高中、林口高中、台北數位實中。
+* 2023：國際特赦組織寫信馬拉松、台大地理系、東海工設系、高雄女中、林口高中、《欣講堂》、迪威智能創作者講堂。
+* 2022：秀峰高中、紐英崙中華專業人員協會年會、高師大地理週。
 
 #### 非營利組織及教育合作
 
@@ -55,9 +53,6 @@ image: https://ik.imagekit.io/bg6mlrw7i/travelwok/banner-about.png
 * Teach For Taiwan 為台灣而教，於Instagram協助宣傳計畫成員招募。
 * 國際特赦組織台灣分會，[《EP119 他們在50°C艷陽下揮汗，蓋起卡達世界盃的比賽場館》](/podcast-ep119)
 
-#### 演講經歷
+#### 聲音與廣播受訪
 
-* 2025：高雄城市書展、台北市立圖書館、國立資訊圖書館、花蓮雨樵懶人書店。
-* 2024：南投高中、中科實中、文昌國中、陽明高中、台北市立圖書館天母分館、成功大學創意產業研究所、小港高中、林口高中、台北數位實中。
-* 2023：國際特赦組織寫信馬拉松、台大地理系、東海工設系、高雄女中、林口高中、《欣講堂》、迪威智能創作者講堂。
-* 2022：秀峰高中、紐英崙中華專業人員協會年會、高師大地理週。
+{% include audio-interviews.html %}

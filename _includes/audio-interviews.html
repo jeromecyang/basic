@@ -1,0 +1,53 @@
+{%- assign interviews = site.data.audio_interviews -%}
+{%- if interviews -%}
+<div class="interviews-section">
+  <p class="interviews-section__intro">以下精選幾集曾客串或受訪的 Podcast 與廣播節目，點選平台即可直接前往收聽：</p>
+  <div class="interview-grid">
+  {%- for item in interviews.featured -%}
+  <article class="interview-card">
+    <div class="interview-card__meta">
+      <span class="interview-card__show{% if item.type == '廣播' %} interview-card__show--radio{% endif %}">{{ item.show | escape }}</span>
+      {%- if item.date or item.duration or item.type == '廣播' -%}
+      <span class="interview-card__info">
+        {%- if item.type == '廣播' -%}
+          廣播節目
+        {%- else -%}
+          {%- if item.date -%}{{ item.date | escape }}{%- endif -%}
+          {%- if item.date and item.duration -%} · {%- endif -%}
+          {%- if item.duration -%}{{ item.duration | escape }}{%- endif -%}
+        {%- endif -%}
+      </span>
+      {%- endif -%}
+    </div>
+    <h5 class="interview-card__title">{{ item.title | escape }}</h5>
+    {%- if item.summary -%}
+    <p class="interview-card__summary">{{ item.summary | escape }}</p>
+    {%- endif -%}
+    <div class="interview-card__links">
+      {%- if item.spotify -%}
+      <a class="platform-link platform-link--spotify" href="{{ item.spotify | escape }}" target="_blank" rel="noopener noreferrer">Spotify ↗</a>
+      {%- endif -%}
+      {%- if item.apple -%}
+      <a class="platform-link platform-link--apple" href="{{ item.apple | escape }}" target="_blank" rel="noopener noreferrer">Apple Podcasts ↗</a>
+      {%- endif -%}
+      {%- if item.youtube -%}
+      <a class="platform-link platform-link--youtube" href="{{ item.youtube | escape }}" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+      {%- endif -%}
+      {%- if item.audio -%}
+      <a class="platform-link platform-link--audio" href="{{ item.audio | escape }}" target="_blank" rel="noopener noreferrer">收聽 MP3 ↗</a>
+      {%- endif -%}
+    </div>
+  </article>
+  {%- endfor -%}
+  </div>
+  {%- if interviews.playlist_url -%}
+  <div class="interviews-more">
+    <div class="interviews-more__text">
+      <strong class="interviews-more__heading">更多客串與受訪單集</strong>
+      <p class="interviews-more__desc">想聽所有客串各大 Podcast 節目的完整收錄？歡迎前往持續更新的 Spotify 播放清單。</p>
+    </div>
+    <a class="platform-link platform-link--spotify interviews-more__cta" href="{{ interviews.playlist_url | escape }}" target="_blank" rel="noopener noreferrer">在 Spotify 開啟完整清單 ↗</a>
+  </div>
+  {%- endif -%}
+</div>
+{%- endif -%}
