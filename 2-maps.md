@@ -2,7 +2,7 @@
 layout: page
 title: 地圖
 permalink: /maps/
-image: https://ik.imagekit.io/bg6mlrw7i/travelwok/banner-maps.png
+image: https://ik.imagekit.io/bg6mlrw7i/travelwok/banner-main.png
 ---
 
 {%- assign maps = site.posts | where: "layout", "map" -%}
