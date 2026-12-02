@@ -49,9 +49,7 @@ layout: null
       <itunes:explicit>false</itunes:explicit>
       {%- assign ep_num_str = episode.episode | append: '' -%}
       {%- assign ep_num = episode.episode | plus: 0 -%}
-      {%- if ep_num_str == '0' %}
-      <itunes:episodeType>trailer</itunes:episodeType>
-      {%- elsif ep_num > 0 and ep_num_str contains '.' %}
+      {%- if ep_num > 0 and ep_num_str contains '.' %}
       <itunes:episodeType>bonus</itunes:episodeType>
       {%- elsif ep_num > 0 %}
       <itunes:episode>{{ ep_num }}</itunes:episode>
