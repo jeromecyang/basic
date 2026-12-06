@@ -21,10 +21,5 @@ permalink: podcast-epNNN
 ---
 Episode intro (shown on both the website and Podcast RSS description).
 
-<!-- web-only -->
-
----
-
-# 內容摘要
-
-<!-- Everything below the web-only marker appears on the website only, not in podcast.xml. -->
+<!-- Optional: insert a web-only marker below for extra manual show notes not included in podcast.xml. -->
+<!-- Place episode summaries (內容摘要) in _summaries/epNNN.md using _templates/summary.md. -->

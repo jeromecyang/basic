@@ -66,7 +66,7 @@ arkansas-usa,阿肯色州,Arkansas,35.2048883,-92.4479108
 arizona-usa,亞利桑那州,Arizona,34.395342,-111.763275
 alaska-usa,阿拉斯加州,Alaska,64.4459613,-149.680909
 alabama-usa,阿拉巴馬州,Alabama,33.2588817,-86.8295337
-washginton-dc-usa,華盛頓特區,Washington DC,39.908631,-86.131949
+washington-dc-usa,華盛頓特區,Washington DC,38.9072,-77.0369
 south-africa,南非,South Africa,-28.8166236,24.991639
 lesotho,賴索托,Lesotho,-29.6039267,28.3350193
 england,英格蘭,England,52.5310214,-1.2649062
@@ -87,14 +87,14 @@ philippines,菲律賓,Philippines,12.7503486,122.7312101
 miami-usa,邁阿密,Miami,25.7741566,-80.1935973
 utah-usa,猶他州,Utah,39.4225192,-111.714358
 belarus,白俄羅斯,Belarus,53.4250605,27.6971358
-quebec,魁北克,QC,52.4760892,-71.8258668
+quebec,魁北克,Quebec,52.4760892,-71.8258668
 canada,加拿大,Canada,61.0666922,-107.991707
 northern-ireland,北愛爾蘭,Northern Ireland,54.5859836,-6.9591554
 ireland,愛爾蘭,Ireland,52.865196,-7.9794599
 taipei,台北,Taipei,25.0375198,121.5636796
 silicon-valley,矽谷,Silicon Valley,37.404899,-122.111118
 morocco,摩洛哥,Morocco,31.1728205,-7.3362482
-azores,亞速群島,Portugal,37.8085565,-25.4731374
+azores,亞速群島,Azores,37.8085565,-25.4731374
 spain,西班牙,Spain,39.3260685,-4.8379791
 new-mexico-usa,新墨西哥州,New Mexico,34.5802074,-105.996047
 taichung-taiwan,台中,Taichung,24.163162,120.6478282
@@ -102,13 +102,12 @@ sierra-leone,獅子山,Sierra Leone,8.6400349,-11.8400269
 liberia,賴比瑞亞,Liberia,5.7499721,-9.3658524
 north-dakota-usa,北達科他州,North Dakota,47.6201461,-100.540737
 monaco,摩納哥,Monaco,43.7311424,7.4197576
-new-york,紐約市,New York City,43.1561681,-75.8449946
 salton-sea,薩爾頓海,Salton Sea,33.31522725,-115.782203
 mexicali,墨西卡利,Mexicali,32.6245314,-115.452604
 faro-island-sweden,法羅島,Fårö,57.9202761,19.095296
 dubai-uae,杜拜,Dubai,25.2296341,55.289585
 oman,阿曼,Oman,21.0000287,57.0036901
-yucatan-peninsula,猶加敦半島,Yucatan Peninsula,19.34472,-96.36167
+yucatan-peninsula,猶加敦半島,Yucatan Peninsula,20.5,-89.0
 mexico,墨西哥,Mexico,23.6585116,-102.0077097
 poland,波蘭,Poland,52.215933,19.134422
 azerbaijan,亞塞拜然,Azerbaijan,40.3936294,47.7872508
@@ -119,7 +118,7 @@ navajo-nation,納瓦霍國,Navajo Nation,35.6800566,-109.0508223
 egypt,埃及,Egypt,26.2540493,29.2675469
 qatar,卡達,Qatar,25.3336984,51.2295295
 slovakia,斯洛伐克,Slovakia,48.7411522,19.4528646
-mt-rysy,瑞西山,Rysy,50.2180125,16.4460841
+mt-rysy,瑞西山,Rysy,49.1795,20.0884
 somaliland,索馬利蘭,Somaliland,9.7277474,46.0099127
 moscow,莫斯科,Moscow,55.7505412,37.6174782
 tanzania,坦尚尼亞,Tanzania,-6.5247123,35.7878438
@@ -156,9 +155,8 @@ armenia,亞美尼亞,Armenia,40.183333,44.516667
 north-korea,北韓,North Korea,40.3736611,127.0870417
 shikoku,四國,Shikoku,33.560875,133.3718857
 st-lawrence-island,聖羅倫斯島,St. Lawrence Island,63.3622853,-170.0369298
-alaska,阿拉斯加,Alaska,64.4459613,-149.680909
 gansu,甘肅,Gansu,38.0000001,101.9999999
-yellowstone-usa,黃石國家公園,Yellowstone,45.9645464,-108.276076
+yellowstone-usa,黃石國家公園,Yellowstone,44.428,-110.5885
 sri-lanka,斯里蘭卡,Sri Lanka,7.5554942,80.7137847
 adak-island-usa,埃達克島,Adak Island,51.796225,-176.5744226
 utqiagvik-usa,烏特恰維克,Utqiaġvik,71.2905366,-156.78844
@@ -193,3 +191,35 @@ colombia,哥倫比亞,Colombia,4.099917,-72.9088133
 romania,羅馬尼亞,Romania,46,25
 bolivia,玻利維亞,Bolivia,-16.5,-68.2
 ecuador,厄瓜多,Ecuador,-0.5,-78.5
+new-hampshire-usa,新罕布夏州,New Hampshire,43.6805,-71.5811
+faroe-islands,法羅群島,Faroe Islands,62.0079,-6.791
+tajikistan,塔吉克,Tajikistan,38.861,71.2761
+lithuania,立陶宛,Lithuania,55.1694,23.8813
+hungary,匈牙利,Hungary,47.1625,19.5033
+kenya,肯亞,Kenya,-0.0236,37.9062
+kuwait,科威特,Kuwait,29.3117,47.4818
+denmark,丹麥,Denmark,56.2639,9.5018
+anguilla,安奎拉,Anguilla,18.2206,-63.0686
+american-samoa,美屬薩摩亞,American Samoa,-14.271,-170.1322
+guam,關島,Guam,13.4443,144.7937
+northern-mariana-islands,北馬里亞納群島,Northern Mariana Islands,15.0979,145.6739
+jamaica,牙買加,Jamaica,18.1096,-77.2975
+trinidad-and-tobago,千里達及托巴哥,Trinidad and Tobago,10.6918,-61.2225
+russia,俄羅斯,Russia,64.6863136,97.7453061
+united-kingdom,英國,United Kingdom,54.7023545,-3.2765753
+bosnia-and-herzegovina,波士尼亞與赫塞哥維納,Bosnia and Herzegovina,44.3053476,17.5961467
+shenzhen-china,深圳,Shenzhen,22.5445741,114.0545429
+xinjiang-china,新疆,Xinjiang,41.1129,85.2401
+nome-usa,諾姆,Nome,64.5011,-165.4064
+tainan-taiwan,台南,Tainan,22.9912348,120.184982
+kamchatka-russia,堪察加,Kamchatka,56.1327,159.5314
+altai-russia,阿爾泰,Altai,50.7114,86.8572
+kalmykia-russia,卡爾梅克,Kalmykia,46.3078,44.2558
+kabardino-balkaria-russia,卡巴爾達—巴爾卡爾,Kabardino-Balkaria,43.4853,43.6071
+artsakh,阿爾札赫,Artsakh,39.8177,46.7528
+abkhazia,阿布哈茲,Abkhazia,43.0015,41.0234
+south-ossetia,南奧塞提亞,South Ossetia,42.2273,43.9686
+transnistria,德涅斯特河沿岸,Transnistria,46.8403,29.6433
+donetsk,頓內次克,Donetsk,48.0159,37.8029
+luhansk,盧甘斯克,Luhansk,48.574,39.3078
+china,中國,China,35.000074,104.999927

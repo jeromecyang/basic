@@ -1,14 +1,15 @@
 {%- assign rss_body = episode.content -%}
-{%- assign is_trimmed = false -%}
+{%- assign has_web_only = false -%}
 {%- if rss_body contains '<!-- web-only -->' -%}
   {%- assign rss_body = rss_body | split: '<!-- web-only -->' | first -%}
-  {%- assign is_trimmed = true -%}
+  {%- assign has_web_only = true -%}
 {%- elsif rss_body contains '<h1 id="內容摘要">' -%}
   {%- assign rss_body = rss_body | split: '<h1 id="內容摘要">' | first -%}
-  {%- assign is_trimmed = true -%}
+  {%- assign has_web_only = true -%}
 {%- endif -%}
+{%- assign ep_summary = site.summaries | where: "slug", episode.slug | first -%}
 {{ rss_body | strip }}
-{%- if is_trimmed %}
+{%- if has_web_only or ep_summary %}
 <p>📖 完整內容摘要與補充筆記請見本集 Show note。</p>
 {%- endif -%}
 {%- if episode.guests.size > 0 %}

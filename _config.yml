@@ -74,6 +74,8 @@ collections:
   guests:
     output: true
     permalink: /guests/:name/
+  summaries:
+    output: false
 
 defaults:
   - scope:

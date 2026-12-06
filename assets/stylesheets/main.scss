@@ -700,6 +700,32 @@ main > .inner,
   line-height: 1.6;
 }
 
+/* Episode Summary */
+.episode-summary {
+  margin: 2rem 0;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e6e6e6;
+
+  > h2 {
+    margin-top: 0;
+  }
+
+  &__note {
+    font-size: 0.9rem;
+    color: #666;
+  }
+
+  &__body {
+    h2 {
+      font-size: 1.25rem;
+    }
+
+    h3 {
+      font-size: 1.1rem;
+    }
+  }
+}
+
 /* Related Episodes & Maps */
 .episode-related {
   margin: 2.5rem 0 2rem;

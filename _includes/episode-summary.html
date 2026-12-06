@@ -1,0 +1,10 @@
+{%- assign ep_summary = site.summaries | where: "slug", page.slug | first -%}
+{%- if ep_summary -%}
+<section class="episode-summary" aria-label="內容摘要">
+  <h2 id="內容摘要">內容摘要</h2>
+  <blockquote class="episode-summary__note">{{ ep_summary.note | default: "以下節目內容摘要，以 Gemini Notebook 根據聲音內容生成初稿，再由主廚 Jerome 過目編輯。" }}</blockquote>
+  <div class="episode-summary__body">
+    {{ ep_summary.content | markdownify }}
+  </div>
+</section>
+{%- endif -%}
