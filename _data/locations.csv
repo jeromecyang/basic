@@ -1,7 +1,7 @@
 location,zh-tw,en,lat,lon
 india,印度,India,22.3511148,78.6677428
-shingu-japan,新宮,Shingū,33.7241003,135.9930029
-shenyang-china,瀋陽,Shenyang,41.8026095,123.4279105
+kumano-kodo-japan,熊野古道,Kumano Kodo,33.8404,135.7735
+manchuria,滿洲,Manchuria,43.8171,125.3235
 okinawa-japan,沖繩,Okinawa,26.5707754,128.0255901
 jeju-korea,濟州,Jeju,33.4998289,126.5313902
 taiwan,台灣,Taiwan,23.9739374,120.9820179
@@ -198,7 +198,7 @@ lithuania,立陶宛,Lithuania,55.1694,23.8813
 hungary,匈牙利,Hungary,47.1625,19.5033
 kenya,肯亞,Kenya,-0.0236,37.9062
 kuwait,科威特,Kuwait,29.3117,47.4818
-denmark,丹麥,Denmark,56.2639,9.5018
+copenhagen-denmark,哥本哈根,Copenhagen,55.6761,12.5683
 anguilla,安奎拉,Anguilla,18.2206,-63.0686
 american-samoa,美屬薩摩亞,American Samoa,-14.271,-170.1322
 guam,關島,Guam,13.4443,144.7937
@@ -223,3 +223,21 @@ transnistria,德涅斯特河沿岸,Transnistria,46.8403,29.6433
 donetsk,頓內次克,Donetsk,48.0159,37.8029
 luhansk,盧甘斯克,Luhansk,48.574,39.3078
 china,中國,China,35.000074,104.999927
+xinzhuang-taiwan,新莊,Xinzhuang,25.0359,121.4504
+kuching-malaysia,古晉,Kuching,1.5533,110.3592
+turtuk-india,圖爾圖克,Turtuk,34.8479,76.8261
+patani-thailand,大北大年,Patani,6.8695,101.2505
+sakha-republic,薩哈共和國,Sakha Republic,66.4,129.1667
+kolkata-india,加爾各答,Kolkata,22.5726,88.3639
+toronto-canada,多倫多,Toronto,43.6532,-79.3832
+mexico-city,墨西哥城,Mexico City,19.4326,-99.1332
+glacier-national-park-usa,冰河國家公園,Glacier National Park,48.7596,-113.787
+grand-canyon-usa,大峽谷,Grand Canyon,36.1069,-112.1129
+aland-islands,奧蘭群島,Åland Islands,60.1785,19.9156
+hunan-china,湖南,Hunan,27.6104,111.7088
+berlin-germany,柏林,Berlin,52.52,13.405
+balkans,巴爾幹半島,Balkans,42.75,24.5
+tunisia,突尼西亞,Tunisia,33.8869,9.5375
+central-america,中美洲,Central America,14.5,-86.5
+us-south,美國南方,American South,33.75,-84.39
+switzerland,瑞士,Switzerland,46.8182,8.2275
