@@ -27,6 +27,10 @@ actions:
 
 歡迎訂閱、留言，或透過[FB](https://www.facebook.com/travel.wok)、[IG](https://www.instagram.com/travel.wok)、Email與[匿名表單](https://forms.gle/4v9Xc5PJz4geQp7K7)與我聯繫，我會親自回覆！（本節目不接業配、不幫忙打書，若有此類需求請勿聯繫，謝謝。）
 
+<div class="archive-more-wrap">
+  <a href="https://forms.gle/2kgrxzydsVNWUV268" class="archive-more-btn" target="_blank">休息之後，繼續前進：旅行熱炒店 2026/2027 年講座與聽友小聚</a>
+</div>
+
 ## 地圖索引
 
 {% include area-map.html %}
