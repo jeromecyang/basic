@@ -8,6 +8,11 @@
   {%- assign has_web_only = true -%}
 {%- endif -%}
 {%- assign ep_summary = site.summaries | where: "slug", episode.slug | first -%}
+{%- assign rss_announcement = site.data.rss_announcement -%}
+{%- assign rss_announcement_text = rss_announcement.content | default: '' | strip -%}
+{%- if rss_announcement.enabled and rss_announcement_text != '' -%}
+{{ rss_announcement_text | markdownify | strip }}
+{% endif -%}
 {{ rss_body | strip }}
 {%- if has_web_only or ep_summary %}
 <p>📖 完整內容摘要與補充筆記請見本集 Show note。</p>

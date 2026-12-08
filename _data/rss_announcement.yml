@@ -1,0 +1,5 @@
+# Announcement prepended to every episode's RSS <description> (podcast.xml).
+# Set enabled: true and write Markdown under content (links, bold, etc. are supported).
+enabled: true
+content: |
+  📢 休息之後，繼續前進：旅行熱炒店 2026/2027 年講座與聽友小聚，免費參加，開放報名中！ [https://forms.gle/2kgrxzydsVNWUV268](https://forms.gle/2kgrxzydsVNWUV268)
