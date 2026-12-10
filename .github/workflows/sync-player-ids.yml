@@ -1,0 +1,103 @@
+name: Sync Podcast Player IDs
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '_posts/*.md'
+  workflow_dispatch:
+    inputs:
+      wait_minutes:
+        description: 'Minutes to wait before first lookup (0 = immediate)'
+        required: false
+        default: '0'
+        type: string
+      max_poll_minutes:
+        description: 'Max minutes to keep polling if some platforms lag'
+        required: false
+        default: '30'
+        type: string
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: sync-player-ids
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.PAGES_PAT || github.token }}
+
+      - name: Check for episodes with empty player IDs
+        id: check
+        run: python3 .github/scripts/sync_player_ids.py --check
+
+      - name: Wait for podcast platforms to ingest RSS feed
+        if: steps.check.outputs.has_pending == 'true'
+        env:
+          WAIT_MINUTES: ${{ github.event_name == 'workflow_dispatch' && inputs.wait_minutes || '30' }}
+        run: |
+          python3 -c '
+          import os, time
+          mins = float(os.environ.get("WAIT_MINUTES", "30"))
+          if mins > 0:
+              print(f"Waiting {mins:g} minute(s) before polling platforms...", flush=True)
+              time.sleep(int(round(mins * 60)))
+          '
+
+      - name: Refresh main branch before updating files
+        if: steps.check.outputs.has_pending == 'true'
+        run: git pull --ff-only origin main
+
+      - name: Fetch and fill Spotify, Apple Podcasts, and YouTube IDs
+        id: sync
+        if: steps.check.outputs.has_pending == 'true'
+        env:
+          MAX_POLL_MINUTES: ${{ github.event_name == 'workflow_dispatch' && inputs.max_poll_minutes || '60' }}
+        run: |
+          python3 .github/scripts/sync_player_ids.py \
+            --poll-interval-minutes 10 \
+            --max-poll-minutes "${MAX_POLL_MINUTES}"
+
+      - name: Commit and push updated episode post(s)
+        id: push
+        if: steps.check.outputs.has_pending == 'true' && steps.sync.outputs.updated_count != '0'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git pull --rebase --autostash origin main
+
+          if git diff --quiet -- _posts/; then
+            echo "No changes to commit."
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          FILES=$(git diff --name-only -- _posts/ | xargs -n1 basename | paste -sd ', ' -)
+          git add _posts/
+          git commit -m "Fill podcast player IDs (${FILES})"
+          git push origin HEAD:main
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Trigger GitHub Pages rebuild (when pushing with GITHUB_TOKEN)
+        if: steps.push.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HAS_PAGES_PAT: ${{ secrets.PAGES_PAT != '' }}
+        run: |
+          if [ "${HAS_PAGES_PAT}" = "true" ]; then
+            echo "Pushed with PAGES_PAT; GitHub Pages rebuild will trigger automatically."
+            exit 0
+          fi
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" \
+            || echo "::warning::Could not trigger GitHub Pages build via GITHUB_TOKEN. Add a repo secret PAGES_PAT (Fine-Grained PAT with Contents: write) if your site did not rebuild automatically."
