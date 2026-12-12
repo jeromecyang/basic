@@ -1,0 +1,21 @@
+# 單集個別提示（選填）
+# 當你想微調特定單集的風格、篇幅或重點時，依 slug（例如 ep270、sp009）加入設定即可。
+# 未列出的單集會完全使用 style.md + config.yml 的自動規則。
+#
+# 可用欄位（皆為選填）：
+#   preset: explainer | travelogue | guest
+#   target_chars: "2,500–3,200 字"   # 覆蓋依時長自動計算的字數
+#   sections: "5–6 個 ### 主題段落"  # 覆蓋段落數
+#   tone: "..."                      # 額外語氣指示
+#   extra: "..."                     # 任何針對本集的補充重點或要略過的段落
+#
+# 範例：
+# ep270:
+#   preset: travelogue
+#   extra: 重點放在當地交通與跨國邊境觀察，略過開場近況閒聊。
+#
+# ep272:
+#   preset: explainer
+#   target_chars: "3,000–3,500 字"
+#   extra: 可用條列整理關鍵歷史時間軸。
+{}

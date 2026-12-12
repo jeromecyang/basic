@@ -1,0 +1,53 @@
+# 《旅行熱炒店》節目摘要生成設定
+
+# 1. 依節目時長（duration）自動對應目標篇幅
+#    每集會依實際時長對應到第一個滿足 `duration <= max_minutes` 的規則
+length_rules:
+  - max_minutes: 25
+    label: 短篇（25 分鐘以內）
+    target_chars: "1,000–1,600 字"
+    sections: "3–4 個 ### 主題段落"
+  - max_minutes: 45
+    label: 中篇（25–45 分鐘）
+    target_chars: "1,800–2,600 字"
+    sections: "4–6 個 ### 主題段落"
+  - max_minutes: 65
+    label: 長篇（45–65 分鐘）
+    target_chars: "2,500–3,500 字"
+    sections: "6–8 個 ### 主題段落"
+  - max_minutes: 999
+    label: 超長篇（65 分鐘以上）
+    target_chars: "3,200–4,500 字"
+    sections: "7–10 個 ### 主題段落"
+
+# 2. 節目類型風格預設（preset）
+#    預設自動判斷：若該集有 `guests` 欄位 -> guest；否則 -> explainer
+#    可在 hints.yml 中為特定單集指定不同 preset（例如個人遊記指定 travelogue）
+presets:
+  explainer:
+    description: 地理、歷史、文化或社會議題專題（主廚獨自聊）
+    pov: 客觀知性的第三人稱敘述
+    tone: 結構清晰、深入淺出，善用背景脈絡與對比整理
+    exemplar: _summaries/ep269.md
+
+  travelogue:
+    description: 個人旅行紀錄與路線分享（主廚獨自聊）
+    pov: 第一人稱（「我」）敘事視角
+    tone: 溫暖具畫面感，保留路線推進、在地體驗與旅行反思
+    exemplar: _summaries/ep271.md
+
+  guest:
+    description: 來賓深度訪談（目前尚無範例，第一批產出確認滿意後可補上 exemplar）
+    pov: 第三人稱訪談整理（清楚標明來賓姓名與觀點）
+    tone: 保留來賓第一手故事、生活細節與在地視角，整合成流暢主題段落而非 Q&A
+    exemplar: null
+
+# 3. 逐字稿取得設定
+transcript:
+  youtube_langs:
+    - zh-TW
+    - zh-Hant
+    - zh-Hans
+    - zh
+  min_chars_threshold: 500
+  cache_dir: _scripts/summaries/cache
