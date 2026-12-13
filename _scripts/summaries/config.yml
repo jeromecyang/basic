@@ -37,12 +37,22 @@ presets:
     exemplar: _summaries/ep271.md
 
   guest:
-    description: 來賓深度訪談（目前尚無範例，第一批產出確認滿意後可補上 exemplar）
+    description: 來賓深度訪談
     pov: 第三人稱訪談整理（清楚標明來賓姓名與觀點）
     tone: 保留來賓第一手故事、生活細節與在地視角，整合成流暢主題段落而非 Q&A
     exemplar: _summaries/ep264.md
 
-# 3. 逐字稿取得設定
+# 3. Gemini API 生成設定（Option A 每日批次用）
+gemini:
+  model: gemini-2.5-flash
+  temperature: 0.4
+  max_output_tokens: 8192
+  default_order: newest       # newest（最新集數優先）| oldest（從舊集數開始）
+  default_batch_size: 5       # --next 未指定數量時的預設集數
+  delay_seconds: 5            # 單集之間的間隔秒數（避免觸發免費額度 RPM 限制）
+  local_audio_dir: null       # 選填：若本機已有 travel-wok-files-* 資料夾，填上層路徑可免下載
+
+# 4. 逐字稿取得設定（Option B 本機備援用）
 transcript:
   # source: whisper（直接下載單集 MP3 以本機 whisper-cli 轉錄）| auto（先試 YouTube 字幕，失敗轉 whisper）| youtube
   source: whisper
