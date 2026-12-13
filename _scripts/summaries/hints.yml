@@ -8,14 +8,6 @@
 #   sections: "5–6 個 ### 主題段落"  # 覆蓋段落數
 #   tone: "..."                      # 額外語氣指示
 #   extra: "..."                     # 任何針對本集的補充重點或要略過的段落
-#
-# 範例：
-# ep270:
-#   preset: travelogue
-#   extra: 重點放在當地交通與跨國邊境觀察，略過開場近況閒聊。
-#
-# ep272:
-#   preset: explainer
-#   target_chars: "3,000–3,500 字"
-#   extra: 可用條列整理關鍵歷史時間軸。
-{}
+
+ep266:
+  preset: travelogue

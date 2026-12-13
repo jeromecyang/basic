@@ -44,6 +44,11 @@ presets:
 
 # 3. 逐字稿取得設定
 transcript:
+  # source: whisper（直接下載單集 MP3 以本機 whisper-cli 轉錄）| auto（先試 YouTube 字幕，失敗轉 whisper）| youtube
+  source: whisper
+  audio_base_url: https://jeromecyang.github.io/
+  whisper_model_path: _scripts/summaries/cache/models/ggml-large-v3-turbo-q5_0.bin
+  whisper_model_url: https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-large-v3-turbo-q5_0.bin
   youtube_langs:
     - zh-TW
     - zh-Hant
