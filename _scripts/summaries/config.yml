@@ -40,7 +40,7 @@ presets:
     description: 來賓深度訪談（目前尚無範例，第一批產出確認滿意後可補上 exemplar）
     pov: 第三人稱訪談整理（清楚標明來賓姓名與觀點）
     tone: 保留來賓第一手故事、生活細節與在地視角，整合成流暢主題段落而非 Q&A
-    exemplar: null
+    exemplar: _summaries/ep264.md
 
 # 3. 逐字稿取得設定
 transcript:
