@@ -44,7 +44,7 @@ presets:
 
 # 3. Gemini API 生成設定（Option A 每日批次用）
 gemini:
-  model: gemini-2.5-flash
+  model: gemini-3.5-flash-lite
   temperature: 0.4
   max_output_tokens: 8192
   default_order: newest       # newest（最新集數優先）| oldest（從舊集數開始）

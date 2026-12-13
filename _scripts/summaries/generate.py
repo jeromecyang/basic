@@ -393,7 +393,7 @@ def main():
     parser.add_argument("--status", action="store_true", help="Show overall progress and next episodes in queue")
     parser.add_argument("--dry-run", action="store_true", help="Show selected episodes and settings without calling Gemini API")
     parser.add_argument("--force", action="store_true", help="Overwrite existing _summaries/<slug>.md")
-    parser.add_argument("--model", default=gem_cfg.get("model", "gemini-2.5-flash"), help="Gemini model ID")
+    parser.add_argument("--model", default=gem_cfg.get("model", "gemini-3.5-flash-lite"), help="Gemini model ID")
     parser.add_argument("--preset", choices=["explainer", "travelogue", "guest"], help="Override preset for all slugs in this run")
     parser.add_argument("--hint", help="Extra one-off hint for all slugs in this run")
     parser.add_argument("--local-audio-dir", default=gem_cfg.get("local_audio_dir"), help="Optional local folder containing travel-wok-files-*")
